@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-009",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "다음 중 `else` 블록이 실행되는 경우는?",
+  "options": {
+    "RIGHT": "앞선 if/elif 조건이 모두 거짓일 때",
+    "WRONG_ANS_1": "첫 elif가 참일 때",
+    "WRONG_ANS_2": "if가 참일 때"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "앞선 if/elif 조건이 모두 거짓일 때",
+  "explanation": "else는 앞선 모든 조건이 충족되지 않을 때의 기본 분기다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "395558"
+}

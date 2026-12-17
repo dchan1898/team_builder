@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-016",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`**`의 역할을 설명하고 정사각형 한 변이 6일 때 넓이를 계산하는 식을 적어라.",
+  "answer": "**는 거듭제곱이며 area = 6 ** 2로 넓이 36을 계산한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "**",
+      "6",
+      "36"
+    ],
+    "requiredEvaluationElements": [
+      "거듭제곱",
+      "6 ** 2",
+      "36"
+    ]
+  },
+  "explanation": "거듭제곱; 6 ** 2; 36",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S06",
+  "approvalStatus": "DRAFT"
+}

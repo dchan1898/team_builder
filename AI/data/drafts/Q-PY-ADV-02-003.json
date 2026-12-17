@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-003",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`with open('memo.txt', 'w', encoding='utf-8') as f:`에서 with의 중요한 장점은?",
+  "options": {
+    "RIGHT": "블록 종료 시 파일 자원을 자동 정리한다.",
+    "WRONG_ANS_1": "모든 문장을 자동 번역한다.",
+    "WRONG_ANS_2": "파일 내용을 자동 암호화한다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "블록 종료 시 파일 자원을 자동 정리한다.",
+  "explanation": "with 문은 파일을 사용한 후 닫는 작업을 관리한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M03",
+  "approvalStatus": "DRAFT"
+}

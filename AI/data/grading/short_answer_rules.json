@@ -1,0 +1,2249 @@
+{
+  "schemaVersion": "5.0.0",
+  "sourceType": "SHORT_ANSWER_EXCEL",
+  "approvalStatus": "DRAFT",
+  "questions": {
+    "PY-BAS-01/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "학생의 점수를 저장할 변수를 만든다. 뜻을 알기 쉬운 변수 이름 하나와 정수 85를 저장하는 대입문을 적어라.",
+      "answer": "score = 85",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "85",
+          "="
+        ],
+        "requiredEvaluationElements": [
+          "의미 있는 변수명",
+          "대입 연산자 =",
+          "정수 85"
+        ]
+      },
+      "sourceRow": 7
+    },
+    "PY-BAS-01/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "다음 이름 중 `2nd_score`, `score_value`, `class`에서 사용할 수 없는 변수명을 고르고 그 이유를 설명하라.",
+      "answer": "2nd_score는 숫자로 시작해서, class는 예약어이므로 사용할 수 없다. score_value는 사용 가능하다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "2nd_score",
+          "class"
+        ],
+        "requiredEvaluationElements": [
+          "숫자로 시작 불가",
+          "class 예약어",
+          "score_value 적합"
+        ]
+      },
+      "sourceRow": 8
+    },
+    "PY-BAS-01/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "정수형(int)과 실수형(float)을 구분하고 각 자료형이 적합한 값의 예를 들어라.",
+      "answer": "int는 10처럼 소수점 없는 정수를, float는 3.5처럼 소수점을 포함한 실수를 나타낸다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "소수점"
+        ],
+        "requiredEvaluationElements": [
+          "정수형 정의",
+          "실수형 정의",
+          "예의 적합성"
+        ],
+        "keywordAlternatives": {
+          "소수점": [
+            "."
+          ]
+        }
+      },
+      "sourceRow": 9
+    },
+    "PY-BAS-01/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "문자열 str과 숫자 int에 들어갈 수 있는 값의 차이를 설명하라.",
+      "answer": "str은 '10'처럼 문자를 담고 int는 10처럼 정수를 담는다. 같은 숫자 모양이어도 따옴표가 있으면 문자열이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "문자",
+          "정수",
+          "따옴표"
+        ],
+        "requiredEvaluationElements": [
+          "str의 의미",
+          "int의 의미",
+          "따옴표 구분"
+        ],
+        "keywordAlternatives": {
+          "따옴표": [
+            "' '",
+            "\" \""
+          ]
+        }
+      },
+      "sourceRow": 10
+    },
+    "PY-BAS-01/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "`price = 1200` 다음에 `price = 1500`을 실행하면 price에 어떤 값이 남는지 이유와 함께 설명하라.",
+      "answer": "price에는 1500이 남는다. 두 번째 대입문이 같은 변수에 새 값을 대입하기 때문이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "1500"
+        ],
+        "requiredEvaluationElements": [
+          "최종값 1500",
+          "재대입 설명"
+        ]
+      },
+      "sourceRow": 11
+    },
+    "PY-BAS-01/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "`type()` 함수는 무엇을 확인할 때 사용하는지 설명하고 `type(2.5)`의 결과를 적어라.",
+      "answer": "값의 자료형을 확인할 때 사용하며 type(2.5)는 <class 'float'>를 반환한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "자료형",
+          "float"
+        ],
+        "requiredEvaluationElements": [
+          "자료형 확인",
+          "float 결과"
+        ]
+      },
+      "sourceRow": 12
+    },
+    "PY-BAS-01/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS",
+      "stem": "참/거짓을 표시하는 자료형과 두 가지 기본값을 적어라.",
+      "answer": "bool 자료형이며 값은 True와 False이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "bool",
+          "True",
+          "False"
+        ],
+        "requiredEvaluationElements": [
+          "bool",
+          "True",
+          "False"
+        ]
+      },
+      "sourceRow": 13
+    },
+    "PY-BAS-01/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`left = 4`, `right = 9`를 지정한 뒤 두 변수의 값을 서로 교환하는 대입문을 적어라.",
+      "answer": "left, right = right, left",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "left",
+          "right",
+          "="
+        ],
+        "requiredEvaluationElements": [
+          "두 변수의 값 교환",
+          "다중 대입 문법"
+        ]
+      },
+      "sourceRow": 14
+    },
+    "PY-BAS-01/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "서로 다른 변수로 저장하려 할 때 `name`과 `Name`이 어떻게 취급되는지 설명하라.",
+      "answer": "서로 다른 변수 이름으로 취급된다. 파이썬 식별자는 대소문자를 구별하기 때문이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "다른 변수",
+          "대소문자"
+        ],
+        "requiredEvaluationElements": [
+          "별개 변수",
+          "대소문자 구별"
+        ]
+      },
+      "sourceRow": 15
+    },
+    "PY-BAS-01/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-BAS-01",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "장바구니 상품 개수를 변수에 저장한다면 `a`보다 `item_count`가 나은 이유를 설명하라.",
+      "answer": "item_count는 변수 이름의 의미가 명확하여 저장된 값이 상품 개수임을 알 수 있고, 코드를 읽고 수정하기 쉽다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "의미",
+          "명확",
+          "알 수 있"
+        ],
+        "requiredEvaluationElements": [
+          "의미 전달",
+          "가독성 또는 유지보수성"
+        ]
+      },
+      "sourceRow": 16
+    },
+    "PY-BAS-02/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "상품 한 개 가격이 2800원이고 4개를 구매할 때 총액을 구하는 파이썬 식을 적어라.",
+      "answer": "total = 2800 * 4",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "2800",
+          "4",
+          "*"
+        ],
+        "requiredEvaluationElements": [
+          "곱셈 연산",
+          "2800과 4 사용",
+          "올바른 대입"
+        ]
+      },
+      "sourceRow": 19
+    },
+    "PY-BAS-02/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "`/`와 `//` 연산자의 차이를 설명하라.",
+      "answer": "/는 나눗셈 결과를 실수로 반환하고, //는 나눈 몫을 내림한 값을 반환한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "실수",
+          "몫",
+          "내림"
+        ],
+        "requiredEvaluationElements": [
+          "실수 나눗셈",
+          "몫 내림 구분"
+        ]
+      },
+      "sourceRow": 20
+    },
+    "PY-BAS-02/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`%` 연산자의 역할을 설명하고 23개를 5개씩 포장할 때 남는 개수를 구하는 코드를 적어라.",
+      "answer": "%는 나눗셈의 나머지를 구한다. 남는 개수는 23 % 5이므로 3개다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "%",
+          "23",
+          "5",
+          "3"
+        ],
+        "requiredEvaluationElements": [
+          "나머지 개념",
+          "23 % 5",
+          "결과 3"
+        ]
+      },
+      "sourceRow": 21
+    },
+    "PY-BAS-02/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`count = count + 1`을 복합 대입 연산자로 간단히 나타내라.",
+      "answer": "count += 1",
+      "ANSWER_RULE": {
+        "mode": "EXACT"
+      },
+      "sourceRow": 22
+    },
+    "PY-BAS-02/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "현재 잔액이 50000원인 balance에서 12000원을 결제했을 때 값을 갱신하는 코드를 작성하라.",
+      "answer": "balance = 50000\nbalance -= 12000",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "balance",
+          "50000",
+          "12000",
+          "-="
+        ],
+        "requiredEvaluationElements": [
+          "초깃값",
+          "-= 12000",
+          "결과 38000"
+        ]
+      },
+      "sourceRow": 23
+    },
+    "PY-BAS-02/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "`**`의 역할을 설명하고 정사각형 한 변이 6일 때 넓이를 계산하는 식을 적어라.",
+      "answer": "**는 거듭제곱이며 area = 6 ** 2로 넓이 36을 계산한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "**",
+          "6",
+          "36"
+        ],
+        "requiredEvaluationElements": [
+          "거듭제곱",
+          "6 ** 2",
+          "36"
+        ]
+      },
+      "sourceRow": 24
+    },
+    "PY-BAS-02/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "100초를 분과 초로 분리하는 계산식 두 개를 작성하라.",
+      "answer": "minutes = 100 // 60\nseconds = 100 % 60",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "100",
+          "60",
+          "//",
+          "%"
+        ],
+        "requiredEvaluationElements": [
+          "// 사용",
+          "% 사용",
+          "1분 40초"
+        ]
+      },
+      "sourceRow": 25
+    },
+    "PY-BAS-02/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`a = 4; a *= 3`의 실행 결과와 같은 의미의 일반 대입문을 적어라.",
+      "answer": "a = a * 3 이며 실행 후 a는 12이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "a",
+          "*",
+          "3",
+          "12"
+        ],
+        "requiredEvaluationElements": [
+          "a * 3",
+          "결과 12"
+        ]
+      },
+      "sourceRow": 26
+    },
+    "PY-BAS-02/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "연필 2자루(개당 600원)와 공책 3권(개당 1800원)의 합계를 구하는 한 줄의 식을 작성하라.",
+      "answer": "total = 600 * 2 + 1800 * 3",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "600",
+          "2",
+          "1800",
+          "3",
+          "+",
+          "*"
+        ],
+        "requiredEvaluationElements": [
+          "두 품목 계산",
+          "합산",
+          "총액 6600"
+        ]
+      },
+      "sourceRow": 27
+    },
+    "PY-BAS-02/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-BAS-02",
+      "stageId": "BASIC",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "`(a + b) * c`와 `a + b * c`가 다른 이유를 연산 순서 관점에서 설명하라.",
+      "answer": "첫 식은 괄호 안 a+b를 먼저 구하지만, 둘째 식은 곱셈 b*c를 먼저 계산한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "괄호",
+          "곱셈",
+          "+"
+        ],
+        "requiredEvaluationElements": [
+          "괄호 우선",
+          "곱셈 우선"
+        ],
+        "keywordAlternatives": {
+          "괄호": [
+            "( )"
+          ],
+          "곱셈": [
+            "*",
+            "곱하기"
+          ],
+          "+": [
+            "덧셈",
+            "더하기"
+          ]
+        }
+      },
+      "sourceRow": 28
+    },
+    "PY-BEG-01/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "관계 연산자 `==`와 `!=`의 차이를 설명하라.",
+      "answer": "==는 두 값이 같은지, !=는 두 값이 다른지 검사한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "같",
+          "다른"
+        ],
+        "requiredEvaluationElements": [
+          "같음 비교",
+          "다름 비교"
+        ]
+      },
+      "sourceRow": 31
+    },
+    "PY-BEG-01/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "점수가 70 이상이고 출석률이 80 이상일 때 통과하는 조건식을 작성하라.",
+      "answer": "score >= 70 and attendance >= 80",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          ">=",
+          "and",
+          "70",
+          "80"
+        ],
+        "requiredEvaluationElements": [
+          "두 기준",
+          "and",
+          ">= 사용"
+        ]
+      },
+      "sourceRow": 32
+    },
+    "PY-BEG-01/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "할인 대상이 '학생이거나 65세 이상'인 조건을 코드로 작성하라. 변수는 is_student, age를 사용한다.",
+      "answer": "is_student or age >= 65",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "is_student",
+          "age",
+          "or",
+          "65"
+        ],
+        "requiredEvaluationElements": [
+          "or",
+          "두 조건 중 하나 이상 만족"
+        ]
+      },
+      "sourceRow": 33
+    },
+    "PY-BEG-01/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "`and`와 `or`의 참/거짓 판단 차이를 설명하라.",
+      "answer": "and는 양쪽 조건이 모두 참이어야 참이고, or는 하나 이상 참이면 참이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "모두",
+          "하나 이상"
+        ],
+        "requiredEvaluationElements": [
+          "and 모두",
+          "or 하나 이상"
+        ]
+      },
+      "sourceRow": 34
+    },
+    "PY-BEG-01/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "로그인하지 않은 상태를 검사할 때 `not is_logged_in`이 의미하는 바를 설명하라.",
+      "answer": "is_logged_in이 False인 경우에 True가 되는 부정 조건이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "False",
+          "True"
+        ],
+        "requiredEvaluationElements": [
+          "not의 부정",
+          "False일 때 True"
+        ]
+      },
+      "sourceRow": 35
+    },
+    "PY-BEG-01/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "`a > 0 and a < 100`이 검사하는 범위를 설명하라.",
+      "answer": "a가 0보다 크고 100보다 작은 값인지 검사하며 0과 100은 포함하지 않는다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "0",
+          "100"
+        ],
+        "requiredEvaluationElements": [
+          "0 초과",
+          "100 미만",
+          "경계 제외"
+        ]
+      },
+      "sourceRow": 36
+    },
+    "PY-BEG-01/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "비트 AND 연산자 `&`가 권한 플래그 확인에 활용되는 원리를 설명하라.",
+      "answer": "두 정수의 같은 비트 위치가 모두 1일 때만 해당 위치가 1이 된다. 그래서 특정 플래그가 켜져 있는지 마스크로 검사할 수 있다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "마스크",
+          "비트",
+          "1"
+        ],
+        "requiredEvaluationElements": [
+          "같은 비트가 모두 1",
+          "마스크 검사"
+        ]
+      },
+      "sourceRow": 37
+    },
+    "PY-BEG-01/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "정수 5의 이진 표현이 0b0101일 때 `5 | 2`가 나타내는 결과를 10진수로 적고 이유를 설명하라.",
+      "answer": "0b0101 OR 0b0010 = 0b0111이므로 결과는 7이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "0b0111",
+          "7"
+        ],
+        "requiredEvaluationElements": [
+          "비트 OR",
+          "0b0111",
+          "7"
+        ]
+      },
+      "sourceRow": 38
+    },
+    "PY-BEG-01/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "0 이상의 정수 x에서 `x << 1`이 일반적으로 어떤 계산과 같은지 설명하라.",
+      "answer": "모든 비트를 왼쪽으로 한 칸 이동하며, 결과는 x * 2와 같다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "왼쪽",
+          "2"
+        ],
+        "requiredEvaluationElements": [
+          "왼쪽 시프트",
+          "2배"
+        ]
+      },
+      "sourceRow": 39
+    },
+    "PY-BEG-01/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "`A or B and C`를 어떤 괄호식으로 해석하는지 설명하라.",
+      "answer": "and가 or보다 우선하므로 A or (B and C)로 해석한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "and",
+          "or",
+          "A",
+          "B",
+          "C"
+        ],
+        "requiredEvaluationElements": [
+          "and 우선",
+          "A or (B and C)"
+        ]
+      },
+      "sourceRow": 40
+    },
+    "PY-BEG-02/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "배송비가 30000원 이상 주문에만 무료가 되는 if-else 문을 작성하라. 주문 금액은 total이다.",
+      "answer": "if total >= 30000:\n    delivery = 0\nelse:\n    delivery = 3000",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "if",
+          "else",
+          "total",
+          "30000",
+          "0",
+          "3000"
+        ],
+        "requiredEvaluationElements": [
+          ">= 30000",
+          "if-else",
+          "두 배송비"
+        ]
+      },
+      "sourceRow": 43
+    },
+    "PY-BEG-02/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "연결된 `if/elif` 와 독립적인 `if`문을 두 번 사용하는 것의 차이점을 두 코드 블록이 모두 실행될 수 있는지의 여부를 비교하여 설명하라.",
+      "answer": "두 조건이 모두 참이면 독립적인 if 블록 둘 다 실행될 수 있다. if/elif는 처음 참인 분기 하나만 실행한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "둘 다",
+          "하나만"
+        ],
+        "requiredEvaluationElements": [
+          "독립 if 복수 실행 가능",
+          "if/elif와 차이"
+        ]
+      },
+      "sourceRow": 44
+    },
+    "PY-BEG-02/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "점수가 90 이상이면 'A', 80 이상이면 'B', 그 외에는 'C'를 출력하는 코드를 작성하라. 변수는 score이다.",
+      "answer": "if score >= 90:\n    print('A')\nelif score >= 80:\n    print('B')\nelse:\n    print('C')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "if",
+          "elif",
+          "else",
+          "90",
+          "80"
+        ],
+        "requiredEvaluationElements": [
+          "90 이상 우선",
+          "elif 80 이상",
+          "else"
+        ]
+      },
+      "sourceRow": 45
+    },
+    "PY-BEG-02/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "`if`문 안의 코드 블록에서 들여쓰기가 필요한 이유를 설명하라.",
+      "answer": "들여쓰기는 해당 조건이 참일 때 함께 실행할 코드의 범위를 표시한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "범위"
+        ],
+        "requiredEvaluationElements": [
+          "들여쓰기",
+          "블록 경계"
+        ]
+      },
+      "sourceRow": 46
+    },
+    "PY-BEG-02/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "상품 수량 stock이 0보다 크면 '주문 가능', 아니면 '품절'을 출력하는 코드를 작성하라.",
+      "answer": "if stock > 0:\n    print('주문 가능')\nelse:\n    print('품절')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "if",
+          "else",
+          "stock",
+          "print"
+        ],
+        "requiredEvaluationElements": [
+          "stock > 0",
+          "두 분기",
+          "적절한 출력"
+        ]
+      },
+      "sourceRow": 47
+    },
+    "PY-BEG-02/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "중첩 if문이 필요한 경우를 '로그인 여부'와 '관리자 여부'로 설명하라.",
+      "answer": "먼저 로그인 여부를 확인하고, 로그인한 경우에만 내부 if에서 관리자 여부를 확인할 수 있다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "로그인",
+          "관리자",
+          "경우에만"
+        ],
+        "requiredEvaluationElements": [
+          "외부 검사",
+          "내부 검사",
+          "중첩 관계"
+        ]
+      },
+      "sourceRow": 48
+    },
+    "PY-BEG-02/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "`elif`가 여러 개 있을 때 조건이 동시에 참이면 어떤 블록이 실행되는가?",
+      "answer": "위에서부터 확인하여 처음으로 참인 조건의 블록만 실행된다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "참"
+        ],
+        "requiredEvaluationElements": [
+          "첫 참 분기",
+          "다른 분기는 실행 안 함"
+        ]
+      },
+      "sourceRow": 49
+    },
+    "PY-BEG-02/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "나이가 19세 이상이면 '성인', 13세 이상이면 '청소년', 그렇지 않으면 '어린이'를 출력하는 분기를 작성하라.",
+      "answer": "if age >= 19:\n    print('성인')\nelif age >= 13:\n    print('청소년')\nelse:\n    print('어린이')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "if",
+          "elif",
+          "else",
+          "19",
+          "13"
+        ],
+        "requiredEvaluationElements": [
+          "19 기준",
+          "13 기준",
+          "순서",
+          "else"
+        ]
+      },
+      "sourceRow": 50
+    },
+    "PY-BEG-02/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "조건문에서 `else`를 생략해도 되는 경우를 설명하라.",
+      "answer": "조건이 참일 때만 특정 동작을 수행하고, 거짓일 때는 아무 동작도 하지 않아도 되는 경우에는 else를 생략할 수 있다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "거짓",
+          "동작"
+        ],
+        "requiredEvaluationElements": [
+          "조건 참 동작",
+          "거짓일 때 작업 불필요"
+        ]
+      },
+      "sourceRow": 51
+    },
+    "PY-BEG-02/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "조건식 `password_ok and account_active`를 사용해 두 조건이 모두 참일 때만 '로그인 성공'을 출력하는 코드를 작성하라.",
+      "answer": "if password_ok and account_active:\n    print('로그인 성공')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "if",
+          "password_ok",
+          "account_active",
+          "and"
+        ],
+        "requiredEvaluationElements": [
+          "if",
+          "and",
+          "두 조건 동시 확인"
+        ]
+      },
+      "sourceRow": 52
+    },
+    "PY-BEG-03/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "학생 명단의 모든 이름을 한 번씩 처리하려는 코드에서 for문을 선택하는 이유를 설명하라.",
+      "answer": "명단처럼 반복 가능한 자료의 각 요소를 순서대로 한 번씩 처리하기에 for문이 직접적이고 적합하기 때문이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "반복 가능한",
+          "요소"
+        ],
+        "requiredEvaluationElements": [
+          "반복 가능한 목록",
+          "요소 순회",
+          "for 적합성"
+        ]
+      },
+      "sourceRow": 55
+    },
+    "PY-BEG-03/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "1부터 5까지 출력하는 for문을 작성하라.",
+      "answer": "for n in range(1, 6):\n    print(n)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "for",
+          "range",
+          "print"
+        ],
+        "requiredEvaluationElements": [
+          "range(1,6)",
+          "for",
+          "출력"
+        ]
+      },
+      "sourceRow": 56
+    },
+    "PY-BEG-03/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS",
+      "stem": "`range(2, 11, 2)`가 만드는 값을 모두 적어라.",
+      "answer": "2, 4, 6, 8, 10",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "requiredEvaluationElements": [
+          "시작 2",
+          "간격 2",
+          "11 제외"
+        ]
+      },
+      "sourceRow": 57
+    },
+    "PY-BEG-03/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "목록에서 찾는 항목을 발견하면 더 탐색하지 않도록 할 때 break와 continue 중 어떤 키워드를 선택해야 하는지 이유를 설명하라.",
+      "answer": "break를 선택한다. break는 탐색 반복문을 종료하지만 continue는 현재 반복만 건너뛰고 탐색을 계속하기 때문이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "break",
+          "종료"
+        ],
+        "requiredEvaluationElements": [
+          "break 선택",
+          "반복 종료",
+          "continue와 구별"
+        ]
+      },
+      "sourceRow": 58
+    },
+    "PY-BEG-03/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "`count = 1`로 시작해 count가 4가 될 때까지 1씩 증가시키는 while문을 작성하라.",
+      "answer": "count = 1\nwhile count < 4:\n    count += 1",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "while",
+          "count",
+          "4"
+        ],
+        "requiredEvaluationElements": [
+          "while 조건",
+          "증가",
+          "종료 가능"
+        ]
+      },
+      "sourceRow": 59
+    },
+    "PY-BEG-03/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "리스트 `prices = [1000, 2000, 3000]`의 모든 가격을 출력하는 반복문을 작성하라.",
+      "answer": "for price in prices:\n    print(price)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "for",
+          "prices",
+          "print"
+        ],
+        "requiredEvaluationElements": [
+          "for in",
+          "목록 항목",
+          "출력"
+        ]
+      },
+      "sourceRow": 60
+    },
+    "PY-BEG-03/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "중첩 for문에서 바깥 반복이 3회, 안쪽 반복이 2회 실행된다면 안쪽 본문은 총 몇 번 실행되는지 설명하라.",
+      "answer": "각 바깥 반복마다 안쪽 반복 2회를 수행하므로 3×2=6회 실행된다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "6"
+        ],
+        "requiredEvaluationElements": [
+          "3×2",
+          "6회"
+        ]
+      },
+      "sourceRow": 61
+    },
+    "PY-BEG-03/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "사용자가 입력한 값이 0이면 반복을 멈추는 while문의 핵심 구조를 작성하라. 입력은 `int(input())`을 사용한다.",
+      "answer": "while True:\n    value = int(input())\n    if value == 0:\n        break",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "while",
+          "input",
+          "0",
+          "break"
+        ],
+        "requiredEvaluationElements": [
+          "while",
+          "0 검사",
+          "break"
+        ]
+      },
+      "sourceRow": 62
+    },
+    "PY-BEG-03/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "1부터 6까지 출력하되 짝수는 건너뛰는 for문을 작성하라.",
+      "answer": "for n in range(1, 7):\n    if n % 2 == 0:\n        continue\n    print(n)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "for",
+          "range",
+          "continue"
+        ],
+        "requiredEvaluationElements": [
+          "range",
+          "짝수 검사",
+          "continue"
+        ]
+      },
+      "sourceRow": 63
+    },
+    "PY-BEG-03/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "반복문에서 종료 조건이 없거나 항상 참이면 어떤 문제가 생기는지 설명하라.",
+      "answer": "반복문이 끝나지 않는 무한 반복이 발생할 수 있으므로 상태를 변경하거나 break 등으로 종료할 수 있어야 한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "무한 반복"
+        ],
+        "requiredEvaluationElements": [
+          "무한 반복",
+          "종료 조건 또는 break"
+        ]
+      },
+      "sourceRow": 64
+    },
+    "PY-INT-01/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "설정값 세 개를 한 번 정한 뒤 코드 실행 중 임의로 변경하지 않게 표현하려면 리스트와 튜플 중 무엇을 선택할지 설명하라.",
+      "answer": "튜플을 선택한다. 튜플은 요소를 직접 변경할 수 없는 자료형으로 고정된 값 묶음을 표현하기에 적합하다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "튜플"
+        ],
+        "requiredEvaluationElements": [
+          "튜플 선택",
+          "직접 변경 불가",
+          "고정 값"
+        ]
+      },
+      "sourceRow": 67
+    },
+    "PY-INT-01/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "딕셔너리 `stock = {'pen': 3, 'book': 2}`에서 물건명과 수량을 함께 순회할 때 사용할 메서드를 적고 역할을 설명하라.",
+      "answer": "stock.items()를 사용한다. items()는 키와 값 쌍을 반복에 이용할 수 있게 제공한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "items",
+          "키",
+          "값"
+        ],
+        "requiredEvaluationElements": [
+          "items()",
+          "키-값 쌍"
+        ]
+      },
+      "sourceRow": 68
+    },
+    "PY-INT-01/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "리스트 `tasks = ['청소','구매']`의 끝에 '정리'를 추가하는 코드를 작성하라.",
+      "answer": "tasks.append('정리')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "tasks",
+          "append",
+          "정리"
+        ],
+        "requiredEvaluationElements": [
+          "append",
+          "정확한 요소"
+        ]
+      },
+      "sourceRow": 69
+    },
+    "PY-INT-01/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`scores = [70, 80, 90]`의 두 번째 값을 85로 바꾸는 코드를 적어라.",
+      "answer": "scores[1] = 85",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "scores",
+          "1",
+          "85"
+        ],
+        "requiredEvaluationElements": [
+          "인덱스 1",
+          "값 85"
+        ]
+      },
+      "sourceRow": 70
+    },
+    "PY-INT-01/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`user = {'name':'지연'}`에 키 'level'과 값 2를 추가하는 코드를 작성하라.",
+      "answer": "user['level'] = 2",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "user",
+          "level",
+          "2"
+        ],
+        "requiredEvaluationElements": [
+          "키 추가",
+          "값 2"
+        ]
+      },
+      "sourceRow": 71
+    },
+    "PY-INT-01/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`matrix = [[4,5],[6,7]]`에서 6을 가져오는 인덱스 표현을 적어라.",
+      "answer": "matrix[1][0]",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "matrix",
+          "1",
+          "0"
+        ],
+        "requiredEvaluationElements": [
+          "행 1",
+          "열 0"
+        ]
+      },
+      "sourceRow": 72
+    },
+    "PY-INT-01/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "딕셔너리 `stock = {'사과': 3, '배': 2}`에서 '배'의 수량을 1 증가시키는 코드를 적어라.",
+      "answer": "stock['배'] += 1",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "stock",
+          "배",
+          "1"
+        ],
+        "requiredEvaluationElements": [
+          "키 접근",
+          "수량 증가"
+        ]
+      },
+      "sourceRow": 73
+    },
+    "PY-INT-01/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "리스트 `values = [5, 8, 2]`의 가장 큰 값을 구하고 저장하는 코드를 작성하라.",
+      "answer": "highest = max(values)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "max",
+          "values"
+        ],
+        "requiredEvaluationElements": [
+          "max",
+          "값을 변수에 저장"
+        ]
+      },
+      "sourceRow": 74
+    },
+    "PY-INT-01/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`numbers = [10,20,30,40]`에서 인덱스 1부터 2까지의 요소를 새로운 리스트로 얻는 식을 적어라.",
+      "answer": "numbers[1:3]",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "numbers",
+          "1:3"
+        ],
+        "requiredEvaluationElements": [
+          "슬라이스 1:3",
+          "결과 [20,30]"
+        ]
+      },
+      "sourceRow": 75
+    },
+    "PY-INT-01/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "키가 없는 경우에도 안전하게 '미등록'을 반환하도록 `profile` 딕셔너리의 'email' 값을 얻는 식을 적어라.",
+      "answer": "profile.get('email', '미등록')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "profile",
+          "get",
+          "email",
+          "미등록"
+        ],
+        "requiredEvaluationElements": [
+          "get",
+          "email",
+          "기본값"
+        ]
+      },
+      "sourceRow": 76
+    },
+    "PY-INT-02/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "입력 문자열 양끝의 공백을 제거하는 메서드와 예시 코드를 적어라.",
+      "answer": "cleaned = user_text.strip()",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "strip"
+        ],
+        "requiredEvaluationElements": [
+          "strip",
+          "앞뒤 공백 제거"
+        ]
+      },
+      "sourceRow": 79
+    },
+    "PY-INT-02/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "쉼표로 구분된 `'red,blue,green'`을 문자열 세 개의 리스트로 만드는 코드를 작성하라.",
+      "answer": "colors = 'red,blue,green'.split(',')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "split",
+          ","
+        ],
+        "requiredEvaluationElements": [
+          "split(',')",
+          "리스트 생성"
+        ]
+      },
+      "sourceRow": 80
+    },
+    "PY-INT-02/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "문자열을 모두 소문자로 통일하는 이유와 코드를 설명하라.",
+      "answer": "대소문자 차이 없이 비교하기 위해 text.lower()로 변환한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "lower"
+        ],
+        "requiredEvaluationElements": [
+          "lower",
+          "비교 일관성"
+        ]
+      },
+      "sourceRow": 81
+    },
+    "PY-INT-02/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`replace()`로 전화번호 `'010-1234-5678'`의 하이픈을 없애는 코드를 작성하라.",
+      "answer": "phone = '010-1234-5678'.replace('-', '')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "replace",
+          "-"
+        ],
+        "requiredEvaluationElements": [
+          "replace",
+          "'-' 제거"
+        ]
+      },
+      "sourceRow": 82
+    },
+    "PY-INT-02/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "리스트 `parts = ['2026','11','20']`을 날짜 문자열 `'2026-11-20'`으로 합치는 코드를 작성하라.",
+      "answer": "date_text = '-'.join(parts)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "join",
+          "-"
+        ],
+        "requiredEvaluationElements": [
+          "join",
+          "구분자 '-'"
+        ]
+      },
+      "sourceRow": 83
+    },
+    "PY-INT-02/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "`startswith()`와 `endswith()`의 검사 대상 차이를 설명하라.",
+      "answer": "startswith는 문자열의 앞부분이 주어진 문자로 시작하는지, endswith는 뒷부분으로 끝나는지 확인한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "앞부분",
+          "뒷부분"
+        ],
+        "requiredEvaluationElements": [
+          "시작 부분",
+          "끝 부분"
+        ]
+      },
+      "sourceRow": 84
+    },
+    "PY-INT-02/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "`'programming'.count('m')`의 결과와 이유를 설명하라.",
+      "answer": "2이다. 문자열 안에 m이 두 번 들어 있기 때문이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "2"
+        ],
+        "requiredEvaluationElements": [
+          "count",
+          "결과 2"
+        ]
+      },
+      "sourceRow": 85
+    },
+    "PY-INT-02/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "사용자 입력 `answer`가 'YES'나 'yes'여도 동일하게 비교되도록 하는 코드를 작성하라.",
+      "answer": "if answer.lower() == 'yes':\n    print('확인')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "lower",
+          "yes"
+        ],
+        "requiredEvaluationElements": [
+          "lower",
+          "'yes' 비교"
+        ]
+      },
+      "sourceRow": 86
+    },
+    "PY-INT-02/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS_AND_EXPLAIN",
+      "stem": "`find()` 메서드가 하는 일을 설명하고 대상 문자열이 없을 때의 반환값을 적어라.",
+      "answer": "문자열에서 부분 문자열의 첫 위치를 찾으며, 없으면 -1을 반환한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "위치",
+          "-1"
+        ],
+        "requiredEvaluationElements": [
+          "위치 찾기",
+          "없으면 -1"
+        ]
+      },
+      "sourceRow": 87
+    },
+    "PY-INT-02/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "문자열 `'  Alice, Bob  '`에서 바깥 공백을 제거한 후 쉼표를 기준으로 나누는 한 줄의 코드를 적어라.",
+      "answer": "names = '  Alice, Bob  '.strip().split(',')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "strip",
+          "split"
+        ],
+        "requiredEvaluationElements": [
+          "strip",
+          "split(',')",
+          "순서"
+        ]
+      },
+      "sourceRow": 88
+    },
+    "PY-INT-03/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "두 정수를 더해 결과를 반환하는 함수 `add(a, b)`를 작성하라.",
+      "answer": "def add(a, b):\n    return a + b",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "def",
+          "add",
+          "a",
+          "b",
+          "return"
+        ],
+        "requiredEvaluationElements": [
+          "def",
+          "매개변수 a,b",
+          "return"
+        ]
+      },
+      "sourceRow": 91
+    },
+    "PY-INT-03/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`def welcome(name): ...`를 정의한 뒤 '수진'을 키워드 인자로 전달하여 호출하는 표현을 적어라.",
+      "answer": "welcome(name='수진')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "welcome",
+          "name",
+          "수진"
+        ],
+        "requiredEvaluationElements": [
+          "함수 호출",
+          "name=",
+          "'수진'"
+        ]
+      },
+      "sourceRow": 92
+    },
+    "PY-INT-03/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "`print()`로 값을 출력하는 것과 `return`으로 반환하는 것의 차이를 설명하라.",
+      "answer": "print는 화면에 표시하고 return은 값을 호출한 코드에 돌려줘서 이후 계산 등에 재사용할 수 있게 한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "화면",
+          "재사용"
+        ],
+        "requiredEvaluationElements": [
+          "출력",
+          "반환",
+          "재사용"
+        ]
+      },
+      "sourceRow": 93
+    },
+    "PY-INT-03/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "가격에 10% 할인을 적용한 가격을 반환하는 `discount(price)` 함수를 작성하라.",
+      "answer": "def discount(price):\n    return price * 0.9",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "def",
+          "discount",
+          "price",
+          "return"
+        ],
+        "requiredEvaluationElements": [
+          "함수 정의",
+          "가격 매개변수",
+          "할인 계산",
+          "return"
+        ]
+      },
+      "sourceRow": 94
+    },
+    "PY-INT-03/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "함수의 기본 매개변수 값이 어떤 역할을 하는지 설명하라.",
+      "answer": "호출할 때 해당 인자를 생략하면 함수 정의에서 설정한 기본값을 사용한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "생략"
+        ],
+        "requiredEvaluationElements": [
+          "인자 생략",
+          "기본값 적용"
+        ]
+      },
+      "sourceRow": 95
+    },
+    "PY-INT-03/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "지역 변수와 전역 변수의 기본적인 사용 범위 차이를 설명하라.",
+      "answer": "지역 변수는 주로 정의된 함수 안에서 쓰고, 전역 변수는 모듈 수준에서 정의되어 함수 바깥에서도 접근할 수 있다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "함수 안",
+          "모듈"
+        ],
+        "requiredEvaluationElements": [
+          "함수 내부",
+          "모듈 수준"
+        ]
+      },
+      "sourceRow": 96
+    },
+    "PY-INT-03/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "표준 모듈 math를 불러와 16의 제곱근을 계산하는 코드를 작성하라.",
+      "answer": "import math\nvalue = math.sqrt(16)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "import",
+          "math",
+          "sqrt",
+          "16"
+        ],
+        "requiredEvaluationElements": [
+          "import",
+          "math.sqrt",
+          "결과 4"
+        ]
+      },
+      "sourceRow": 97
+    },
+    "PY-INT-03/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "`from random import randint`로 1부터 6까지의 무작위 정수를 하나 구하는 코드를 작성하라.",
+      "answer": "from random import randint\ndice = randint(1, 6)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "from",
+          "import",
+          "randint",
+          "1",
+          "6"
+        ],
+        "requiredEvaluationElements": [
+          "from-import",
+          "randint(1,6)"
+        ]
+      },
+      "sourceRow": 98
+    },
+    "PY-INT-03/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "반복해서 사용하는 계산을 함수로 분리하면 무엇이 좋은지 설명하라.",
+      "answer": "중복 코드를 줄이고, 계산을 한 곳에서 수정할 수 있으며 여러 위치에서 재사용할 수 있다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "중복",
+          "재사용"
+        ],
+        "requiredEvaluationElements": [
+          "중복 감소",
+          "수정 편의",
+          "재사용"
+        ]
+      },
+      "sourceRow": 99
+    },
+    "PY-INT-03/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "difficulty": "EASY",
+      "shortAnswerKind": "WORDS",
+      "stem": "함수 `def area(width, height): return width * height`의 매개변수와 `area(3, 5)` 호출의 인자를 각각 적어라.",
+      "answer": "매개변수는 width, height이고 인자는 3, 5이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "width",
+          "height",
+          "3",
+          "5"
+        ],
+        "requiredEvaluationElements": [
+          "매개변수 width,height",
+          "인자 3,5"
+        ]
+      },
+      "sourceRow": 100
+    },
+    "PY-ADV-01/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "제품 이름 name과 가격 price를 저장하는 Product 클래스의 생성자 코드를 작성하라.",
+      "answer": "class Product:\n    def __init__(self, name, price):\n        self.name = name\n        self.price = price",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "class",
+          "Product",
+          "__init__",
+          "self",
+          "name",
+          "price"
+        ],
+        "requiredEvaluationElements": [
+          "class",
+          "__init__",
+          "self.name",
+          "self.price"
+        ]
+      },
+      "sourceRow": 103
+    },
+    "PY-ADV-01/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "클래스와 인스턴스의 관계를 설명하라.",
+      "answer": "클래스는 공통 속성과 메서드를 정의하는 설계이고, 인스턴스는 그 클래스로부터 생성된 각각의 객체다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "설계",
+          "객체"
+        ],
+        "requiredEvaluationElements": [
+          "설계",
+          "개별 객체"
+        ]
+      },
+      "sourceRow": 104
+    },
+    "PY-ADV-01/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "인스턴스 메서드의 self가 하는 역할을 설명하라.",
+      "answer": "self는 메서드가 호출된 인스턴스를 참조하여 그 인스턴스의 속성과 다른 메서드에 접근할 때 사용한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "self",
+          "인스턴스"
+        ],
+        "requiredEvaluationElements": [
+          "현재 인스턴스",
+          "속성 접근"
+        ]
+      },
+      "sourceRow": 105
+    },
+    "PY-ADV-01/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "`Account` 클래스의 인스턴스 변수 balance를 증가시키는 `deposit(self, amount)` 메서드를 작성하라.",
+      "answer": "def deposit(self, amount):\n    self.balance += amount",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "deposit",
+          "self.balance",
+          "amount"
+        ],
+        "requiredEvaluationElements": [
+          "self.balance",
+          "amount",
+          "증가"
+        ]
+      },
+      "sourceRow": 106
+    },
+    "PY-ADV-01/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "인스턴스 변수와 클래스 변수의 일반적인 차이를 설명하라.",
+      "answer": "인스턴스 변수는 객체마다 별도로 갖는 값이고, 클래스 변수는 클래스에 속해 여러 인스턴스가 공유할 수 있는 값이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "별도",
+          "공유"
+        ],
+        "requiredEvaluationElements": [
+          "개별 상태",
+          "공유 상태"
+        ]
+      },
+      "sourceRow": 107
+    },
+    "PY-ADV-01/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "기존 Vehicle 클래스를 상속하는 Bus 클래스를 선언하는 첫 줄을 적어라.",
+      "answer": "class Bus(Vehicle):",
+      "ANSWER_RULE": {
+        "mode": "EXACT"
+      },
+      "sourceRow": 108
+    },
+    "PY-ADV-01/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "상속을 사용해 중복 코드를 줄이는 원리를 설명하라.",
+      "answer": "공통 기능을 부모 클래스에 정의하고 자식 클래스가 이를 물려받아 필요한 부분만 추가·수정하므로 중복이 줄어든다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "공통",
+          "물려받"
+        ],
+        "requiredEvaluationElements": [
+          "부모의 공통 기능",
+          "자식 재사용",
+          "중복 감소"
+        ]
+      },
+      "sourceRow": 109
+    },
+    "PY-ADV-01/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "메서드 오버라이딩은 무엇인지 설명하라.",
+      "answer": "자식 클래스가 부모에게서 상속받은 메서드와 같은 이름의 메서드를 다시 정의해 동작을 바꾸는 것이다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "같은 이름",
+          "자식",
+          "다시 정의"
+        ],
+        "requiredEvaluationElements": [
+          "같은 이름",
+          "자식 재정의"
+        ]
+      },
+      "sourceRow": 110
+    },
+    "PY-ADV-01/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "상속 관계에서 `super().__init__(name)`을 호출하는 이유를 설명하라.",
+      "answer": "자식 클래스 생성자에서 부모 클래스의 초기화 작업을 실행하기 위해 사용한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "부모",
+          "초기화"
+        ],
+        "requiredEvaluationElements": [
+          "부모 생성자 호출",
+          "초기화 재사용"
+        ]
+      },
+      "sourceRow": 111
+    },
+    "PY-ADV-01/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_CODE",
+      "stem": "`class User`를 정의한 후 이름이 '민수'인 인스턴스를 만들고 변수 user에 저장하는 형태를 적어라. 생성자는 이름 인자를 받는다.",
+      "answer": "user = User('민수')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "user",
+          "User",
+          "민수"
+        ],
+        "requiredEvaluationElements": [
+          "User 호출",
+          "'민수' 전달",
+          "변수 저장"
+        ]
+      },
+      "sourceRow": 112
+    },
+    "PY-ADV-02/S01": {
+      "sourceQuestionId": "S01",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "UTF-8 텍스트 파일 notes.txt를 열어 전체 내용을 읽는 코드를 `with` 문으로 작성하라.",
+      "answer": "with open('notes.txt', 'r', encoding='utf-8') as f:\n    text = f.read()",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "with",
+          "open",
+          "notes.txt",
+          "r",
+          "utf-8",
+          "read"
+        ],
+        "requiredEvaluationElements": [
+          "with open",
+          "r 모드",
+          "utf-8",
+          "read"
+        ]
+      },
+      "sourceRow": 115
+    },
+    "PY-ADV-02/S02": {
+      "sourceQuestionId": "S02",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "파일 열기 모드 `r`, `w`, `a`의 차이를 설명하라.",
+      "answer": "r은 읽기, w는 새로 쓰기(기존 내용 덮어쓰기), a는 기존 내용 뒤에 추가하기에 사용한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "읽기",
+          "덮어쓰기",
+          "추가"
+        ],
+        "requiredEvaluationElements": [
+          "읽기",
+          "덮어쓰기",
+          "추가"
+        ]
+      },
+      "sourceRow": 116
+    },
+    "PY-ADV-02/S03": {
+      "sourceQuestionId": "S03",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "`with open(...) as f` 형태를 사용할 때 얻는 장점을 설명하라.",
+      "answer": "작업 블록을 벗어날 때 파일을 자동으로 닫아 자원 누수를 줄인다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "자동",
+          "닫",
+          "자원"
+        ],
+        "requiredEvaluationElements": [
+          "자동 닫기",
+          "자원 관리"
+        ]
+      },
+      "sourceRow": 117
+    },
+    "PY-ADV-02/S04": {
+      "sourceQuestionId": "S04",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "기존 diary.txt 끝에 '오늘 공부함\\n'을 추가하는 코드를 작성하라.",
+      "answer": "with open('diary.txt', 'a', encoding='utf-8') as f:\n    f.write('오늘 공부함\\n')",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "with",
+          "diary.txt",
+          "a",
+          "write",
+          "\\n"
+        ],
+        "requiredEvaluationElements": [
+          "a 모드",
+          "write",
+          "줄바꿈",
+          "encoding"
+        ]
+      },
+      "sourceRow": 118
+    },
+    "PY-ADV-02/S05": {
+      "sourceQuestionId": "S05",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "텍스트 파일에서 `read()`와 `readline()`의 차이를 설명하라.",
+      "answer": "read()는 현재 위치부터 남은 내용을 읽고, readline()은 한 줄을 읽는다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "남은 내용",
+          "한 줄"
+        ],
+        "requiredEvaluationElements": [
+          "전체/남은 내용",
+          "한 줄"
+        ]
+      },
+      "sourceRow": 119
+    },
+    "PY-ADV-02/S06": {
+      "sourceQuestionId": "S06",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "이미지 파일 image.png를 바이너리 모드로 읽어 bytes에 저장하는 코드를 작성하라.",
+      "answer": "with open('image.png', 'rb') as f:\n    image_bytes = f.read()",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "image.png",
+          "rb",
+          "read"
+        ],
+        "requiredEvaluationElements": [
+          "rb 모드",
+          "read",
+          "bytes"
+        ]
+      },
+      "sourceRow": 120
+    },
+    "PY-ADV-02/S07": {
+      "sourceQuestionId": "S07",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_EXPLAIN",
+      "stem": "문자열의 `encode()`와 bytes의 `decode()`가 서로 어떤 변환을 수행하는지 설명하라.",
+      "answer": "encode는 문자열을 지정한 문자 인코딩의 bytes로 바꾸고, decode는 bytes를 문자열로 복원한다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "bytes",
+          "문자열",
+          "인코딩"
+        ],
+        "requiredEvaluationElements": [
+          "str→bytes",
+          "bytes→str",
+          "인코딩 일치"
+        ]
+      },
+      "sourceRow": 121
+    },
+    "PY-ADV-02/S08": {
+      "sourceQuestionId": "S08",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "한 줄을 쓸 때 다음 줄부터 다른 내용을 기록하려면 무엇을 추가해야 하는지 설명하라.",
+      "answer": "write할 문자열 끝에 줄바꿈 문자 \\n을 넣어야 한다. write는 자동 줄바꿈을 하지 않는다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "\\n"
+        ],
+        "requiredEvaluationElements": [
+          "\\n",
+          "자동 줄바꿈 없음"
+        ]
+      },
+      "sourceRow": 122
+    },
+    "PY-ADV-02/S09": {
+      "sourceQuestionId": "S09",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "LONG_CODE",
+      "stem": "정수 500을 4바이트 리틀 엔디언 부호 있는 정수로 저장할 때 `struct.pack()`을 사용하는 예시를 작성하라.",
+      "answer": "import struct\ndata = struct.pack('<i', 500)",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "struct",
+          "pack",
+          "<i",
+          "500"
+        ],
+        "requiredEvaluationElements": [
+          "struct import",
+          "<i",
+          "500",
+          "bytes 변환"
+        ]
+      },
+      "sourceRow": 123
+    },
+    "PY-ADV-02/S10": {
+      "sourceQuestionId": "S10",
+      "conceptId": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "difficulty": "MEDIUM",
+      "shortAnswerKind": "SHORT_EXPLAIN",
+      "stem": "pickle로 저장된 파일을 읽을 때 안전 측면에서 주의할 점을 설명하라.",
+      "answer": "출처를 신뢰하지 못하는 pickle 파일은 읽지 않아야 한다. pickle 역직렬화는 임의 코드 실행으로 이어질 수 있다.",
+      "ANSWER_RULE": {
+        "mode": "AI_REVIEW",
+        "requiredKeywords": [
+          "신뢰",
+          "코드 실행"
+        ],
+        "requiredEvaluationElements": [
+          "신뢰할 수 없는 파일 금지",
+          "코드 실행 위험"
+        ]
+      },
+      "sourceRow": 124
+    }
+  }
+}

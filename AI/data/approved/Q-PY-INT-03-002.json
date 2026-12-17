@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-002",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`def double(x): return x*2`에서 `double(4)`의 반환값은?",
+  "options": {
+    "RIGHT": "8",
+    "WRONG_ANS_1": "None",
+    "WRONG_ANS_2": "2",
+    "WRONG_ANS_3": "16",
+    "WRONG_ANS_4": "4"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "8",
+  "explanation": "매개변수 x에 4가 전달되어 8을 반환한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "323226"
+}

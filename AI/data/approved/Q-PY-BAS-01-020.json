@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-020",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "장바구니 상품 개수를 변수에 저장한다면 `a`보다 `item_count`가 나은 이유를 설명하라.",
+  "answer": "item_count는 변수 이름의 의미가 명확하여 저장된 값이 상품 개수임을 알 수 있고, 코드를 읽고 수정하기 쉽다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "의미",
+      "명확",
+      "알 수 있"
+    ],
+    "requiredEvaluationElements": [
+      "의미 전달",
+      "가독성 또는 유지보수성"
+    ]
+  },
+  "explanation": "의미 전달; 가독성 또는 유지보수성",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "516414"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-009",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`is_active = False`의 값이 속하는 자료형은?",
+  "options": {
+    "RIGHT": "bool",
+    "WRONG_ANS_1": "float",
+    "WRONG_ANS_2": "str"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "bool",
+  "explanation": "False는 불 자료형 값이다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "434639"
+}

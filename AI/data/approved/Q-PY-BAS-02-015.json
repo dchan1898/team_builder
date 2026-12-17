@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-015",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "현재 잔액이 50000원인 balance에서 12000원을 결제했을 때 값을 갱신하는 코드를 작성하라.",
+  "answer": "balance = 50000\nbalance -= 12000",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "balance",
+      "50000",
+      "12000",
+      "-="
+    ],
+    "requiredEvaluationElements": [
+      "초깃값",
+      "-= 12000",
+      "결과 38000"
+    ]
+  },
+  "explanation": "초깃값; -= 12000; 결과 38000",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "100798"
+}

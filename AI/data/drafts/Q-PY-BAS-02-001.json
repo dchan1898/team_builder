@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-001",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`price = 8000; delivery = 2500`일 때 `price + delivery`의 값은?",
+  "options": {
+    "RIGHT": "10500",
+    "WRONG_ANS_1": "8000",
+    "WRONG_ANS_2": "5500"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "10500",
+  "explanation": "더하기 연산자는 두 금액을 합산한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M01",
+  "approvalStatus": "DRAFT"
+}

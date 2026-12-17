@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-007",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`12 / 3`의 결과로 가장 알맞은 것은?",
+  "options": {
+    "RIGHT": "4.0",
+    "WRONG_ANS_1": "0",
+    "WRONG_ANS_2": "1.0"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "4.0",
+  "explanation": "/는 나눗셈을 수행하며 실수형 결과를 반환한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "074049"
+}

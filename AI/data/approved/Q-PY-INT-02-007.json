@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-007",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`'banana'.count('a')`의 결과는?",
+  "options": {
+    "RIGHT": "3",
+    "WRONG_ANS_1": "4",
+    "WRONG_ANS_2": "2"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "3",
+  "explanation": "banana에 a는 세 번 나타난다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "200189"
+}

@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "decision": "2-4_A_KEEP_ASSESSMENT_POLICY_AND_ADD_REQUIRED_QUESTIONS",
+  "assessmentPolicyFile": "AI/specs/assessment-policies.json",
+  "approvedQuestionDirectory": "AI/data/approved",
+  "approvedQuestionCount": 200,
+  "evaluated": {
+    "BASIC": {
+      "policyMode": "PROMOTION",
+      "approvedQuestionCounts": {
+        "EASY": 26,
+        "MEDIUM": 14,
+        "HARD": 0,
+        "VERY_HARD": 0
+      },
+      "quotaLowerBound": {
+        "EASY": 2,
+        "MEDIUM": 2
+      },
+      "minimumAdditionalApprovedQuestionsByDifficulty": {
+        "EASY": 0,
+        "MEDIUM": 0
+      },
+      "meetsMinimumQuota": true
+    },
+    "BEGINNER": {
+      "policyMode": "PROMOTION",
+      "approvedQuestionCounts": {
+        "EASY": 21,
+        "MEDIUM": 18,
+        "HARD": 21,
+        "VERY_HARD": 0
+      },
+      "quotaLowerBound": {
+        "EASY": 3,
+        "MEDIUM": 3,
+        "HARD": 2
+      },
+      "minimumAdditionalApprovedQuestionsByDifficulty": {
+        "EASY": 0,
+        "MEDIUM": 0,
+        "HARD": 0
+      },
+      "meetsMinimumQuota": true
+    },
+    "INTERMEDIATE": {
+      "policyMode": "PROMOTION",
+      "approvedQuestionCounts": {
+        "EASY": 15,
+        "MEDIUM": 15,
+        "HARD": 15,
+        "VERY_HARD": 15
+      },
+      "quotaLowerBound": {
+        "EASY": 3,
+        "MEDIUM": 5,
+        "HARD": 4,
+        "VERY_HARD": 1
+      },
+      "minimumAdditionalApprovedQuestionsByDifficulty": {
+        "EASY": 0,
+        "MEDIUM": 0,
+        "HARD": 0,
+        "VERY_HARD": 0
+      },
+      "meetsMinimumQuota": true
+    },
+    "ADVANCED": {
+      "policyMode": "LEVEL",
+      "approvedQuestionCounts": {
+        "EASY": 0,
+        "MEDIUM": 14,
+        "HARD": 12,
+        "VERY_HARD": 14
+      },
+      "quotaLowerBound": {
+        "MEDIUM": 2,
+        "HARD": 4,
+        "VERY_HARD": 2
+      },
+      "minimumAdditionalApprovedQuestionsByDifficulty": {
+        "MEDIUM": 0,
+        "HARD": 0,
+        "VERY_HARD": 0
+      },
+      "meetsMinimumQuota": true
+    }
+  },
+  "minimumAdditionalItemsToMeetOneQuotaVector": 0,
+  "minimumIsSufficientForProduction": false,
+  "minimumLimitation": "Concept allocation, non-reuse, exam history and score coverage can require more items.",
+  "newQuestionsAuthored": 0,
+  "newQuestionsApproved": 0,
+  "affectedModesReady": false,
+  "gate": "Do not start evaluation requiring unavailable difficulty; retain quotas and user-review any new questions",
+  "operationalStatus": "DIFFICULTY_QUOTAS_MET_BUT_END_TO_END_ASSESSMENT_NOT_VERIFIED"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-013",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "점수가 90 이상이면 'A', 80 이상이면 'B', 그 외에는 'C'를 출력하는 코드를 작성하라. 변수는 score이다.",
+  "answer": "if score >= 90:\n    print('A')\nelif score >= 80:\n    print('B')\nelse:\n    print('C')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "if",
+      "elif",
+      "else",
+      "90",
+      "80"
+    ],
+    "requiredEvaluationElements": [
+      "90 이상 우선",
+      "elif 80 이상",
+      "else"
+    ]
+  },
+  "explanation": "90 이상 우선; elif 80 이상; else",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "535865"
+}

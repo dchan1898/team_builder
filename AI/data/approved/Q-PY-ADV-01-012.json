@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-012",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "클래스와 인스턴스의 관계를 설명하라.",
+  "answer": "클래스는 공통 속성과 메서드를 정의하는 설계이고, 인스턴스는 그 클래스로부터 생성된 각각의 객체다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "설계",
+      "객체"
+    ],
+    "requiredEvaluationElements": [
+      "설계",
+      "개별 객체"
+    ]
+  },
+  "explanation": "설계; 개별 객체",
+  "equivalenceGroupId": "EQ-PY-ADV-01-S02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "206408"
+}

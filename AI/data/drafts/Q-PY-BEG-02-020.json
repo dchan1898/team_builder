@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-020",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "조건식 `password_ok and account_active`를 사용해 두 조건이 모두 참일 때만 '로그인 성공'을 출력하는 코드를 작성하라.",
+  "answer": "if password_ok and account_active:\n    print('로그인 성공')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "if",
+      "password_ok",
+      "account_active",
+      "and"
+    ],
+    "requiredEvaluationElements": [
+      "if",
+      "and",
+      "두 조건 동시 확인"
+    ]
+  },
+  "explanation": "if; and; 두 조건 동시 확인",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S10",
+  "approvalStatus": "DRAFT"
+}

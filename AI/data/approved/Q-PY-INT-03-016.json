@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-016",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "지역 변수와 전역 변수의 기본적인 사용 범위 차이를 설명하라.",
+  "answer": "지역 변수는 주로 정의된 함수 안에서 쓰고, 전역 변수는 모듈 수준에서 정의되어 함수 바깥에서도 접근할 수 있다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "함수 안",
+      "모듈"
+    ],
+    "requiredEvaluationElements": [
+      "함수 내부",
+      "모듈 수준"
+    ]
+  },
+  "explanation": "함수 내부; 모듈 수준",
+  "equivalenceGroupId": "EQ-PY-INT-03-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "516160"
+}

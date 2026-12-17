@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-011",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "UTF-8 텍스트 파일 notes.txt를 열어 전체 내용을 읽는 코드를 `with` 문으로 작성하라.",
+  "answer": "with open('notes.txt', 'r', encoding='utf-8') as f:\n    text = f.read()",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "with",
+      "open",
+      "notes.txt",
+      "r",
+      "utf-8",
+      "read"
+    ],
+    "requiredEvaluationElements": [
+      "with open",
+      "r 모드",
+      "utf-8",
+      "read"
+    ]
+  },
+  "explanation": "with open; r 모드; utf-8; read",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S01",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-017",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`elif`가 여러 개 있을 때 조건이 동시에 참이면 어떤 블록이 실행되는가?",
+  "answer": "위에서부터 확인하여 처음으로 참인 조건의 블록만 실행된다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "참"
+    ],
+    "requiredEvaluationElements": [
+      "첫 참 분기",
+      "다른 분기는 실행 안 함"
+    ]
+  },
+  "explanation": "첫 참 분기; 다른 분기는 실행 안 함",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "897880"
+}

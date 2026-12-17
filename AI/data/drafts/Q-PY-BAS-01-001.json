@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-001",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "사용자 수를 저장할 변수 이름으로 문법상 올바른 것은?",
+  "options": {
+    "RIGHT": "user_count",
+    "WRONG_ANS_1": "2users",
+    "WRONG_ANS_2": "user-count"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "user_count",
+  "explanation": "영문자 또는 밑줄로 시작할 수 있고 이름 안에 밑줄을 사용할 수 있다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M01",
+  "approvalStatus": "DRAFT"
+}

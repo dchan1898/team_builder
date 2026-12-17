@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-007",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "리스트 `['a','b','c']`의 항목을 순서대로 처리하기 적합한 구문은?",
+  "options": {
+    "RIGHT": "for item in ['a','b','c']:",
+    "WRONG_ANS_1": "while item in 3:",
+    "WRONG_ANS_2": "if item in 3:"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "for item in ['a','b','c']:",
+  "explanation": "for는 반복 가능한 자료의 요소를 순회한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "942218"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-011",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "입력 문자열 양끝의 공백을 제거하는 메서드와 예시 코드를 적어라.",
+  "answer": "cleaned = user_text.strip()",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "strip"
+    ],
+    "requiredEvaluationElements": [
+      "strip",
+      "앞뒤 공백 제거"
+    ]
+  },
+  "explanation": "strip; 앞뒤 공백 제거",
+  "equivalenceGroupId": "EQ-PY-INT-02-S01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "062799"
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-018",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "나이가 19세 이상이면 '성인', 13세 이상이면 '청소년', 그렇지 않으면 '어린이'를 출력하는 분기를 작성하라.",
+  "answer": "if age >= 19:\n    print('성인')\nelif age >= 13:\n    print('청소년')\nelse:\n    print('어린이')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "if",
+      "elif",
+      "else",
+      "19",
+      "13"
+    ],
+    "requiredEvaluationElements": [
+      "19 기준",
+      "13 기준",
+      "순서",
+      "else"
+    ]
+  },
+  "explanation": "19 기준; 13 기준; 순서; else",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "508283"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-006",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`self.balance`에 값을 저장하면 일반적으로 어디에 속하는가?",
+  "options": {
+    "RIGHT": "각 인스턴스의 속성",
+    "WRONG_ANS_1": "항상 모든 인스턴스가 공유하는 클래스 속성",
+    "WRONG_ANS_2": "모듈 이름",
+    "WRONG_ANS_3": "파일 이름",
+    "WRONG_ANS_4": "지역 함수 이름"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "각 인스턴스의 속성",
+  "explanation": "self에 속성을 할당하면 그 인스턴스의 상태가 된다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M06",
+  "approvalStatus": "DRAFT"
+}

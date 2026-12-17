@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-020",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "함수 `def area(width, height): return width * height`의 매개변수와 `area(3, 5)` 호출의 인자를 각각 적어라.",
+  "answer": "매개변수는 width, height이고 인자는 3, 5이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "width",
+      "height",
+      "3",
+      "5"
+    ],
+    "requiredEvaluationElements": [
+      "매개변수 width,height",
+      "인자 3,5"
+    ]
+  },
+  "explanation": "매개변수 width,height; 인자 3,5",
+  "equivalenceGroupId": "EQ-PY-INT-03-S10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "273796"
+}

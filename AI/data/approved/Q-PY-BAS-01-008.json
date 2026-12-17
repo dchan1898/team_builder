@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-008",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "코드 `x = 10; y = x; x = 12` 실행 후 y의 값은?",
+  "options": {
+    "RIGHT": "10",
+    "WRONG_ANS_1": "22",
+    "WRONG_ANS_2": "오류",
+    "WRONG_ANS_3": "0",
+    "WRONG_ANS_4": "12"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "10",
+  "explanation": "정수 값을 변수 y에 대입한 뒤 x를 바꿔도 y의 값은 바뀌지 않는다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "545346"
+}

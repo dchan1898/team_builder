@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-015",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`price = 1200` 다음에 `price = 1500`을 실행하면 price에 어떤 값이 남는지 이유와 함께 설명하라.",
+  "answer": "price에는 1500이 남는다. 두 번째 대입문이 같은 변수에 새 값을 대입하기 때문이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "1500"
+    ],
+    "requiredEvaluationElements": [
+      "최종값 1500",
+      "재대입 설명"
+    ]
+  },
+  "explanation": "최종값 1500; 재대입 설명",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "701500"
+}

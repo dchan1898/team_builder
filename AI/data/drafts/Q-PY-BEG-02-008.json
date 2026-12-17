@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-008",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`total = 9000`이고 10000원 이상이면 사은품을 주는 if 조건의 적절한 표현은?",
+  "options": {
+    "RIGHT": "total >= 10000",
+    "WRONG_ANS_1": "total != 10000",
+    "WRONG_ANS_2": "total <= 10000",
+    "WRONG_ANS_3": "total + 10000",
+    "WRONG_ANS_4": "total = 10000"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "total >= 10000",
+  "explanation": ">=는 기준을 포함한 이상 비교다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M08",
+  "approvalStatus": "DRAFT"
+}

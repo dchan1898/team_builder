@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-002",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`class Dog: ...` 정의 후 인스턴스를 만드는 표현은?",
+  "options": {
+    "RIGHT": "dog = Dog()",
+    "WRONG_ANS_1": "dog = class Dog",
+    "WRONG_ANS_2": "dog = new Dog",
+    "WRONG_ANS_3": "dog = Dog",
+    "WRONG_ANS_4": "Dog = dog()"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "dog = Dog()",
+  "explanation": "클래스를 호출해 인스턴스를 생성한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M02",
+  "approvalStatus": "DRAFT"
+}

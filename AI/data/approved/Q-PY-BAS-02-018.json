@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-018",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`a = 4; a *= 3`의 실행 결과와 같은 의미의 일반 대입문을 적어라.",
+  "answer": "a = a * 3 이며 실행 후 a는 12이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "a",
+      "*",
+      "3",
+      "12"
+    ],
+    "requiredEvaluationElements": [
+      "a * 3",
+      "결과 12"
+    ]
+  },
+  "explanation": "a * 3; 결과 12",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "248251"
+}

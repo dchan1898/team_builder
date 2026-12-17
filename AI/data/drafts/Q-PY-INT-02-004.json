@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-004",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`'2026-11-20'.replace('-', '/')`의 결과는?",
+  "options": {
+    "RIGHT": "'2026/11/20'",
+    "WRONG_ANS_1": "'2026//11//20'",
+    "WRONG_ANS_2": "'2026 11 20'",
+    "WRONG_ANS_3": "오류",
+    "WRONG_ANS_4": "'2026-11-20'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "'2026/11/20'",
+  "explanation": "replace는 지정한 부분 문자열을 바꾼다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M04",
+  "approvalStatus": "DRAFT"
+}

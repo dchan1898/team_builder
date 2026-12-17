@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-010",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`total = 1500 * 3 + 500`의 결과는?",
+  "options": {
+    "RIGHT": "5000",
+    "WRONG_ANS_1": "3500",
+    "WRONG_ANS_2": "6000",
+    "WRONG_ANS_3": "2000",
+    "WRONG_ANS_4": "4500"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "5000",
+  "explanation": "곱셈을 먼저 계산한 후 500을 더한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M10",
+  "approvalStatus": "DRAFT"
+}

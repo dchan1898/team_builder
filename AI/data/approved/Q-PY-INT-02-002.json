@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-002",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`'apple,banana,pear'.split(',')`의 결과는?",
+  "options": {
+    "RIGHT": "['apple', 'banana', 'pear']",
+    "WRONG_ANS_1": "['apple,banana,pear']",
+    "WRONG_ANS_2": "오류",
+    "WRONG_ANS_3": "('apple','banana','pear')",
+    "WRONG_ANS_4": "'apple banana pear'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "['apple', 'banana', 'pear']",
+  "explanation": "split은 구분자를 기준으로 문자열을 나눠 리스트로 만든다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "419933"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-019",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "반복해서 사용하는 계산을 함수로 분리하면 무엇이 좋은지 설명하라.",
+  "answer": "중복 코드를 줄이고, 계산을 한 곳에서 수정할 수 있으며 여러 위치에서 재사용할 수 있다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "중복",
+      "재사용"
+    ],
+    "requiredEvaluationElements": [
+      "중복 감소",
+      "수정 편의",
+      "재사용"
+    ]
+  },
+  "explanation": "중복 감소; 수정 편의; 재사용",
+  "equivalenceGroupId": "EQ-PY-INT-03-S09",
+  "approvalStatus": "DRAFT"
+}

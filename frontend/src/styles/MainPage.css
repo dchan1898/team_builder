@@ -1,0 +1,155 @@
+.main-page {
+  width: 100%;
+  min-height: 100vh;
+
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.main-header {
+  width: 100%;
+  height: 83px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 35px;
+  box-sizing: border-box;
+
+  background-color: #a1a1a1;
+}
+
+.main-header-title {
+  margin: 0;
+
+  font-size: 28px;
+  font-weight: 400;
+
+  color: #000000;
+}
+
+.main-header-actions {
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-header-button {
+  height: 50px;
+
+  border: none;
+
+  background-color: #d9d9d9;
+
+  font-size: 16px;
+  color: #000000;
+
+  cursor: pointer;
+}
+
+.main-profile-button {
+  width: 120px;
+}
+
+.main-post-create-button {
+  width: 150px;
+}
+
+.post-list {
+  width: 900px;
+  height: calc(100vh - 83px);
+
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+
+  padding: 10px 0 15px;
+  box-sizing: border-box;
+
+  overflow-y: auto;
+}
+
+.post-card {
+  width: 800px;
+  height: 500px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 10px;
+
+  background-color: #d9d9d9;
+  color: #000000;
+  cursor: pointer;
+}
+
+.post-header {
+  width: 800px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 5px 10px;
+  box-sizing: border-box;
+
+  background-color: #b6b6b6;
+
+  color: #000000;
+}
+
+.post-title {
+  width: 780px;
+  height: 40px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  overflow: hidden;
+  white-space: nowrap;
+
+  font-size: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+.post-content-preview {
+  width: 780px;
+  height: 380px;
+  flex-shrink: 0;
+
+  background-color: #d9d9d9;
+
+  font-size: 24px;
+  color: #000000;
+}
+
+.post-tail {
+  width: 800px;
+  height: 50px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #b6b6b6;
+
+  font-size: 22px;
+  color: #000000;
+}
+
+.post-tail span {
+  padding: 0 10px;
+  box-sizing: border-box;
+}

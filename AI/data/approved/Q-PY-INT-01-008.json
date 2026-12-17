@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-008",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`nums = [2, 4, 6, 8]`에서 `nums[1:3]`의 결과는?",
+  "options": {
+    "RIGHT": "[4, 6]",
+    "WRONG_ANS_1": "[2, 4]",
+    "WRONG_ANS_2": "[2, 4, 6]",
+    "WRONG_ANS_3": "[4, 6, 8]",
+    "WRONG_ANS_4": "[6, 8]"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "[4, 6]",
+  "explanation": "슬라이싱은 시작 인덱스 포함, 끝 인덱스 제외다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "105320"
+}

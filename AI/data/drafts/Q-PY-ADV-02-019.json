@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-019",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "정수 500을 4바이트 리틀 엔디언 부호 있는 정수로 저장할 때 `struct.pack()`을 사용하는 예시를 작성하라.",
+  "answer": "import struct\ndata = struct.pack('<i', 500)",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "struct",
+      "pack",
+      "<i",
+      "500"
+    ],
+    "requiredEvaluationElements": [
+      "struct import",
+      "<i",
+      "500",
+      "bytes 변환"
+    ]
+  },
+  "explanation": "struct import; <i; 500; bytes 변환",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S09",
+  "approvalStatus": "DRAFT"
+}

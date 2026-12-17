@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-013",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`print()`로 값을 출력하는 것과 `return`으로 반환하는 것의 차이를 설명하라.",
+  "answer": "print는 화면에 표시하고 return은 값을 호출한 코드에 돌려줘서 이후 계산 등에 재사용할 수 있게 한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "화면",
+      "재사용"
+    ],
+    "requiredEvaluationElements": [
+      "출력",
+      "반환",
+      "재사용"
+    ]
+  },
+  "explanation": "출력; 반환; 재사용",
+  "equivalenceGroupId": "EQ-PY-INT-03-S03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "698315"
+}

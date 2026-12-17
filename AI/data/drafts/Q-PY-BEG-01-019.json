@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-019",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "0 이상의 정수 x에서 `x << 1`이 일반적으로 어떤 계산과 같은지 설명하라.",
+  "answer": "모든 비트를 왼쪽으로 한 칸 이동하며, 결과는 x * 2와 같다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "왼쪽",
+      "2"
+    ],
+    "requiredEvaluationElements": [
+      "왼쪽 시프트",
+      "2배"
+    ]
+  },
+  "explanation": "왼쪽 시프트; 2배",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S09",
+  "approvalStatus": "DRAFT"
+}

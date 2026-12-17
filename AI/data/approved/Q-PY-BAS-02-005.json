@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-005",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`2 ** 4`의 값은?",
+  "options": {
+    "RIGHT": "16",
+    "WRONG_ANS_1": "8",
+    "WRONG_ANS_2": "6"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "16",
+  "explanation": "**는 거듭제곱 연산자다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "107671"
+}

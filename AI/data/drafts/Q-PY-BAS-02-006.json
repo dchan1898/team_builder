@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-006",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`budget = 10000; budget -= 2500` 다음 budget 값은?",
+  "options": {
+    "RIGHT": "7500",
+    "WRONG_ANS_1": "10000",
+    "WRONG_ANS_2": "4000",
+    "WRONG_ANS_3": "2500",
+    "WRONG_ANS_4": "12500"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "7500",
+  "explanation": "`-=`는 기존 값에서 2500을 빼고 다시 저장한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M06",
+  "approvalStatus": "DRAFT"
+}

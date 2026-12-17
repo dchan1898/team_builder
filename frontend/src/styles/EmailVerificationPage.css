@@ -1,0 +1,140 @@
+.email-verification-page {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.email-verification-container {
+  width: 441px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+
+  padding: 30px 15px;
+  box-sizing: border-box;
+
+  background-color: rgba(217, 217, 217, 0.25);
+}
+
+.email-verification-description {
+  width: 100%;
+  height: 79px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 0 4px;
+  box-sizing: border-box;
+
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+  color: #000000;
+}
+
+.email-verification-description p {
+  margin: 0;
+}
+
+.email-verification-form {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.verification-code-field {
+  width: 410px;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 0 4px;
+  box-sizing: border-box;
+}
+
+.verification-code-label {
+  width: 104px;
+  height: 44px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 4px;
+  box-sizing: border-box;
+
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+}
+
+.verification-code-input {
+  width: 300px;
+  height: 44px;
+
+  padding: 0 10px;
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 0;
+  background-color: #d9d9d9;
+
+  font-size: 16px;
+  color: #000000;
+}
+
+.verification-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background-color: #ffffff;
+}
+
+.verification-button {
+  width: 171px;
+  height: 41px;
+
+  padding: 0 10px;
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 0;
+
+  background-color: #d9d9d9;
+
+  font-size: 16px;
+  color: #000000;
+  cursor: pointer;
+}
+
+.verification-status {
+  width: 411px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 4px;
+  box-sizing: border-box;
+
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  color: #000000;
+}

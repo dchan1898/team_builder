@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-001",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`for n in range(3): print(n)`이 출력하는 숫자 순서는?",
+  "options": {
+    "RIGHT": "0, 1, 2",
+    "WRONG_ANS_1": "0, 1, 2, 3",
+    "WRONG_ANS_2": "1, 2, 3"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "0, 1, 2",
+  "explanation": "range(3)은 0에서 2까지를 생성한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M01",
+  "approvalStatus": "DRAFT"
+}

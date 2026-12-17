@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-019",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "조건문에서 `else`를 생략해도 되는 경우를 설명하라.",
+  "answer": "조건이 참일 때만 특정 동작을 수행하고, 거짓일 때는 아무 동작도 하지 않아도 되는 경우에는 else를 생략할 수 있다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "거짓",
+      "동작"
+    ],
+    "requiredEvaluationElements": [
+      "조건 참 동작",
+      "거짓일 때 작업 불필요"
+    ]
+  },
+  "explanation": "조건 참 동작; 거짓일 때 작업 불필요",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "120637"
+}

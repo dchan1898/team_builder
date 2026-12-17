@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.gradle/
+build/
+.classpath
+.project
+.settings/
+.vscode/*.log
+.idea/

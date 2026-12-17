@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-005",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`stock = 0`일 때 `if stock > 0:` 블록은?",
+  "options": {
+    "RIGHT": "실행되지 않는다.",
+    "WRONG_ANS_1": "실행된다.",
+    "WRONG_ANS_2": "무한 반복된다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "실행되지 않는다.",
+  "explanation": "0은 0보다 크지 않다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M05",
+  "approvalStatus": "DRAFT"
+}

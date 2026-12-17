@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-003",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`not (3 > 8)`의 결과는?",
+  "options": {
+    "RIGHT": "True",
+    "WRONG_ANS_1": "False",
+    "WRONG_ANS_2": "오류"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "True",
+  "explanation": "3 > 8은 거짓이므로 not의 결과는 참이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M03",
+  "approvalStatus": "DRAFT"
+}

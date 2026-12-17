@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-019",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`numbers = [10,20,30,40]`에서 인덱스 1부터 2까지의 요소를 새로운 리스트로 얻는 식을 적어라.",
+  "answer": "numbers[1:3]",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "numbers",
+      "1:3"
+    ],
+    "requiredEvaluationElements": [
+      "슬라이스 1:3",
+      "결과 [20,30]"
+    ]
+  },
+  "explanation": "슬라이스 1:3; 결과 [20,30]",
+  "equivalenceGroupId": "EQ-PY-INT-01-S09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "454229"
+}

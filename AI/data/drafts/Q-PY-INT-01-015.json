@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-015",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`user = {'name':'지연'}`에 키 'level'과 값 2를 추가하는 코드를 작성하라.",
+  "answer": "user['level'] = 2",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "user",
+      "level",
+      "2"
+    ],
+    "requiredEvaluationElements": [
+      "키 추가",
+      "값 2"
+    ]
+  },
+  "explanation": "키 추가; 값 2",
+  "equivalenceGroupId": "EQ-PY-INT-01-S05",
+  "approvalStatus": "DRAFT"
+}

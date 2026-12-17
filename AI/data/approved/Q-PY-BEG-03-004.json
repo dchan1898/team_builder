@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-004",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`break`를 실행하면 어떤 일이 발생하는가?",
+  "options": {
+    "RIGHT": "가장 안쪽 반복문을 종료한다.",
+    "WRONG_ANS_1": "변수만 초기화한다.",
+    "WRONG_ANS_2": "다음 반복을 무조건 실행한다.",
+    "WRONG_ANS_3": "프로그램을 끝낸다.",
+    "WRONG_ANS_4": "현재 반복만 건너뛴다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "가장 안쪽 반복문을 종료한다.",
+  "explanation": "break는 자신이 속한 가장 안쪽 반복문을 종료한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "004180"
+}

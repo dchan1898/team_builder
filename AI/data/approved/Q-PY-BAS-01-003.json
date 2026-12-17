@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-003",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "코드 `quantity = 7; quantity = 9` 실행 후 quantity 값은?",
+  "options": {
+    "RIGHT": "9",
+    "WRONG_ANS_1": "7",
+    "WRONG_ANS_2": "16"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "9",
+  "explanation": "나중에 대입한 값으로 변수에 연결된 값이 바뀐다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "957907"
+}

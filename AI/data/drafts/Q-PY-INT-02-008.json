@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-008",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`'report.csv'.endswith('.csv')`의 결과는?",
+  "options": {
+    "RIGHT": "True",
+    "WRONG_ANS_1": "1",
+    "WRONG_ANS_2": "'.csv'",
+    "WRONG_ANS_3": "False",
+    "WRONG_ANS_4": "오류"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "True",
+  "explanation": "endswith는 지정한 접미어가 있으면 True다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M08",
+  "approvalStatus": "DRAFT"
+}

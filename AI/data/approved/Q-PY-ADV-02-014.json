@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-014",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "기존 diary.txt 끝에 '오늘 공부함\\n'을 추가하는 코드를 작성하라.",
+  "answer": "with open('diary.txt', 'a', encoding='utf-8') as f:\n    f.write('오늘 공부함\\n')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "with",
+      "diary.txt",
+      "a",
+      "write",
+      "\\n"
+    ],
+    "requiredEvaluationElements": [
+      "a 모드",
+      "write",
+      "줄바꿈",
+      "encoding"
+    ]
+  },
+  "explanation": "a 모드; write; 줄바꿈; encoding",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "050429"
+}

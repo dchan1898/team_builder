@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-007",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`goods = {'apple': 3}`에 사과 개수를 5로 수정하는 코드는?",
+  "options": {
+    "RIGHT": "goods['apple'] = 5",
+    "WRONG_ANS_1": "goods[0] = 5",
+    "WRONG_ANS_2": "goods.append(5)"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "goods['apple'] = 5",
+  "explanation": "키 apple에 새로운 값을 할당한다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "338707"
+}

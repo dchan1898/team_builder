@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-020",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "키가 없는 경우에도 안전하게 '미등록'을 반환하도록 `profile` 딕셔너리의 'email' 값을 얻는 식을 적어라.",
+  "answer": "profile.get('email', '미등록')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "profile",
+      "get",
+      "email",
+      "미등록"
+    ],
+    "requiredEvaluationElements": [
+      "get",
+      "email",
+      "기본값"
+    ]
+  },
+  "explanation": "get; email; 기본값",
+  "equivalenceGroupId": "EQ-PY-INT-01-S10",
+  "approvalStatus": "DRAFT"
+}

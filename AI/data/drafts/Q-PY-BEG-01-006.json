@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-006",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`0b0101 | 0b0010`의 결과는?",
+  "options": {
+    "RIGHT": "0b0111",
+    "WRONG_ANS_1": "0b0001",
+    "WRONG_ANS_2": "0b0000",
+    "WRONG_ANS_3": "0b0101",
+    "WRONG_ANS_4": "0b0010"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "0b0111",
+  "explanation": "비트 OR는 둘 중 하나라도 1인 비트를 1로 만든다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M06",
+  "approvalStatus": "DRAFT"
+}

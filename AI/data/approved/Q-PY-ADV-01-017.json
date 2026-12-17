@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-017",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "상속을 사용해 중복 코드를 줄이는 원리를 설명하라.",
+  "answer": "공통 기능을 부모 클래스에 정의하고 자식 클래스가 이를 물려받아 필요한 부분만 추가·수정하므로 중복이 줄어든다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "공통",
+      "물려받"
+    ],
+    "requiredEvaluationElements": [
+      "부모의 공통 기능",
+      "자식 재사용",
+      "중복 감소"
+    ]
+  },
+  "explanation": "부모의 공통 기능; 자식 재사용; 중복 감소",
+  "equivalenceGroupId": "EQ-PY-ADV-01-S07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "602554"
+}

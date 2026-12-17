@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-013",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "정수형(int)과 실수형(float)을 구분하고 각 자료형이 적합한 값의 예를 들어라.",
+  "answer": "int는 10처럼 소수점 없는 정수를, float는 3.5처럼 소수점을 포함한 실수를 나타낸다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "소수점"
+    ],
+    "requiredEvaluationElements": [
+      "정수형 정의",
+      "실수형 정의",
+      "예의 적합성"
+    ],
+    "keywordAlternatives": {
+      "소수점": [
+        "."
+      ]
+    }
+  },
+  "explanation": "정수형 정의; 실수형 정의; 예의 적합성",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S03",
+  "approvalStatus": "DRAFT"
+}

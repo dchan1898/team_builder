@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-018",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`from random import randint`로 1부터 6까지의 무작위 정수를 하나 구하는 코드를 작성하라.",
+  "answer": "from random import randint\ndice = randint(1, 6)",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "from",
+      "import",
+      "randint",
+      "1",
+      "6"
+    ],
+    "requiredEvaluationElements": [
+      "from-import",
+      "randint(1,6)"
+    ]
+  },
+  "explanation": "from-import; randint(1,6)",
+  "equivalenceGroupId": "EQ-PY-INT-03-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "872424"
+}

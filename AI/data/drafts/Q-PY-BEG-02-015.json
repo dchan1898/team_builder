@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-015",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "상품 수량 stock이 0보다 크면 '주문 가능', 아니면 '품절'을 출력하는 코드를 작성하라.",
+  "answer": "if stock > 0:\n    print('주문 가능')\nelse:\n    print('품절')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "if",
+      "else",
+      "stock",
+      "print"
+    ],
+    "requiredEvaluationElements": [
+      "stock > 0",
+      "두 분기",
+      "적절한 출력"
+    ]
+  },
+  "explanation": "stock > 0; 두 분기; 적절한 출력",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S05",
+  "approvalStatus": "DRAFT"
+}

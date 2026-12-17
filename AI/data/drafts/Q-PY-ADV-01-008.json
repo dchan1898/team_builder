@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-008",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "자식 클래스에서 부모 메서드를 호출하는 일반적인 표현은?",
+  "options": {
+    "RIGHT": "super().method()",
+    "WRONG_ANS_1": "parent.method()",
+    "WRONG_ANS_2": "extends.method()",
+    "WRONG_ANS_3": "child.super()",
+    "WRONG_ANS_4": "base->method()"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "super().method()",
+  "explanation": "super()를 사용하면 상속 관계의 부모 메서드에 접근할 수 있다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M08",
+  "approvalStatus": "DRAFT"
+}

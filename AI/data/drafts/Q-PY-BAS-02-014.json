@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-014",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`count = count + 1`을 복합 대입 연산자로 간단히 나타내라.",
+  "answer": "count += 1",
+  "ANSWER_RULE": {
+    "mode": "EXACT"
+  },
+  "explanation": "+= 사용; 1 증가",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S04",
+  "approvalStatus": "DRAFT"
+}

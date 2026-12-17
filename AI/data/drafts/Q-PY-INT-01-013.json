@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-013",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "리스트 `tasks = ['청소','구매']`의 끝에 '정리'를 추가하는 코드를 작성하라.",
+  "answer": "tasks.append('정리')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "tasks",
+      "append",
+      "정리"
+    ],
+    "requiredEvaluationElements": [
+      "append",
+      "정확한 요소"
+    ]
+  },
+  "explanation": "append; 정확한 요소",
+  "equivalenceGroupId": "EQ-PY-INT-01-S03",
+  "approvalStatus": "DRAFT"
+}

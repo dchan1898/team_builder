@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-006",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`grid = [[1,2],[3,4]]`에서 값 4를 가져오는 표현은?",
+  "options": {
+    "RIGHT": "grid[1][1]",
+    "WRONG_ANS_1": "grid[1][0]",
+    "WRONG_ANS_2": "grid[0][0]",
+    "WRONG_ANS_3": "grid[2][2]",
+    "WRONG_ANS_4": "grid[0][1]"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "grid[1][1]",
+  "explanation": "먼저 두 번째 행, 그다음 두 번째 열을 선택한다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "360020"
+}

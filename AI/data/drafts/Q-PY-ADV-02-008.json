@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-008",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`'가'.encode('utf-8')`의 결과 자료형은?",
+  "options": {
+    "RIGHT": "bytes",
+    "WRONG_ANS_1": "list",
+    "WRONG_ANS_2": "str",
+    "WRONG_ANS_3": "int",
+    "WRONG_ANS_4": "dict"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "bytes",
+  "explanation": "encode는 문자열을 바이트열로 변환한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M08",
+  "approvalStatus": "DRAFT"
+}

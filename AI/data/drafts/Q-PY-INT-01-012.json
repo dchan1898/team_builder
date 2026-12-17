@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-012",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "딕셔너리 `stock = {'pen': 3, 'book': 2}`에서 물건명과 수량을 함께 순회할 때 사용할 메서드를 적고 역할을 설명하라.",
+  "answer": "stock.items()를 사용한다. items()는 키와 값 쌍을 반복에 이용할 수 있게 제공한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "items",
+      "키",
+      "값"
+    ],
+    "requiredEvaluationElements": [
+      "items()",
+      "키-값 쌍"
+    ]
+  },
+  "explanation": "items(); 키-값 쌍",
+  "equivalenceGroupId": "EQ-PY-INT-01-S02",
+  "approvalStatus": "DRAFT"
+}

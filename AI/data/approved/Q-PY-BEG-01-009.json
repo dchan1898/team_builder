@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-009",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`not True or False`의 결과는?",
+  "options": {
+    "RIGHT": "False",
+    "WRONG_ANS_1": "True",
+    "WRONG_ANS_2": "오류"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "False",
+  "explanation": "not True가 False이고 False or False는 False다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "513401"
+}

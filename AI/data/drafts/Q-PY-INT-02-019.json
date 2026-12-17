@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-019",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`find()` 메서드가 하는 일을 설명하고 대상 문자열이 없을 때의 반환값을 적어라.",
+  "answer": "문자열에서 부분 문자열의 첫 위치를 찾으며, 없으면 -1을 반환한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "위치",
+      "-1"
+    ],
+    "requiredEvaluationElements": [
+      "위치 찾기",
+      "없으면 -1"
+    ]
+  },
+  "explanation": "위치 찾기; 없으면 -1",
+  "equivalenceGroupId": "EQ-PY-INT-02-S09",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-020",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "pickle로 저장된 파일을 읽을 때 안전 측면에서 주의할 점을 설명하라.",
+  "answer": "출처를 신뢰하지 못하는 pickle 파일은 읽지 않아야 한다. pickle 역직렬화는 임의 코드 실행으로 이어질 수 있다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "신뢰",
+      "코드 실행"
+    ],
+    "requiredEvaluationElements": [
+      "신뢰할 수 없는 파일 금지",
+      "코드 실행 위험"
+    ]
+  },
+  "explanation": "신뢰할 수 없는 파일 금지; 코드 실행 위험",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "463655"
+}

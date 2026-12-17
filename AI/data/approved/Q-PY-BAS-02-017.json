@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-017",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "100초를 분과 초로 분리하는 계산식 두 개를 작성하라.",
+  "answer": "minutes = 100 // 60\nseconds = 100 % 60",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "100",
+      "60",
+      "//",
+      "%"
+    ],
+    "requiredEvaluationElements": [
+      "// 사용",
+      "% 사용",
+      "1분 40초"
+    ]
+  },
+  "explanation": "// 사용; % 사용; 1분 40초",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "316144"
+}

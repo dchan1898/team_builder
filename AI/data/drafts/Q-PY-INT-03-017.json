@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-017",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "표준 모듈 math를 불러와 16의 제곱근을 계산하는 코드를 작성하라.",
+  "answer": "import math\nvalue = math.sqrt(16)",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "import",
+      "math",
+      "sqrt",
+      "16"
+    ],
+    "requiredEvaluationElements": [
+      "import",
+      "math.sqrt",
+      "결과 4"
+    ]
+  },
+  "explanation": "import; math.sqrt; 결과 4",
+  "equivalenceGroupId": "EQ-PY-INT-03-S07",
+  "approvalStatus": "DRAFT"
+}

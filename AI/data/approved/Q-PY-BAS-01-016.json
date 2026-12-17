@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-016",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`type()` 함수는 무엇을 확인할 때 사용하는지 설명하고 `type(2.5)`의 결과를 적어라.",
+  "answer": "값의 자료형을 확인할 때 사용하며 type(2.5)는 <class 'float'>를 반환한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "자료형",
+      "float"
+    ],
+    "requiredEvaluationElements": [
+      "자료형 확인",
+      "float 결과"
+    ]
+  },
+  "explanation": "자료형 확인; float 결과",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "007701"
+}

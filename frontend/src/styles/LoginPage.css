@@ -1,0 +1,119 @@
+/* 로그인 화면 전체 */
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding-top: 225px;
+
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* 로그인 화면 제목 */
+.login-title {
+  margin: 0 0 42px;
+
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  color: #000000;
+}
+
+/* 로그인 입력 영역 전체 */
+.login-form {
+  width: 620px;
+
+  display: flex;
+  align-items: center;
+  gap: 44px;
+
+  padding: 14px 40px;
+  box-sizing: border-box;
+
+  background-color: #f7f7f9;
+}
+
+/* 이메일과 비밀번호 입력 영역 */
+.login-fields {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 라벨 + 입력창 */
+.login-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  height: 42px;
+}
+
+/* 입력창 라벨 */
+.login-label {
+  width: 68px;
+  flex-shrink: 0;
+
+  font-size: 14px;
+  color: #000000;
+}
+
+/* 이메일 및 비밀번호 입력창 */
+.login-input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+
+  padding: 0 12px;
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 0;
+
+  background-color: #dedfe1;
+
+  font-size: 14px;
+  color: #000000;
+}
+
+/* 로그인 버튼 */
+.login-submit {
+  width: 118px;
+  height: 90px;
+
+  flex-shrink: 0;
+
+  border: none;
+  border-radius: 0;
+
+  background-color: #dedfe1;
+
+  font-size: 14px;
+  color: #000000;
+  cursor: pointer;
+}
+
+/* 회원가입 버튼 */
+.login-signup {
+  width: 164px;
+  height: 42px;
+
+  margin-top: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #dedfe1;
+
+  font-size: 14px;
+  color: #000000;
+  text-decoration: none;
+  cursor: pointer;
+}

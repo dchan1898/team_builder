@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-011",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "두 정수를 더해 결과를 반환하는 함수 `add(a, b)`를 작성하라.",
+  "answer": "def add(a, b):\n    return a + b",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "def",
+      "add",
+      "a",
+      "b",
+      "return"
+    ],
+    "requiredEvaluationElements": [
+      "def",
+      "매개변수 a,b",
+      "return"
+    ]
+  },
+  "explanation": "def; 매개변수 a,b; return",
+  "equivalenceGroupId": "EQ-PY-INT-03-S01",
+  "approvalStatus": "DRAFT"
+}

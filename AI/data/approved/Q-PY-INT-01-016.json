@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-016",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`matrix = [[4,5],[6,7]]`에서 6을 가져오는 인덱스 표현을 적어라.",
+  "answer": "matrix[1][0]",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "matrix",
+      "1",
+      "0"
+    ],
+    "requiredEvaluationElements": [
+      "행 1",
+      "열 0"
+    ]
+  },
+  "explanation": "행 1; 열 0",
+  "equivalenceGroupId": "EQ-PY-INT-01-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "134036"
+}

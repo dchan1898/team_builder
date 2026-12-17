@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-004",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`temp = 28`일 때 `temp < 0 or temp > 30`의 결과는?",
+  "options": {
+    "RIGHT": "False",
+    "WRONG_ANS_1": "28",
+    "WRONG_ANS_2": "None",
+    "WRONG_ANS_3": "True",
+    "WRONG_ANS_4": "오류"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "False",
+  "explanation": "28은 영하도 30 초과도 아니므로 두 비교가 모두 거짓이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "986076"
+}

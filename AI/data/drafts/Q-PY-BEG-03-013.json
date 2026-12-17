@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-013",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`range(2, 11, 2)`가 만드는 값을 모두 적어라.",
+  "answer": "2, 4, 6, 8, 10",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "requiredEvaluationElements": [
+      "시작 2",
+      "간격 2",
+      "11 제외"
+    ]
+  },
+  "explanation": "시작 2; 간격 2; 11 제외",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S03",
+  "approvalStatus": "DRAFT"
+}

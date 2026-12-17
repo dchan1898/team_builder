@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-015",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "로그인하지 않은 상태를 검사할 때 `not is_logged_in`이 의미하는 바를 설명하라.",
+  "answer": "is_logged_in이 False인 경우에 True가 되는 부정 조건이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "False",
+      "True"
+    ],
+    "requiredEvaluationElements": [
+      "not의 부정",
+      "False일 때 True"
+    ]
+  },
+  "explanation": "not의 부정; False일 때 True",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "696961"
+}

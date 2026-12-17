@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-008",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "함수의 계산 결과를 호출한 곳에서 사용하도록 전달하는 키워드는?",
+  "options": {
+    "RIGHT": "return",
+    "WRONG_ANS_1": "import",
+    "WRONG_ANS_2": "print",
+    "WRONG_ANS_3": "global",
+    "WRONG_ANS_4": "pass"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "return",
+  "explanation": "return은 함수의 결과를 호출자에게 돌려준다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "477307"
+}

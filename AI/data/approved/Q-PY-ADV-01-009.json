@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-009",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "자식 클래스가 부모와 같은 이름의 메서드를 다시 정의하는 것은?",
+  "options": {
+    "RIGHT": "메서드 오버라이딩",
+    "WRONG_ANS_1": "파일 인코딩",
+    "WRONG_ANS_2": "리스트 슬라이싱"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "메서드 오버라이딩",
+  "explanation": "자식 클래스에서 메서드 동작을 재정의한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "089393"
+}

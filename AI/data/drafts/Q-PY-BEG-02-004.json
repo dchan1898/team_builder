@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-004",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "등급을 90점 이상 A, 80점 이상 B, 그 밖에는 C로 분류할 때 적절한 조건 검사 순서는?",
+  "options": {
+    "RIGHT": "90 이상 → 80 이상 → 그 밖",
+    "WRONG_ANS_1": "그 밖 → 90 이상 → 80 이상",
+    "WRONG_ANS_2": "80 이상 → 90 이상 → 그 밖",
+    "WRONG_ANS_3": "항상 C부터",
+    "WRONG_ANS_4": "90 미만 → 80 미만 → 그 밖"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "90 이상 → 80 이상 → 그 밖",
+  "explanation": "큰 기준부터 순서대로 검사해야 분기 누락을 막을 수 있다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M04",
+  "approvalStatus": "DRAFT"
+}

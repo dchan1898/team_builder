@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-018",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "정수 5의 이진 표현이 0b0101일 때 `5 | 2`가 나타내는 결과를 10진수로 적고 이유를 설명하라.",
+  "answer": "0b0101 OR 0b0010 = 0b0111이므로 결과는 7이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "0b0111",
+      "7"
+    ],
+    "requiredEvaluationElements": [
+      "비트 OR",
+      "0b0111",
+      "7"
+    ]
+  },
+  "explanation": "비트 OR; 0b0111; 7",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "128690"
+}

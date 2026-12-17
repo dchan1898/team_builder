@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-010",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`'python'.find('t')`의 결과는?",
+  "options": {
+    "RIGHT": "2",
+    "WRONG_ANS_1": "3",
+    "WRONG_ANS_2": "1",
+    "WRONG_ANS_3": "0",
+    "WRONG_ANS_4": "-1"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "2",
+  "explanation": "문자열 인덱스는 0부터 시작하며 t의 위치는 2다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M10",
+  "approvalStatus": "DRAFT"
+}

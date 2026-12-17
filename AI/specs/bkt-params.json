@@ -1,0 +1,116 @@
+{
+  "version": "2.9.0",
+  "status": "USER_DECISIONS_REFLECTED",
+  "scope": "PER_STAGE_NOT_PER_CONCEPT",
+  "defaultParameters": {
+    "pL0": 0.3,
+    "pT": 0.0,
+    "pS": 0.1
+  },
+  "guessProbability": {
+    "MULTIPLE_CHOICE": {
+      "3": 0.333,
+      "5": 0.2
+    },
+    "SHORT_ANSWER": 0.1
+  },
+  "answerStreakNominalPT": {
+    "appliesTo": "ALL_ASSESSMENTS",
+    "counting": "CONSECUTIVE_CORRECT_OR_INCORRECT_ANSWERS_ACROSS_FULL_ASSESSMENT",
+    "onOppositeVerdict": "RESET_TO_ONE",
+    "onDifficultyBoundary": "KEEP_STREAK_AND_APPLY_TRANSITION",
+    "firstAnswerPT": 0.000,
+    "byDifficulty": {
+      "EASY": {
+        "CORRECT": {"2": 0.010, "3": 0.020, "4+": 0.030},
+        "INCORRECT": {"2": -0.017, "3": -0.033, "4+": -0.050}
+      },
+      "MEDIUM": {
+        "CORRECT": {"2": 0.013, "3": 0.027, "4+": 0.040},
+        "INCORRECT": {"2": -0.015, "3": -0.030, "4+": -0.045}
+      },
+      "HARD": {
+        "CORRECT": {"2": 0.015, "3": 0.030, "4+": 0.045},
+        "INCORRECT": {"2": -0.013, "3": -0.027, "4+": -0.040}
+      },
+      "VERY_HARD": {
+        "CORRECT": {"2": 0.017, "3": 0.033, "4+": 0.050},
+        "INCORRECT": {"2": -0.010, "3": -0.020, "4+": -0.030}
+      }
+    },
+    "mixedDifficulty": {
+      "counting": "COUNT_EACH_DIFFICULTY_WITHIN_CURRENT_UNINTERRUPTED_ANSWER_STREAK",
+      "singleOccurrenceBucket": 2,
+      "singleOccurrenceMultiplier": 0.5,
+      "formula": "SUM(count[d] * PT[d][max(2,count[d]) capped at 4] * (0.5 if count[d] == 1 else 1)) / totalStreak; zero if totalStreak == 1",
+      "weight": "ACTUAL_COUNT_NOT_BUCKET_COUNT",
+      "precision": "KEEP_FULL_PRECISION"
+    },
+    "applyWhen": "EVERY_RESPONSE_WITH_A_PRECEDING_RESPONSE_REGARDLESS_OF_DIFFICULTY",
+    "parameterRounding": "TABLE_VALUES_3_DECIMALS; WEIGHTED_MEAN_KEEP_FULL_PRECISION"
+  },
+  "weightedObservation": {
+    "pL": "PRIOR_BEFORE_CURRENT_OBSERVATION",
+    "rawPosterior": "BAYES_POSTERIOR",
+    "weight": "BY_CONSECUTIVE_CORRECT_OR_INCORRECT_ANSWER_COUNT",
+    "appliesTo": "ALL_ASSESSMENTS",
+    "streakScope": "CURRENT_ASSESSMENT_INCLUDING_CURRENT_FINALIZED_ANSWER",
+    "onOppositeVerdict": "RESET_TO_ONE",
+    "onDifficultyBoundary": "KEEP_STREAK",
+    "weightByAnswerStreak": {"1": 0.100, "2": 0.117, "3": 0.133, "4+": 0.150},
+    "observedPosterior": "pL + weight * (rawPosterior - pL)",
+    "precision": "KEEP_FULL_PRECISION"
+  },
+  "signedPT": {
+    "effectivePT": "nominalPT",
+    "positiveTransition": "pL + (1 - pL) * nominalPT",
+    "negativeTransition": "pL + pL * nominalPT",
+    "pL": "WEIGHTED_OBSERVED_POSTERIOR",
+    "endpointPolicy": "NO_CLAMP; OPPOSITE_SIGN_TRANSITION_CAN_RECOVER_ENDPOINT"
+  },
+  "legacyParameterVersion": "2.3.0: original unsigned transition; 2.4.0: raw Bayes observation and posterior-scaled signed PT; 2.5.0: prior-dependent observation weight and unscaled signed PT; 2.6.0: streak observation weights and unified PT values but adaptive direction-window streak; 2.7.0: unified answer-streak PT without difficulty weighting; 2.8.0: full two-answer PT for singleton difficulties; retain pinned versions for already-started rounds and carry saved states into new rounds without resetting",
+  "classification": [
+    {
+      "label": "하수",
+      "minInclusive": 0,
+      "maxExclusive": 0.4
+    },
+    {
+      "label": "중수",
+      "minInclusive": 0.4,
+      "maxExclusive": 0.6
+    },
+    {
+      "label": "고수",
+      "minInclusive": 0.6,
+      "maxInclusive": 1
+    }
+  ],
+  "rounding": {
+    "parameterDecimals": 3,
+    "mode": "HALF_UP",
+    "knowledgeState": "KEEP_FULL_PRECISION"
+  },
+  "transition": {
+    "when": "AFTER_EACH_LATEST_TWO_ADJACENT_RESPONSE_WINDOW_FROM_SECOND_ANSWER",
+    "assessmentPolicyVersion": "2.4.0",
+    "legacyAssessmentPolicyVersion": "2.2.0 and 2.3.0: preserve each round's original transition rules",
+    "allAssessmentPTCounting": "CURRENT_CONSECUTIVE_ANSWER_STREAK; WEIGHT_PT_BY_PRESENTED_DIFFICULTY_COUNTS; INDEPENDENT_OF_ADAPTIVE_DIFFICULTY_DECISIONS",
+    "oddTail": "TRANSITION_IF_WINDOW_EXISTS",
+    "promotionGrouping": "OVERLAPPING_LATEST_TWO_REGARDLESS_OF_DIFFICULTY",
+    "promotionDifficultyOrder": "NONDECREASING",
+    "advancedLevelGrouping": "SAME_AS_PROMOTION_NO_ADAPTIVE_DIFFICULTY",
+    "advancedLevelDifficultyOrder": "NONDECREASING",
+    "promotionOddGroupTail": "TRANSITION_IF_PREVIOUS_ANSWER_EXISTS; CROSS_DIFFICULTY_TRANSITION_ALLOWED",
+    "storedForRecommendation": "LAST_OBSERVATION_POSTERIOR"
+  },
+  "statePersistence": {
+    "observedPosterior": "POSTERIOR_AFTER_LAST_OBSERVATION_FOR_RECOMMENDATIONS",
+    "nextQuestionPrior": "PRIOR_FOR_NEXT_QUESTION_AFTER_LATEST_TWO_WINDOW_TRANSITION",
+    "mustRemainSeparate": true
+  },
+  "stageTransition": {
+    "newStageInitial": "P(L0)",
+    "preservePreviousStageHistory": true
+  }
+}

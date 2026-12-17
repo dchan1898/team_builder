@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-017",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`'programming'.count('m')`의 결과와 이유를 설명하라.",
+  "answer": "2이다. 문자열 안에 m이 두 번 들어 있기 때문이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "2"
+    ],
+    "requiredEvaluationElements": [
+      "count",
+      "결과 2"
+    ]
+  },
+  "explanation": "count; 결과 2",
+  "equivalenceGroupId": "EQ-PY-INT-02-S07",
+  "approvalStatus": "DRAFT"
+}

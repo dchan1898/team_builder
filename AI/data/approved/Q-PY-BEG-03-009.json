@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-009",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`for n in range(1, 5):`에서 마지막 n 값은?",
+  "options": {
+    "RIGHT": "4",
+    "WRONG_ANS_1": "5",
+    "WRONG_ANS_2": "3"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "4",
+  "explanation": "range의 stop 값 5는 포함되지 않는다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "719077"
+}

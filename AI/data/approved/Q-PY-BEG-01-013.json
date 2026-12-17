@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-013",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "할인 대상이 '학생이거나 65세 이상'인 조건을 코드로 작성하라. 변수는 is_student, age를 사용한다.",
+  "answer": "is_student or age >= 65",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "is_student",
+      "age",
+      "or",
+      "65"
+    ],
+    "requiredEvaluationElements": [
+      "or",
+      "두 조건 중 하나 이상 만족"
+    ]
+  },
+  "explanation": "or; 두 조건 중 하나 이상 만족",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "045608"
+}

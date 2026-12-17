@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-003",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`17 % 5`의 결과는?",
+  "options": {
+    "RIGHT": "2",
+    "WRONG_ANS_1": "5",
+    "WRONG_ANS_2": "3"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "2",
+  "explanation": "%는 나눗셈의 나머지를 반환한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M03",
+  "approvalStatus": "DRAFT"
+}

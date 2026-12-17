@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-005",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`continue`를 실행하면 어떤 일이 발생하는가?",
+  "options": {
+    "RIGHT": "현재 반복의 남은 문장을 건너뛴다.",
+    "WRONG_ANS_1": "반복문을 완전히 끝낸다.",
+    "WRONG_ANS_2": "함수를 종료한다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "현재 반복의 남은 문장을 건너뛴다.",
+  "explanation": "continue는 다음 반복 단계로 진행한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "543190"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-020",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "반복문에서 종료 조건이 없거나 항상 참이면 어떤 문제가 생기는지 설명하라.",
+  "answer": "반복문이 끝나지 않는 무한 반복이 발생할 수 있으므로 상태를 변경하거나 break 등으로 종료할 수 있어야 한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "무한 반복"
+    ],
+    "requiredEvaluationElements": [
+      "무한 반복",
+      "종료 조건 또는 break"
+    ]
+  },
+  "explanation": "무한 반복; 종료 조건 또는 break",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "456700"
+}

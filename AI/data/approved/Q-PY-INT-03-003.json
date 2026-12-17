@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-003",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`def greet(name): ...`에서 name은 무엇인가?",
+  "options": {
+    "RIGHT": "매개변수",
+    "WRONG_ANS_1": "모듈",
+    "WRONG_ANS_2": "반환값"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "매개변수",
+  "explanation": "함수 정의에서 전달값을 받는 이름을 매개변수라고 한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "063061"
+}

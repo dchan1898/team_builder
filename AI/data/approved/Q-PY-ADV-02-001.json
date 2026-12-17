@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-001",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "기존 텍스트 파일을 읽기 전용으로 열 때 사용하는 모드는?",
+  "options": {
+    "RIGHT": "'r'",
+    "WRONG_ANS_1": "'w'",
+    "WRONG_ANS_2": "'a'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "'r'",
+  "explanation": "'r'은 읽기 모드다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "088073"
+}

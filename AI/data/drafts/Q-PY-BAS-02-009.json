@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-009",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`count = 6; count *= 2` 다음 count 값은?",
+  "options": {
+    "RIGHT": "12",
+    "WRONG_ANS_1": "8",
+    "WRONG_ANS_2": "3"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "12",
+  "explanation": "`*=`는 곱한 결과를 같은 변수에 저장한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M09",
+  "approvalStatus": "DRAFT"
+}

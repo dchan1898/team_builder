@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-018",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "사용자가 입력한 값이 0이면 반복을 멈추는 while문의 핵심 구조를 작성하라. 입력은 `int(input())`을 사용한다.",
+  "answer": "while True:\n    value = int(input())\n    if value == 0:\n        break",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "while",
+      "input",
+      "0",
+      "break"
+    ],
+    "requiredEvaluationElements": [
+      "while",
+      "0 검사",
+      "break"
+    ]
+  },
+  "explanation": "while; 0 검사; break",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S08",
+  "approvalStatus": "DRAFT"
+}

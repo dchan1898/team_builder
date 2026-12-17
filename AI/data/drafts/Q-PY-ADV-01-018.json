@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-018",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "메서드 오버라이딩은 무엇인지 설명하라.",
+  "answer": "자식 클래스가 부모에게서 상속받은 메서드와 같은 이름의 메서드를 다시 정의해 동작을 바꾸는 것이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "같은 이름",
+      "자식",
+      "다시 정의"
+    ],
+    "requiredEvaluationElements": [
+      "같은 이름",
+      "자식 재정의"
+    ]
+  },
+  "explanation": "같은 이름; 자식 재정의",
+  "equivalenceGroupId": "EQ-PY-ADV-01-S08",
+  "approvalStatus": "DRAFT"
+}

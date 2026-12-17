@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-018",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "리스트 `values = [5, 8, 2]`의 가장 큰 값을 구하고 저장하는 코드를 작성하라.",
+  "answer": "highest = max(values)",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "max",
+      "values"
+    ],
+    "requiredEvaluationElements": [
+      "max",
+      "값을 변수에 저장"
+    ]
+  },
+  "explanation": "max; 값을 변수에 저장",
+  "equivalenceGroupId": "EQ-PY-INT-01-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "648366"
+}

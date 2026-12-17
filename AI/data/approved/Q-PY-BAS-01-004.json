@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-004",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "참/거짓을 저장할 때 적절한 값은?",
+  "options": {
+    "RIGHT": "True",
+    "WRONG_ANS_1": "'yes'",
+    "WRONG_ANS_2": "'True'",
+    "WRONG_ANS_3": "None",
+    "WRONG_ANS_4": "1.5"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "True",
+  "explanation": "True는 파이썬의 bool 값이다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "396433"
+}

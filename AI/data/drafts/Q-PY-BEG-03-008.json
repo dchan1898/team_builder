@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-008",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`for i in range(2):\n    for j in range(3):\n        print(i, j)`의 print 실행 횟수는?",
+  "options": {
+    "RIGHT": "6번",
+    "WRONG_ANS_1": "2번",
+    "WRONG_ANS_2": "5번",
+    "WRONG_ANS_3": "3번",
+    "WRONG_ANS_4": "8번"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "6번",
+  "explanation": "바깥 2회 × 안쪽 3회로 6회 실행한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M08",
+  "approvalStatus": "DRAFT"
+}

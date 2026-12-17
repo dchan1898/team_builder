@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-013",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`with open(...) as f` 형태를 사용할 때 얻는 장점을 설명하라.",
+  "answer": "작업 블록을 벗어날 때 파일을 자동으로 닫아 자원 누수를 줄인다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "자동",
+      "닫",
+      "자원"
+    ],
+    "requiredEvaluationElements": [
+      "자동 닫기",
+      "자원 관리"
+    ]
+  },
+  "explanation": "자동 닫기; 자원 관리",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S03",
+  "approvalStatus": "DRAFT"
+}

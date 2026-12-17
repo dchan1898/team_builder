@@ -1,0 +1,29 @@
+# 로컬 개발용: 별도의 DB 설치 없이 실행합니다. 재시작하면 데이터가 초기화됩니다.
+spring:
+  datasource:
+    url: jdbc:h2:mem:capstone_db
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  h2:
+    console:
+      enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+server:
+  port: 8080
+  servlet:
+    session:
+      timeout: 30m
+      tracking-modes: cookie
+      cookie:
+        http-only: true
+        same-site: lax
+
+# Signed bank and AI are server-only; no keys or approved answers reach Vite.
+ai:
+  grading:
+    enabled: ${AI_GRADING_ENABLED:false}
+    approved-dir: ${AI_GRADING_APPROVED_DIR:../AI/data/approved}

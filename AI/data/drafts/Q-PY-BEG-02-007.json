@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-007",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "파이썬에서 if문이 실행할 코드를 묶는 기본 방법은?",
+  "options": {
+    "RIGHT": "들여쓰기",
+    "WRONG_ANS_1": "세미콜론 ;",
+    "WRONG_ANS_2": "중괄호 {}"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "들여쓰기",
+  "explanation": "파이썬은 들여쓰기로 블록을 구분한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M07",
+  "approvalStatus": "DRAFT"
+}

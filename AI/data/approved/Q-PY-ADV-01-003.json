@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-003",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "일반적인 인스턴스 메서드의 첫 매개변수로 관례적으로 사용하는 이름은?",
+  "options": {
+    "RIGHT": "self",
+    "WRONG_ANS_1": "this",
+    "WRONG_ANS_2": "me"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "self",
+  "explanation": "self는 메서드가 속한 인스턴스를 나타내는 관례적 이름이다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "226745"
+}

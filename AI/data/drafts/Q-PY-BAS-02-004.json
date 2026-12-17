@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-004",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`items = 4; items += 3` 다음 items 값은?",
+  "options": {
+    "RIGHT": "7",
+    "WRONG_ANS_1": "오류",
+    "WRONG_ANS_2": "12",
+    "WRONG_ANS_3": "4",
+    "WRONG_ANS_4": "1"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "7",
+  "explanation": "`+=`는 기존 값에 오른쪽 값을 더해 다시 대입한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M04",
+  "approvalStatus": "DRAFT"
+}

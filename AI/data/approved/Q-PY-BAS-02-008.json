@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-008",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`(2000 + 1000) * 2`의 결과는?",
+  "options": {
+    "RIGHT": "6000",
+    "WRONG_ANS_1": "5000",
+    "WRONG_ANS_2": "3000",
+    "WRONG_ANS_3": "4000",
+    "WRONG_ANS_4": "7000"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "6000",
+  "explanation": "괄호 안 덧셈부터 계산한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "869307"
+}

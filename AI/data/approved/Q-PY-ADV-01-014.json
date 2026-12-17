@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-014",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`Account` 클래스의 인스턴스 변수 balance를 증가시키는 `deposit(self, amount)` 메서드를 작성하라.",
+  "answer": "def deposit(self, amount):\n    self.balance += amount",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "deposit",
+      "self.balance",
+      "amount"
+    ],
+    "requiredEvaluationElements": [
+      "self.balance",
+      "amount",
+      "증가"
+    ]
+  },
+  "explanation": "self.balance; amount; 증가",
+  "equivalenceGroupId": "EQ-PY-ADV-01-S04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "155440"
+}

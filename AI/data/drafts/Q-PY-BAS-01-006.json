@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-006",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "다음 중 서로 다른 변수로 취급되는 이름의 쌍은?",
+  "options": {
+    "RIGHT": "total과 Total",
+    "WRONG_ANS_1": "price와 price",
+    "WRONG_ANS_2": "size와 size",
+    "WRONG_ANS_3": "total과 total",
+    "WRONG_ANS_4": "count와 count"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "total과 Total",
+  "explanation": "변수 이름은 대소문자를 구별한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M06",
+  "approvalStatus": "DRAFT"
+}

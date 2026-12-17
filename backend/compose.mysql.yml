@@ -1,0 +1,44 @@
+name: capstone-study-local
+
+services:
+  mysql:
+    image: mysql:8.4.8
+    container_name: capstone-study-mysql
+    restart: unless-stopped
+    labels:
+      com.capstone.project: team_builder
+    env_file:
+      - ${CAPSTONE_MYSQL_ENV_FILE:?Run python3 scripts/local_mysql.py setup first}
+    ports:
+      - "127.0.0.1:${CAPSTONE_MYSQL_PORT:-3306}:3306"
+    command:
+      - --require-secure-transport=ON
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./db/mysql/000-baseline.sql:/docker-entrypoint-initdb.d/000-baseline.sql:ro
+      - ./db/mysql/001-learning-diagnosis.sql:/docker-entrypoint-initdb.d/001-learning-diagnosis.sql:ro
+      - ./db/mysql/002-ai-diagnosis-integration.sql:/docker-entrypoint-initdb.d/002-ai-diagnosis-integration.sql:ro
+      - ./db/mysql/003-local-schema-history.sql:/docker-entrypoint-initdb.d/003-local-schema-history.sql:ro
+      - ./db/mysql/004-live-assessment-selection-seed.sql:/docker-entrypoint-initdb.d/004-live-assessment-selection-seed.sql:ro
+      - ./db/mysql/005-school-email-auth.sql:/docker-entrypoint-initdb.d/005-school-email-auth.sql:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          MYSQL_PWD="$${MYSQL_PASSWORD}" mysql --protocol=TCP --host=127.0.0.1
+          --ssl-mode=REQUIRED --user="$${MYSQL_USER}" "$${MYSQL_DATABASE}"
+          --batch --skip-column-names
+          --execute="SELECT COUNT(*) FROM capstone_schema_migrations WHERE version IN ('000-baseline.sql','001-learning-diagnosis.sql','002-ai-diagnosis-integration.sql') HAVING COUNT(*) = 3"
+          | grep -qx 3
+      interval: 3s
+      timeout: 5s
+      retries: 40
+      start_period: 20s
+
+volumes:
+  mysql-data:
+    name: capstone-study-mysql-data
+    labels:
+      com.capstone.project: team_builder

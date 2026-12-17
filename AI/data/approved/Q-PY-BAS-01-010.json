@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-010",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "숫자 25와 문자 '25'를 구분한 설명으로 옳은 것은?",
+  "options": {
+    "RIGHT": "25는 int이고 '25'는 str이다.",
+    "WRONG_ANS_1": "둘 다 int이다.",
+    "WRONG_ANS_2": "둘 다 str이다.",
+    "WRONG_ANS_3": "둘 다 bool이다.",
+    "WRONG_ANS_4": "25는 float이고 '25'는 bool이다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "25는 int이고 '25'는 str이다.",
+  "explanation": "따옴표 여부에 따라 값의 자료형이 달라진다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "430383"
+}

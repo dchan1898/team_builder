@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-002",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "코드 `rating = 4.5`에서 rating의 자료형은?",
+  "options": {
+    "RIGHT": "float",
+    "WRONG_ANS_1": "bool",
+    "WRONG_ANS_2": "str",
+    "WRONG_ANS_3": "list",
+    "WRONG_ANS_4": "int"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "float",
+  "explanation": "소수점이 있는 수 4.5는 float이다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M02",
+  "approvalStatus": "DRAFT"
+}

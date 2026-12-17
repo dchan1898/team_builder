@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-001",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "문자열 ` '  hello  '.strip()`의 결과는?",
+  "options": {
+    "RIGHT": "'hello'",
+    "WRONG_ANS_1": "'HELLO'",
+    "WRONG_ANS_2": "'  hello  '"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "'hello'",
+  "explanation": "strip은 앞뒤 공백을 제거한다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "774355"
+}

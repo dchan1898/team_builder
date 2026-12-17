@@ -1,0 +1,108 @@
+.profile-edit-screen {
+  max-width: 860px;
+}
+.profile-breadcrumb {
+  display: inline-block;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.profile-edit-form {
+  width: 100%;
+}
+
+.profile-edit-form .profile-edit-group {
+  min-width: 0;
+  padding: 8px 28px 28px;
+  margin: 0 0 24px;
+}
+
+.profile-edit-group legend {
+  padding: 0 10px;
+  margin-left: -10px;
+  color: #202e27;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.profile-edit-group legend .profile-section-number {
+  margin-right: 12px;
+  vertical-align: middle;
+}
+.profile-section-description {
+  color: #66716b;
+  font-size: 13px;
+  padding: 0 0 14px;
+}
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.profile-form-grid label {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+.profile-field-wide {
+  grid-column: 1 / -1;
+}
+.profile-edit-form input::placeholder,
+.profile-edit-form textarea::placeholder {
+  color: #7c867f;
+  opacity: 1;
+  font-weight: 400;
+}
+.profile-edit-form input:disabled,
+.profile-edit-form textarea:disabled {
+  background: #f3f5f3;
+}
+.profile-edit-form textarea {
+  min-height: 150px;
+}
+.profile-field-help,
+.profile-character-count {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #66716b;
+  font-weight: 400;
+}
+.profile-character-count {
+  text-align: right;
+}
+.profile-edit-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0 0 12px;
+}
+.profile-edit-actions > div {
+  display: flex;
+  gap: 10px;
+}
+.profile-save-error {
+  padding: 14px 16px;
+  background: #fff3f0;
+  border-left: 3px solid #bf584c;
+  color: #9d3025;
+  border-radius: 4px;
+}
+
+@media (max-width: 740px) {
+  .profile-edit-form .profile-edit-group {
+    padding: 8px 18px 22px;
+  }
+  .profile-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .profile-edit-actions {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .profile-edit-actions > div {
+    justify-content: flex-end;
+  }
+}

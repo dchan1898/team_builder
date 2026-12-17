@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-007",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`a, b = 3, 8`에서 b의 값은?",
+  "options": {
+    "RIGHT": "8",
+    "WRONG_ANS_1": "11",
+    "WRONG_ANS_2": "3"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "8",
+  "explanation": "오른쪽 값들이 순서대로 왼쪽 변수에 대입된다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M07",
+  "approvalStatus": "DRAFT"
+}

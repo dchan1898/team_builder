@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-007",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`def tax(price, rate=0.1): return price*rate`에서 `tax(1000)` 값은?",
+  "options": {
+    "RIGHT": "100.0",
+    "WRONG_ANS_1": "0.1",
+    "WRONG_ANS_2": "1000"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "100.0",
+  "explanation": "rate를 생략하면 기본값 0.1이 적용된다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "121190"
+}

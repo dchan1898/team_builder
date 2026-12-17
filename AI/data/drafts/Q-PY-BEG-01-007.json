@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-007",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "양수 정수 3을 왼쪽으로 한 비트 이동한 `3 << 1`의 결과는?",
+  "options": {
+    "RIGHT": "6",
+    "WRONG_ANS_1": "1",
+    "WRONG_ANS_2": "3"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "6",
+  "explanation": "양의 정수를 한 비트 왼쪽으로 이동하면 값이 두 배가 된다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M07",
+  "approvalStatus": "DRAFT"
+}

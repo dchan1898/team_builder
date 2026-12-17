@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-018",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "한 줄을 쓸 때 다음 줄부터 다른 내용을 기록하려면 무엇을 추가해야 하는지 설명하라.",
+  "answer": "write할 문자열 끝에 줄바꿈 문자 \\n을 넣어야 한다. write는 자동 줄바꿈을 하지 않는다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "\\n"
+    ],
+    "requiredEvaluationElements": [
+      "\\n",
+      "자동 줄바꿈 없음"
+    ]
+  },
+  "explanation": "\\n; 자동 줄바꿈 없음",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "000491"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-006",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "이미지 파일 같은 바이트 데이터를 읽기 위한 파일 모드는?",
+  "options": {
+    "RIGHT": "'rb'",
+    "WRONG_ANS_1": "'w'",
+    "WRONG_ANS_2": "'rt'",
+    "WRONG_ANS_3": "'a'",
+    "WRONG_ANS_4": "'r'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "'rb'",
+  "explanation": "'rb'는 바이너리 읽기 모드다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "809729"
+}

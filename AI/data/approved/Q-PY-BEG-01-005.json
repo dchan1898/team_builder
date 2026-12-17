@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-005",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "사용자에게 읽기 권한 비트 0b0010이 있는지 확인하려 할 때 알맞은 식은?",
+  "options": {
+    "RIGHT": "permissions & 0b0010",
+    "WRONG_ANS_1": "permissions + 0b0010",
+    "WRONG_ANS_2": "permissions / 0b0010"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "permissions & 0b0010",
+  "explanation": "비트 AND는 특정 권한 비트가 켜져 있는지 확인할 때 쓴다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "487386"
+}

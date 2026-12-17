@@ -1,0 +1,239 @@
+{
+  "version": "1.0.0",
+  "status": "USER_SELECTED_INTEGRATION_POLICY",
+  "projectRoot": "team_builder",
+  "basis": {
+    "teamMain": "9618401",
+    "aiWorkingBranch": "juhyeong-AI",
+    "questionSchema": "5.0.0",
+    "concepts": "2.1.0",
+    "assessment": "2.4.0",
+    "bkt": "2.9.0",
+    "recommendations": "1.0.0"
+  },
+  "decisions": {
+    "2-1": {
+      "choice": "B",
+      "masteryScope": "PER_STAGE_NOT_PER_CONCEPT",
+      "stages": [
+        "BASIC",
+        "BEGINNER",
+        "INTERMEDIATE",
+        "ADVANCED"
+      ],
+      "conceptLevelMastery": false
+    },
+    "2-2": {
+      "choice": "B",
+      "canonicalConceptIds": "AI/specs/concepts.json",
+      "meaning": "TEN_CONCEPT_GROUP_IDS",
+      "legacyIds": "DISPLAY_ONLY_NOT_CANONICAL"
+    },
+    "2-3": {
+      "choice": "A",
+      "approvedQuestionSourceOfTruth": "SIGNED_JSON",
+      "approvedDirectory": "AI/data/approved",
+      "approvalLedger": "AI/data/approvals/ledger.json",
+      "databaseRole": "DERIVED_INDEX_AND_ATTEMPT_DATA_ONLY",
+      "noIndependentQuestionEdits": true
+    },
+    "2-4": {
+      "choice": "A",
+      "assessmentPolicy": "AI/specs/assessment-policies.json",
+      "keepDifficultyQuotas": true,
+      "missingDifficultyQuestions": "MUST_ADD_REVIEW_AND_APPROVE_BEFORE_AFFECTED_EVALUATION_CAN_RUN",
+      "doNotFabricate": true
+    },
+    "2-5": {
+      "choice": "B",
+      "pendingGradingResult": "NEEDS_REVIEW",
+      "bktCorrect": null,
+      "bktObservationApplied": false,
+      "countsForPLChange": false
+    },
+    "2-6": {
+      "choice": "B",
+      "securityTarget": "AUTHORIZATION_AND_CSRF_FOR_OPERATION",
+      "currentDeploymentProfile": "PROD_PROFILE_TEST_PASSED_NOT_DEPLOYED"
+    }
+  },
+  "combinedContract": {
+    "diagnosis": {
+      "timing": {
+        "field": "timing",
+        "values": [
+          "PRE",
+          "POST"
+        ],
+        "replacesLegacyResponseField": "type",
+        "meaning": "WHEN"
+      },
+      "assessmentMode": {
+        "field": "assessmentMode",
+        "values": [
+          "LEVEL",
+          "PROMOTION"
+        ],
+        "meaning": "WHAT_ASSESSMENT"
+      },
+      "stageId": {
+        "field": "stageId",
+        "values": [
+          "BASIC",
+          "BEGINNER",
+          "INTERMEDIATE",
+          "ADVANCED"
+        ]
+      },
+      "runStatus": {
+        "field": "status",
+        "values": [
+          "IN_PROGRESS",
+          "COMPLETED"
+        ],
+        "meaning": "SESSION_LIFECYCLE"
+      },
+      "identifier": {
+        "field": "diagnosisId",
+        "type": "positive_integer"
+      },
+      "questionCount": {
+        "field": "questionCount",
+        "source": "SERVER_ASSESSMENT_POLICY",
+        "allowRangeOnAdvancedLevel": true
+      },
+      "allowedTimingModeCombinations": "NOT_YET_DECIDED"
+    },
+    "diagnosticResult": {
+      "endpoint": "GET /api/diagnoses/{diagnosisId}/result",
+      "field": "stages",
+      "elements": [
+        "stageId",
+        "observedPosterior",
+        "nextQuestionPrior",
+        "evidenceCount",
+        "status",
+        "reasonCodes"
+      ],
+      "pLValues": "NULL_OR_NUMBER_IN_0_TO_1",
+      "stageStatus": [
+        "AVAILABLE",
+        "DEFERRED"
+      ],
+      "nullMeans": "UNDETERMINED_NOT_ZERO",
+      "recommendationPLSource": "observedPosterior",
+      "nextQuestionPriorUse": "SUBSEQUENT_BKT_CALCULATION_ONLY",
+      "conceptEvidence": {
+        "field": "conceptEvidence",
+        "optional": true,
+        "fields": [
+          "conceptId",
+          "evidenceCount"
+        ],
+        "forbidConceptPL": true
+      }
+    },
+    "approvedQuestion": {
+      "internalSchema": "AI/specs/question.schema.json",
+      "canonicalIdPattern": "Q-PY-(BAS|BEG|INT|ADV)-NN-NNN",
+      "types": [
+        "MULTIPLE_CHOICE",
+        "SHORT_ANSWER"
+      ],
+      "publicQuestionOnly": [
+        "questionId",
+        "stageId",
+        "conceptId",
+        "difficulty",
+        "type",
+        "multipleChoiceKind",
+        "stem",
+        "code",
+        "choices"
+      ],
+      "neverExposeBeforeGrading": [
+        "answer",
+        "options.RIGHT",
+        "optionPlacement.rightPosition",
+        "ANSWER_RULE",
+        "APPROVED_CODE"
+      ],
+      "selectionRequiresApprovalSignature": true,
+      "sourceOfTruth": "SIGNED_FILE",
+      "dbMayCache": "READ_ONLY_WITH_HASH_VERIFICATION"
+    },
+    "grading": {
+      "statuses": [
+        "CORRECT",
+        "INCORRECT",
+        "NEEDS_REVIEW"
+      ],
+      "resultFields": [
+        "questionId",
+        "status",
+        "stage",
+        "reason",
+        "bktCorrect",
+        "schemaVersion"
+      ],
+      "bktCorrectByStatus": {
+        "CORRECT": true,
+        "INCORRECT": false,
+        "NEEDS_REVIEW": null
+      },
+      "needsReviewPolicy": "NO_BKT_UPDATE_OR_PL_CHANGE_COUNT",
+      "nextQuestionOnNeedsReview": "PENDING_WORKFLOW_NOT_DECIDED"
+    },
+    "recommendation": {
+      "sections": [
+        "level",
+        "mentor",
+        "topic"
+      ],
+      "sectionStatus": [
+        "AVAILABLE",
+        "UNAVAILABLE"
+      ],
+      "items": [
+        "postId",
+        "title",
+        "reason",
+        "reasonCodes",
+        "mentorCandidateUserIds"
+      ],
+      "algorithmVersion": "AI/specs/recommendation-policy.json",
+      "noCombinedScore": true,
+      "topicId": "TOPIC_DATABASE_MAPPING_PENDING",
+      "preferredPL": "observedPosterior"
+    },
+    "privacy": {
+      "authentication": "EXISTING_SERVER_SESSION_COOKIE",
+      "sessionUserId": "LOGIN_USER_ID",
+      "authorization": "SERVER_ENFORCED_OWNER_OR_PARTICIPANT",
+      "csrf": "REQUIRED_IN_PRODUCTION",
+      "keysServerOnly": [
+        "OPENAI_API_KEY",
+        "AI_APPROVAL_HMAC_KEY"
+      ],
+      "approvedSigningKeyInRepo": false
+    }
+  },
+  "implementationBoundary": {
+    "existing": [
+      "AI_JAVA_BKT_CALCULATOR",
+      "SIGNED_APPROVAL_BANK_200",
+      "SPRING_SHORT_ANSWER_GRADING_DISABLED_BY_DEFAULT",
+      "BACKEND_RECOMMENDATIONS_3_MODES",
+      "TEAM_FRONTEND_RESULT_DISPLAY"
+    ],
+    "missing": [
+      "DIAGNOSIS_SESSION_START_AND_ANSWER_ENDPOINTS",
+      "REAL_QUESTION_SELECTION_FROM_APPROVED_JSON",
+      "BKT_COMMIT_AFTER_FINAL_GRADE",
+      "DURABLE_SESSION_DB_AND_DEDUPLICATION",
+      "APPROVED_HIGHER_DIFFICULTY_QUESTIONS",
+      "END_TO_END_PRODUCTION_SECURITY_AND_DEPLOYMENT_TEST"
+    ],
+    "avoidFalseAvailability": true
+  }
+}

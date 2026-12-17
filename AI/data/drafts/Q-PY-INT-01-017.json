@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-017",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "딕셔너리 `stock = {'사과': 3, '배': 2}`에서 '배'의 수량을 1 증가시키는 코드를 적어라.",
+  "answer": "stock['배'] += 1",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "stock",
+      "배",
+      "1"
+    ],
+    "requiredEvaluationElements": [
+      "키 접근",
+      "수량 증가"
+    ]
+  },
+  "explanation": "키 접근; 수량 증가",
+  "equivalenceGroupId": "EQ-PY-INT-01-S07",
+  "approvalStatus": "DRAFT"
+}

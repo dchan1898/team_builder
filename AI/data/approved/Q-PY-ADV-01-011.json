@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-011",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "제품 이름 name과 가격 price를 저장하는 Product 클래스의 생성자 코드를 작성하라.",
+  "answer": "class Product:\n    def __init__(self, name, price):\n        self.name = name\n        self.price = price",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "class",
+      "Product",
+      "__init__",
+      "self",
+      "name",
+      "price"
+    ],
+    "requiredEvaluationElements": [
+      "class",
+      "__init__",
+      "self.name",
+      "self.price"
+    ]
+  },
+  "explanation": "class; __init__; self.name; self.price",
+  "equivalenceGroupId": "EQ-PY-ADV-01-S01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "803646"
+}

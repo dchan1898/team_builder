@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-015",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "텍스트 파일에서 `read()`와 `readline()`의 차이를 설명하라.",
+  "answer": "read()는 현재 위치부터 남은 내용을 읽고, readline()은 한 줄을 읽는다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "남은 내용",
+      "한 줄"
+    ],
+    "requiredEvaluationElements": [
+      "전체/남은 내용",
+      "한 줄"
+    ]
+  },
+  "explanation": "전체/남은 내용; 한 줄",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S05",
+  "approvalStatus": "DRAFT"
+}

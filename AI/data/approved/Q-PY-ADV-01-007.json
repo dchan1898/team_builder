@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-007",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "부모 클래스 `Animal`을 상속하는 `Cat`의 올바른 선언은?",
+  "options": {
+    "RIGHT": "class Cat(Animal):",
+    "WRONG_ANS_1": "class Animal(Cat):",
+    "WRONG_ANS_2": "class Cat inherits Animal:"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "class Cat(Animal):",
+  "explanation": "상속받을 부모 클래스를 괄호 안에 적는다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M07",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "071839"
+}

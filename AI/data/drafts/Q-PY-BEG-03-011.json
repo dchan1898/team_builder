@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-011",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "학생 명단의 모든 이름을 한 번씩 처리하려는 코드에서 for문을 선택하는 이유를 설명하라.",
+  "answer": "명단처럼 반복 가능한 자료의 각 요소를 순서대로 한 번씩 처리하기에 for문이 직접적이고 적합하기 때문이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "반복 가능한",
+      "요소"
+    ],
+    "requiredEvaluationElements": [
+      "반복 가능한 목록",
+      "요소 순회",
+      "for 적합성"
+    ]
+  },
+  "explanation": "반복 가능한 목록; 요소 순회; for 적합성",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S01",
+  "approvalStatus": "DRAFT"
+}

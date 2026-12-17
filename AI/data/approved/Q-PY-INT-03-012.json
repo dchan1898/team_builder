@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-012",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`def welcome(name): ...`를 정의한 뒤 '수진'을 키워드 인자로 전달하여 호출하는 표현을 적어라.",
+  "answer": "welcome(name='수진')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "welcome",
+      "name",
+      "수진"
+    ],
+    "requiredEvaluationElements": [
+      "함수 호출",
+      "name=",
+      "'수진'"
+    ]
+  },
+  "explanation": "함수 호출; name=; '수진'",
+  "equivalenceGroupId": "EQ-PY-INT-03-S02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "882518"
+}

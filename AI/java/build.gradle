@@ -1,0 +1,16 @@
+plugins { id 'java' }
+group = 'com.capstone'
+version = '0.1.0'
+
+// Store generated build outputs outside the OneDrive synced project directory.
+def localBuildRoot = System.getenv('LOCALAPPDATA') ?: System.getProperty('java.io.tmpdir')
+layout.buildDirectory.set(file("${localBuildRoot}/CapstoneAI/java-build"))
+
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+repositories { mavenCentral() }
+dependencies { testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'; testRuntimeOnly 'org.junit.platform:junit-platform-launcher' }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+test { useJUnitPlatform() }

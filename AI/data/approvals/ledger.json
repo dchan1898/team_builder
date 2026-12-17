@@ -1,0 +1,2005 @@
+{
+  "version": "1.0.0",
+  "entries": [
+    {
+      "questionId": "Q-PY-ADV-01-001",
+      "APPROVED_CODE": "424653",
+      "contentSha256": "4ee0eead4a4ee2a0d259a8a4165d0cb085634319eb4f0232de4fd2eab19d711f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.809066+00:00",
+      "signature": "f0d928d06466f880726db33c267416a3192032f37e48cb78737ffda12148a3c9"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-002",
+      "APPROVED_CODE": "978388",
+      "contentSha256": "4d6c2fe11e1438c41e4a16b8bd82cc06cb0db5299026350a8d02d88120ed41ea",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "dd19c90b53ffdd27bb216db8d8446379ae64e1f14a6e6b61d035a9c00079e3f6"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-003",
+      "APPROVED_CODE": "226745",
+      "contentSha256": "7a1635c15565915050e9e3e952a1e223feebb956465caca93852799d1f328ab2",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "87fae3770c295789b2bb184f75db1817ffbd279d490143e751da27a4e2789976"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-004",
+      "APPROVED_CODE": "388133",
+      "contentSha256": "ae6eff62aadbaf183b14d8d64abcf06408569e2f8b9693d1e6e8cf9aa9fd486c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "cd9725e2bfcf4a8894ab7d3027dec4f8f013de4c37a047dc36c7e8f782a91cef"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-005",
+      "APPROVED_CODE": "476270",
+      "contentSha256": "96d1cbedf680aa45ad9ec207ed606c8586ec91d754cca653400cfee1289a667b",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "eb6f09b1e7add5b63e58b2d628f77369547030c302c9c1b9d682a04b5e89e68a"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-006",
+      "APPROVED_CODE": "377711",
+      "contentSha256": "009277238c743c83299a0c73fec586f9ddc0d4a7e5faee8f25114fa04bcb3b12",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "cd5c572734dbaba147164aa59675b7501ec682faee63db82e22ec9827cecdf02"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-007",
+      "APPROVED_CODE": "071839",
+      "contentSha256": "fbd0bdaf8a77e0b9daf00cfea97973fe8e1f9f5d6cc0f3e619a606d21a114f2e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "e50ff30ee84aaf7499a24f812629bf5856eab467f96c6cdda5ff0d303d0d05cc"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-008",
+      "APPROVED_CODE": "457418",
+      "contentSha256": "fb42201c3cef53a95e5fc936b270f87fda70bf997316ef656db211a6095fff2e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "54cc496f4509468c9fa5b9e36474f1ed9fff9d34cfaf8ed94017956f47e2d02a"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-009",
+      "APPROVED_CODE": "089393",
+      "contentSha256": "c9537a60453cddcd4f69b038a5430cf97b62cb327d611d6930b44e2c278ba9ae",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "2ac4b59c9031dea13c7ab96fa769da5cee14bc647d8c59b7c47d9600c07c1fd1"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-010",
+      "APPROVED_CODE": "809454",
+      "contentSha256": "f175243135a0ead164fa42b2730200afeb7121ab451a8746361ac3796d67888f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.810077+00:00",
+      "signature": "87559ba74bf7f9f697fad88a6108e402c2d4b7445a55d481b8a396ce58fadbbe"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-011",
+      "APPROVED_CODE": "803646",
+      "contentSha256": "3407dc9f2be8374bcfa5c3b557dc950af2ed33853dea350526b84c4486b062f3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: require conventional self parameter; restore original constructor rubric.",
+      "approvedAt": "2026-11-30T16:15:00.569001+00:00",
+      "signature": "4aaee5d877bb37e5a73148de6ae8d6ab8adb04a7383b84cfd79d8de327e9073e"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-012",
+      "APPROVED_CODE": "206408",
+      "contentSha256": "18f4ac0e4803800e7df1d9939b5db1f19c9bd5622bf4433698d77b1e489d5907",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.823590+00:00",
+      "signature": "23333fec3038a57c177206b0c63d6da87efdea03224ad1bbd9c195bf4d617255"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-013",
+      "APPROVED_CODE": "347883",
+      "contentSha256": "9f2fb39b82f5ac4b458a8329443eb75ff57cb876be271e8698c74d3c49a5564e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "fce6f5e56086d293b8680bb967f62a94c4d6902901e9997d0c228553744f3e11"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-014",
+      "APPROVED_CODE": "155440",
+      "contentSha256": "3c0c7cc62ef0707d3b7673ad1570baf7fb7ea6b155b1fe68648829cc1c52e8bc",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "72c5eb55d298f6408a069b1fb60f6f438f508eb6ff9a4d9bc0f3f5f51a3b1173"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-015",
+      "APPROVED_CODE": "559708",
+      "contentSha256": "ed75f2e280219b3fa60aa1f042cb0f70ff550c0dc9a86c88f0c485b4cda417cf",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.824354+00:00",
+      "signature": "2ebd1add1c890d5e04826f5d1fbf0d824c7b4755a18079e85f35d137758da55d"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-016",
+      "APPROVED_CODE": "181677",
+      "contentSha256": "025eeeafb72bd15562249f9ce4cd231bbc5fb77cb32410db806e76f719ecbfc6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "d4390eb4d427b08a916e8323e0bef4beb6bce7c3af2332cb3214d67e8c33324c"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-017",
+      "APPROVED_CODE": "602554",
+      "contentSha256": "73674e5c3066101ff4e27fd53a31b724750710da2f07d98aa56781973961007d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.828485+00:00",
+      "signature": "9f3a4b39df4169d802b936291209214361384f66e0a7f665615d852953e10e08"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-018",
+      "APPROVED_CODE": "631186",
+      "contentSha256": "7c8b10e240f1db39535daa646f9c263972086d6df9638afa4688d0c4c2ab2171",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.831344+00:00",
+      "signature": "2bb7b7aa0304fe5c10c0a3250490364f0fd53253667171a0f2fccc48590c8f5f"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-019",
+      "APPROVED_CODE": "993721",
+      "contentSha256": "901e97d1b570f3fd250412226206675424be10681df33604f401b8a338a03579",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request to align required keywords with reference answer and permit specified alternatives; no unrelated question content changed.",
+      "approvedAt": "2026-11-30T14:52:18.334530+00:00",
+      "signature": "c47c7690a071be7d4fc2c47adb86a0ee6b3c1bb5cc5b9e3c35035f011e5eafcf"
+    },
+    {
+      "questionId": "Q-PY-ADV-01-020",
+      "APPROVED_CODE": "988061",
+      "contentSha256": "a2b9b7d0abfaf70409d4fa0eec5b85913183868e5365238e6ba88ed9b3430824",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "3f2fb2ac0caa3a0385e0124be58744be6ea84afd8a7bac90f51debe667104e9f"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-001",
+      "APPROVED_CODE": "088073",
+      "contentSha256": "1a96a8c966b0bd14412582cc5d4d0a3dea924265ee8083a5ebf953a04c339dae",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "cb2b215e1ef3865576fe8e28dfbc946c37df0e3dec085a69a3c80c404413cdb9"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-002",
+      "APPROVED_CODE": "368242",
+      "contentSha256": "4ae00f4415c0984d728b31aeb43d652503e678d98e269dfdf7b5be3fa0d6f2cd",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "05a4792a0698f0044a5abc07457ad7aa865ce28d5bb6b3b680a80dd2b6016288"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-003",
+      "APPROVED_CODE": "181828",
+      "contentSha256": "32640f8edbcac7b29de796c93cb2989b21ebfd6f020a3424e1f9dcc2207fdcc0",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "13fc51c5d328128919fab58da570727eda210e4cedaceef7b58353363b4e6d9b"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-004",
+      "APPROVED_CODE": "451431",
+      "contentSha256": "dc591bac11e3e42653eff2bdae7d4896b7a54253e73f10f0d6daf18edaa7557a",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "f4e0e7ec581221ea4d05011310c9612bda391da333649f8b900c5488b07e2c5f"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-005",
+      "APPROVED_CODE": "563286",
+      "contentSha256": "d7af9ad68785bd801769e3fc54c76910af833d69f5eb7636b848de4777f20883",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.811075+00:00",
+      "signature": "6ac0f458cd6642f427b92ca9a8551e5d927e8ff6e14dffa4279b22a20c3907ec"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-006",
+      "APPROVED_CODE": "809729",
+      "contentSha256": "25f63de9a87f396e69a14ec6f3f1d6900e268fc4a9132c4da2e9ec5c2193bf8c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "d5b47e1fc80d220e1313a72a40b11dfcafc88b70c9525968cf1f82bd8272ab72"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-007",
+      "APPROVED_CODE": "274920",
+      "contentSha256": "34544a7c6ceb1662920b07cf9b06090014e05fea3732ac3b7697fd143e9e1c97",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "353707b4ed2ff426e3b4438ecf8bee9413f07895ef3eb99787deaaa491a79ba1"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-008",
+      "APPROVED_CODE": "433190",
+      "contentSha256": "f76acd9670d42f769f809c3b11c6d93e97488f9196d66d26c61a3b177e832c6f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "ee7bd712a659218e69fd0f472f8511c966339246eaaf83a7423d447040fdcfc1"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-009",
+      "APPROVED_CODE": "596950",
+      "contentSha256": "08983ccd913edc1f0c79266cee118f668bd982d76fba9a7eb85e84c75d7304b7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "be7cbc43647fa25532a6e8b792023ba2522e45dcb01e7b715ffec909ed64808b"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-010",
+      "APPROVED_CODE": "036439",
+      "contentSha256": "9844ace7b200a7eee08e98178513175f987ab5c9a11a23c4533dec62e653a7f1",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "cfd53a8d77a5e44a37360496f47e377642c7ce24b1e203029c1da9b1c66caa1a"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-011",
+      "APPROVED_CODE": "259608",
+      "contentSha256": "1c8e963a14b707946a5b8fca7e68d86d98b1c58c6791ce048861578e140dc8f1",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "7704223270889c9c12ac40eaa4bbed116569441b77e602aad3435f3560b4ce3d"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-012",
+      "APPROVED_CODE": "526442",
+      "contentSha256": "54c375218224d2a643f3943b535251b7f49961ac6d1b4df5f388d6353b7506ce",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.833351+00:00",
+      "signature": "5d1776999062a0cdf0eaa2509eb1a32773d81b31ef0e7415200cc2e684c72754"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-013",
+      "APPROVED_CODE": "797965",
+      "contentSha256": "81c3a0a8658553c2c5bb93f44770b87234dbe5cee6fc4fe01726ccbf4fe6decd",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.835357+00:00",
+      "signature": "69405b01e1eecd00452742a56d3ecf94d515cbe3d3929b93531890219117213c"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-014",
+      "APPROVED_CODE": "050429",
+      "contentSha256": "1d4269f55125db688aa57db8dd75b9151132b5f64c07650986d1ad827da9ba40",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "ef4ad3086000988e8783fd32e1ec52c86e9f1da3d0b75580cd047b20a7b09952"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-015",
+      "APPROVED_CODE": "618862",
+      "contentSha256": "f640d98699d637d003bf7bf64a7b138240d50f487efa6557bd1a8b6e65dcbfad",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.837519+00:00",
+      "signature": "a081d374184f9c116c2289e13994e1a756906fce38d6ede5fa11616588039aeb"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-016",
+      "APPROVED_CODE": "353835",
+      "contentSha256": "b8a5443de1c99be8f3c95ea539403f5f7050f5d42ac4a9145c67febc3bf79cbd",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "837b7293f3ccdc03da999d260dabd781240887570cf688b07a4b5e31ccb486ea"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-017",
+      "APPROVED_CODE": "895282",
+      "contentSha256": "e545e4daddaa0f5da0e2fa7710151ac291f1828010b1e8624ad0b8cd0cb20c0e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.839531+00:00",
+      "signature": "4e4a2f35379ae930fab0e05e16cfd4a05b0381256b8f0685e1e143d24e2953c1"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-018",
+      "APPROVED_CODE": "000491",
+      "contentSha256": "519c02841dfe5fc2f5c3ae5b7f3a38d276ab67e3b4c2d2d4a425d962fc10f0ab",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.812075+00:00",
+      "signature": "111c356b733309299be14b4d1b5b491bbfbfaa6c55fae093e69b91ae29646f7d"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-019",
+      "APPROVED_CODE": "987311",
+      "contentSha256": "5fb28c63e45a62c1b3eb913a51c8ecfe9af0884b7f9ef3055b9f42b9cb03c9eb",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "da4c873953d0fb9b49dc2994ece656885bef60f31e605de952513bd082f83108"
+    },
+    {
+      "questionId": "Q-PY-ADV-02-020",
+      "APPROVED_CODE": "463655",
+      "contentSha256": "d3203e5858294267b64f069a7d981be41ba08119064ef5e47668277faf45843f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.842901+00:00",
+      "signature": "e1d36e6473483625a5fdd5f38b5734f158aae29c3f69cca98d81055634d3b0a2"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-001",
+      "APPROVED_CODE": "948045",
+      "contentSha256": "cb44df7011684137aaf9c75749befec8c227be40401c90c6114ecc82b3b0b1d6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "e2a1e7f5ee8baa0c3166f27b5afd9cc2142431be2f7ef7f50a11192e90d80330"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-002",
+      "APPROVED_CODE": "968136",
+      "contentSha256": "078703b36acc9e5adc0ff03afe96e6a0d9191c8919d3f99c1bb21b4f27723270",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "f5a8a60503241a2ab06a6cc7da08c5609b73006515c452608c9abb3e0afd7917"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-003",
+      "APPROVED_CODE": "957907",
+      "contentSha256": "408dd7b93877b1a9db0a701c9f629346b89230ae3794d9757f2a9b7bfd0c9758",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "c0a422104c6d0d5a516a63471e265eee3f65b85862d2cdede98a41906e06abe8"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-004",
+      "APPROVED_CODE": "396433",
+      "contentSha256": "c133805f068edad78af97b484ae9874933eebdd8d2e0eb261d9aa0f43592119e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "47de1fb83e05f5490b2dd9f72c6e44f2ce70dfd5a5cc0321bef9004885507a16"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-005",
+      "APPROVED_CODE": "665566",
+      "contentSha256": "e78588392023e4ddd734bfdc0fec974c0dba6e6530e63fcac11368629588852b",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "a35dff527eb11eb9e964f3da1fef653441403071cd9d2e7a1d06ecb35c69928a"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-006",
+      "APPROVED_CODE": "607891",
+      "contentSha256": "240df938ac15427d8bf1a86dfbe84c70a0c295e6c45c324a609020556fd055bd",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "64f3f1e47b8f4c9cff0e72c15c1fa126cc6e8d0b8fa75f23f018eaadf2d5ecd4"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-007",
+      "APPROVED_CODE": "513006",
+      "contentSha256": "38ab3a06fb8c90703ade096777657d4019ebddf55e74d50d537ef64422e7a51f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "2fb3b687e51fd38416c72b0b8084b32ec4255684974cc6d174d340f7cfe6f4df"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-008",
+      "APPROVED_CODE": "545346",
+      "contentSha256": "f6b01024126811846422a1cbc2240b46f8eb2698e3d72365402e0ab6af4d2395",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "54e977418442e9d15f0f9eedcd7eb9851006c6ce81ee77d0bbc4d2a7f278a499"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-009",
+      "APPROVED_CODE": "434639",
+      "contentSha256": "a10e12e18f335067fb02136ea406c4f71fb83c4f6b8e919e18f78d2910f0acf1",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.813075+00:00",
+      "signature": "0fa9043c54b00eface7bf94c291136d2a402dafce7c77c8faad9c1a1d642bd2c"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-010",
+      "APPROVED_CODE": "430383",
+      "contentSha256": "b98238b448ddc0694fe0c54c0aa79ac94a943296a7f1ee9758a82a77f0a9f725",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.814074+00:00",
+      "signature": "150650482d29a3bb33d26c488e81034c35bf3dc1d77950154e2e96f8d9717f1a"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-011",
+      "APPROVED_CODE": "250803",
+      "contentSha256": "c1a360c95742396c28e2b666b5f239253dd8430b707210006d5ef7b20900c543",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.814074+00:00",
+      "signature": "11774effa7466eca34d730ac6bc975be88bc06fb9be6e999dc7474ffd3f90d5f"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-012",
+      "APPROVED_CODE": "772601",
+      "contentSha256": "43a4937768509fe971b58082c76d446810e5e546871e1636ce56c0e89d32bf49",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: remove score_value from required keywords only.",
+      "approvedAt": "2026-11-30T18:16:47.844052+00:00",
+      "signature": "029060ace7d28ebb8bb65d8f9b11bf06387a07c601c5e0e5656400fb3bafdabc"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-013",
+      "APPROVED_CODE": "167915",
+      "contentSha256": "49434569b05fa8eb2a98dc9040ab2aa22376694fd2af9d272c23fbf30b662700",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: accept symbol notation in place of the corresponding required symbol name; retain existing required keywords and semantic criteria.",
+      "approvedAt": "2026-11-30T18:47:20.894157+00:00",
+      "signature": "914777add858d2d829f9f60912a020b72b501e690b06dea2da81a4f835e3133b"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-014",
+      "APPROVED_CODE": "047119",
+      "contentSha256": "27d888aef385b63df45fbfb6a51ec128f1288151776cc4d323bcf28f2341138c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: accept symbol notation in place of the corresponding required symbol name; retain existing required keywords and semantic criteria.",
+      "approvedAt": "2026-11-30T18:47:20.894157+00:00",
+      "signature": "3a2ed532d0987be919625bdb1b05b34b8b058c8c23423928bca4084964bfc39c"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-015",
+      "APPROVED_CODE": "701500",
+      "contentSha256": "f70426d0ff3bad530067270339f972e968fd4aed2e24d6afe58cdbd0b590d09e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.814074+00:00",
+      "signature": "c35a6ce51aa2150999f23cd8a20dd81d5349bb72438f455d517ff460af629dc6"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-016",
+      "APPROVED_CODE": "007701",
+      "contentSha256": "e8ca0a5ec56afa53a1a700143dcacdc5ec702498f688b0f620d36cbd9f05b3ba",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "User explicitly requested replacing required keyword type with 자료형; float and all other criteria retained. No independent human audit claimed.",
+      "approvedAt": "2026-11-30T14:03:50.880342+00:00",
+      "signature": "6c2ab0ef0fb770522ba639ebffe38d3a102de7910dbc670c2750a8ac56ad0023"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-017",
+      "APPROVED_CODE": "011249",
+      "contentSha256": "7d43a1efa4c979dbe622b483253b22149d53487296548829bb05017800f29096",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.814074+00:00",
+      "signature": "9cfc84dfb38773a51b88d5611496ea9e816c31dba6d1209a580c449a7a95e9df"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-018",
+      "APPROVED_CODE": "443435",
+      "contentSha256": "fc7d1b7701dac45912508cb59327e125a1a38e588f5cf9f1536730afd8ddfce4",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.814074+00:00",
+      "signature": "0cf2e28508e07fb11d016fc3fc9dc45e61b08b2769041e60739d77ce2223c6c5"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-019",
+      "APPROVED_CODE": "875549",
+      "contentSha256": "96ed21fea584c387edeea1742baa148c9fd4f576502e774433711dd158a8720a",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request to align required keywords with reference answer and permit specified alternatives; no unrelated question content changed.",
+      "approvedAt": "2026-11-30T14:52:18.340530+00:00",
+      "signature": "6164e3828cf013a2c0a245b72f52833d8d0fc2d8db65cd0e3e9b165b0c1a0ee3"
+    },
+    {
+      "questionId": "Q-PY-BAS-01-020",
+      "APPROVED_CODE": "516414",
+      "contentSha256": "699488e43f3b494e7533480a5627ed2e4b20ce9e11d6552f9ee6a7f56665e1f6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.776990+00:00",
+      "signature": "d3368fee9a551cfbe761b8f9c3fb368e72dfc1908da8c1a77215206567235c68"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-001",
+      "APPROVED_CODE": "634221",
+      "contentSha256": "873d35ea46c67c61387a9e3c89a265960d93d490be320e83651f788ec6afb337",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "0a9282f0aa1c556c70fb141f4fcae3fda605b9aa67f5b1b3752209526f2cd010"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-002",
+      "APPROVED_CODE": "330103",
+      "contentSha256": "5ea18cd80da4cd61fef23cf84821d9b5b67ec4c99d15c736286b19b93d0fd0cb",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "47c5304af7d00dfe5422f8e1a1d4b382bdc9b532a262ede1c41ebaedbc5215ee"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-003",
+      "APPROVED_CODE": "639511",
+      "contentSha256": "d244117fbe60e020b1fd833cdafa42ff431f155a3d7c8431e68a45aac8e5b308",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "41829b13d805af41b78f5d9937ba784ee2225211697a0f31663e901435567341"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-004",
+      "APPROVED_CODE": "683570",
+      "contentSha256": "d477ca381336e5412957a921fbc3e8840acdd62463c751a205511998a5bf3ad9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "4e88c49303cd76670d74e24d9bd3721a95e2278bf3f3fc5ef64e64f21e99edbd"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-005",
+      "APPROVED_CODE": "107671",
+      "contentSha256": "d8974a718b51eb14ba2bb4783e7b9719c91163e847a26bc7965876e14d46831d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "b94aab4d051fb781c1c9f6cca828b25973ff596bc75862c3eb3041a331702a61"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-006",
+      "APPROVED_CODE": "687059",
+      "contentSha256": "c8512f94c7a2d850b5deac566087d2b131130a7c34c1ab339f8bfcdd88641375",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "bcd492ca611a823862f42ae3c9ae65d357851689f260eb1cfcb2542e9c168d09"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-007",
+      "APPROVED_CODE": "074049",
+      "contentSha256": "fd3b7e0a43c6d3a346a91f87854366c8bf2b25a1afc0508f61b46e2164a229db",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "6d23e394390ee7a46edce3329e6dd36824095aab5faea2f8456ed3e34bf5a108"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-008",
+      "APPROVED_CODE": "869307",
+      "contentSha256": "ef5be14a5fa3310ec7bb235029a09bae2a842b0e0c1f9d07035d2e1c5e9c5aa8",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "3a6eb5566629a35ccaf101db9597dfa4e7ee08c4f968653d1c3868c738a39ee8"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-009",
+      "APPROVED_CODE": "063284",
+      "contentSha256": "dfada327de1886da93dd9bf616384e6d1db8becd1cef02a76c5e6bd3a37f1c53",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "32b57c660600e066522a7ebafdf59a4f304228ecd60c84640d8667200e660c40"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-010",
+      "APPROVED_CODE": "666232",
+      "contentSha256": "696b6e69f15ff8ddd914e2189cb1aab49eafeaca6c95b17794748d6c554bcf77",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "60f39e190c8db57e1d4356386221c41faeab438ab95212b1a6d9113c41969bf9"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-011",
+      "APPROVED_CODE": "015931",
+      "contentSha256": "e147b949c043b2291ebee83a72c22a1dcc02549fe4e18611ccf338447b94bc98",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.815075+00:00",
+      "signature": "9838f32ff4b90a85c25137056fc3c4b94775e9827820358740bbf62f6e47a6e7"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-012",
+      "APPROVED_CODE": "511847",
+      "contentSha256": "b4e8b726015f5f9bc459be2c5c7de4244613c94aa9663f29bd6bf2db637dc5af",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.778189+00:00",
+      "signature": "26fdbc9d29058276204ea4ff9ce87bd77a5b8a6ab433c56072f44d8f646228ac"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-013",
+      "APPROVED_CODE": "524209",
+      "contentSha256": "62dd1a244b54ea0f7d60a953b5f662513b3ce3e753f6b1aa93c0a8f8aa7175b9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "6368567fd7d8e182348c59ba1df56c1b9ce0b1e2eef41d1c0c7dc650d16b5472"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-014",
+      "APPROVED_CODE": "380579",
+      "contentSha256": "9181184be2bbab3adc5d743b095202fb06e664fd307a53426be22074baee2026",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "87a5cd693c9ac6bfd0ddc11139d404de971491adef273ebba56c84e57e8ffca2"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-015",
+      "APPROVED_CODE": "100798",
+      "contentSha256": "e3413bb3d25f1f5f581baec3d7df498d2394b244d0dc33c7726bdc44c6c348c1",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "7188a788e20aca0c249d4d1fa9eb3c2b48f317abcc41c6652c1b170846a11990"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-016",
+      "APPROVED_CODE": "801436",
+      "contentSha256": "f1eb34d5d96c3fe378184466790825aa74ec125e4139539a643f65ec5a725642",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "c78211a40b8999fd498235a7e07cd5ca0a47b42371d49894fa10923d47a0ccbe"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-017",
+      "APPROVED_CODE": "316144",
+      "contentSha256": "b5d7ca3bb0cf4d1bcfb9317a36461fb5e00e58ef65f653257fc008b1eba17a8f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "da9b9c9f0bcbc0dd7a1866338175e053ff31310b8bcab3da48f8b38a38c57836"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-018",
+      "APPROVED_CODE": "248251",
+      "contentSha256": "8b1fec9a4d3122d12c67f8911ce4ebf4dc89ffc1bd7ddf390d4f0bb8294a3bdf",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "cb57b238c3c69f344ac330380dadae63c6841824ea88753656f9aecfa3dd3801"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-019",
+      "APPROVED_CODE": "625793",
+      "contentSha256": "f206786092f6d269f5eaca972555d139b2f476456028269c24452a765febb682",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "a811aed9cdd2fc063bd47d5b984698f37863aa264db9750d151f3f9bfd9f078a"
+    },
+    {
+      "questionId": "Q-PY-BAS-02-020",
+      "APPROVED_CODE": "678601",
+      "contentSha256": "8f5d44f815268d8cc3892b3731c9b9a063b38ced851fbb637c839fdd0c1f2af3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request to align required keywords with reference answer and permit specified alternatives; no unrelated question content changed.",
+      "approvedAt": "2026-11-30T14:52:18.344159+00:00",
+      "signature": "2130fd930f294922c6f381bf8dda05af7212024be83f21ff0b2b5e2a25ddf93a"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-001",
+      "APPROVED_CODE": "609229",
+      "contentSha256": "d9753fb9d1d8e414e97e68eb1f99ac6d7b697c50e7ba5ae513d8e9fc8bb59e13",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.816074+00:00",
+      "signature": "734f6901498f090da14b6b8158cd30e77404e035e51e0e7c76e159528f9b52ee"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-002",
+      "APPROVED_CODE": "855506",
+      "contentSha256": "4526990ec6dacfb27bbf584ed3275344f8a6bee973accc05b987a58f67ed6b78",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "f520175ca1b7e4329fa31d56c237c817594dafbbabadc70dc9dced36415b3e0f"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-003",
+      "APPROVED_CODE": "136112",
+      "contentSha256": "f711f4db1659b4bc562e848164b84ca133f9daf99c16535570dcbffd29ad6ea3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "b294f6c000b929ba5e4dd663e9e3d113ddef8a705489a28c6c760258a47c9e88"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-004",
+      "APPROVED_CODE": "986076",
+      "contentSha256": "ea42b2e602646dd1373ce3563f8dc39e71096fdde7ad2e0e368eeb2b1f73be9c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "600a968bd8ec985679a85aaff76e962d4844f31e3adec72f80a7f25ffb1de1d3"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-005",
+      "APPROVED_CODE": "487386",
+      "contentSha256": "e0878b07eba612d78439dae43c401522dbf50edcdd16ce34fa961b0142b93aae",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "b940aed2efe7b26b2fa923aad40378c33b35a626875f10efe035f4885a023467"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-006",
+      "APPROVED_CODE": "630571",
+      "contentSha256": "72de0c4e5059dfb298eb102d89b747934ec282be8a07b03062b09050b66bdfdc",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "4fb4795271bad267514a1d29d7bf50b05168c9e561f0383f0eb583d86da87c3b"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-007",
+      "APPROVED_CODE": "685591",
+      "contentSha256": "e1f47734508d75d319086b4715bdf7b3a85a1474b795cc89ede5649e8c8336a3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "a033e71614a0b6dfa551a9ad823d491804054d5d2bec71941702606cbebbb337"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-008",
+      "APPROVED_CODE": "176670",
+      "contentSha256": "d8613c05a64c940f899e2631a5156132e55354f5834d60577cc5847d7c2755f7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "fbe620a3c97a4ce2f90f8134ccae0881d5e05ba2eab687b4dc9f5710220448a2"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-009",
+      "APPROVED_CODE": "513401",
+      "contentSha256": "da17e7329a01f19dce96fa91498cd1748f271ffd94dce3a72d2311b5508869b7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "1b83b8ceae4ad00b4e7b26abdd61aa8068e372e107b0ea4e633b852a2d2fe8d7"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-010",
+      "APPROVED_CODE": "292128",
+      "contentSha256": "e790c84094389e583d60a7ee0f9382c764a109d1c1e83c2b89cb4a067acc10f9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.817074+00:00",
+      "signature": "70b7ff38a09d6d01bf592be87731a5c044abaa9b7a57eccd8a28b48a1eeadc30"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-011",
+      "APPROVED_CODE": "230246",
+      "contentSha256": "052c9ac17b3b42f69770ab4e3d411dd7e456dec7db83e82774401eb700df5895",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.782700+00:00",
+      "signature": "89cf303d2b450f06b4c1a0357e9ce546f79f83a8604585c1454ea0d52731b15f"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-012",
+      "APPROVED_CODE": "195910",
+      "contentSha256": "b9c03dd1264d7e0080e5c70a90146222823efa20f6ad67ee6935be0a23f91e8e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: do not require arbitrary identifier names absent from the question; preserve required Python syntax, problem constraints and semantic criteria.",
+      "approvedAt": "2026-11-30T15:41:40.575730+00:00",
+      "signature": "5f7d8d8202f48796141a3ff7cb6e17197966422724ded5a35a2e28f2cbe54670"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-013",
+      "APPROVED_CODE": "045608",
+      "contentSha256": "f4ee98e4d02e3f8bde83cb083301bc664a231794853ca488cea47d742835ea1e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.818075+00:00",
+      "signature": "d5d9951c9e9c670bb1c8099dd96a5756893e55a8bcf3471bd39f2e519e2c9c3d"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-014",
+      "APPROVED_CODE": "222648",
+      "contentSha256": "bc5561537cbedac2b7817455cfa027168a85cc7eeef64c106612fb1fe6677a2e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.782700+00:00",
+      "signature": "c188a26aa90a5cf7d4419a57bc10154e322d3f16697a5058854f9d14484347a2"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-015",
+      "APPROVED_CODE": "696961",
+      "contentSha256": "084278518d3ccc656c69b35f963a09465fe17deb2f5eb79c297ab1da61cf30c6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.782700+00:00",
+      "signature": "c98eaa457e0af5f9394babc7ef2530138fb55206748f957d53749cb044d79bbd"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-016",
+      "APPROVED_CODE": "164030",
+      "contentSha256": "93ee2b3508545a74b07de6a8c177563e4bf2573cc59d1b7226f1621866a03136",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.818075+00:00",
+      "signature": "a80cdea43116f3ec5dd8e8b47c4dd867717ca89d4b243137fadf014166b01827"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-017",
+      "APPROVED_CODE": "454374",
+      "contentSha256": "6f52d0f57fc726e3955ec4765a6cdddc61ea865c0fa97d4965abbfd33e64c74d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request to align required keywords with reference answer and permit specified alternatives; no unrelated question content changed.",
+      "approvedAt": "2026-11-30T14:52:18.348808+00:00",
+      "signature": "20429381548ed95a1f221aef1c54f2fdaa5d6cc4d139b6a3b90fe2f3df603f34"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-018",
+      "APPROVED_CODE": "128690",
+      "contentSha256": "fc70a3bfa5a55203e3a6c9adac80255206ca63e0ffa4d40b6a79cad88340fef3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.791214+00:00",
+      "signature": "302666c9a4e18fe2e83e14cadf3071a0ef2f46cde1eb3ea06a689e68873fe226"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-019",
+      "APPROVED_CODE": "258505",
+      "contentSha256": "1c8de8f457a27279715e7551338c6cf32863974f30ba33a82a6da0fa2436e65e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request to align required keywords with reference answer and permit specified alternatives; no unrelated question content changed.",
+      "approvedAt": "2026-11-30T14:52:18.350814+00:00",
+      "signature": "65791da0e67a30bb8a7987a89352866033c26d2ab49dd507ca17a3782ba96df3"
+    },
+    {
+      "questionId": "Q-PY-BEG-01-020",
+      "APPROVED_CODE": "611300",
+      "contentSha256": "88bed49339a2b5b94eadc7f4bd752bee29ab853469cae47727e98fb0b865e848",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.818075+00:00",
+      "signature": "dd3c65e74d846f49914cbd6d6f47d30dae82f2a22d1bb43fc7fe4c72424e5f43"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-001",
+      "APPROVED_CODE": "705182",
+      "contentSha256": "5a1f52727b0d406c40dfda4b134d8b0d923f6bef0d53e0f1977f5f01a337a0fe",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.818075+00:00",
+      "signature": "555bdc1738b16156d0b74c8a2276aa2d9d83adbe17dd6790a3e7bb290305b389"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-002",
+      "APPROVED_CODE": "161079",
+      "contentSha256": "7b12a05726ab413e3e49af982119ae8bb28e0038fc4b57cf65576438a7818dad",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "c6b8dde6d459d41086da65d78c9a54f3de4867a231904258f1492f9858bf48c4"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-003",
+      "APPROVED_CODE": "501079",
+      "contentSha256": "0372cfeca445999781d9e1fb9ae2782de0e1016a38c56d3f65198b32a983cbf2",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "32a3dfe557b2b2f1bc6efdec2da5649cea19fc467a4282abfdd471ac1411b431"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-004",
+      "APPROVED_CODE": "479632",
+      "contentSha256": "2e25a2b4e0348858396fc2d31143f56d560bc82e227d780139b3d54655fdfcb9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "1facc3ff2cea56edc430df8bd1a9e2fba63f2e061cde16d5c9161efd3052f6a4"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-005",
+      "APPROVED_CODE": "950545",
+      "contentSha256": "76da19eb1a4ee05fe55e4ab6fd16085225d946e8d3a94ce0e7da5ff29e732c10",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "7bd405d61ea6f9c6286685244268028188418684883b54f0dc3d6e47c370e23c"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-006",
+      "APPROVED_CODE": "855194",
+      "contentSha256": "55f962a0720c84071bf898923a08c58db306f13f78ea8ea362a228e55c0c0328",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "43ba70772ba3f8fa54dc73605b75a927f5745bde48422c109c965b305cdc267f"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-007",
+      "APPROVED_CODE": "949535",
+      "contentSha256": "7ce3456808cc6cb87296aa81db30724d9ebd767ab2f79d46d02d5658112372cd",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "72527adbaf85297db487df254054221f461e74d94adb0a259e2c26638c92d922"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-008",
+      "APPROVED_CODE": "296293",
+      "contentSha256": "b6aa6da03020b11b788d7b3e42635ccc91aa5d482fedf111aa46e1136b67e85e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "63deb3e074bac84d019c63f13734cad09c78b4d4fba56557cfc567780c48ed6d"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-009",
+      "APPROVED_CODE": "395558",
+      "contentSha256": "07bf302c65848e44cf934627392082458be83c1a7c13a0df0d6b0211e659431e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "ae59c6a2cf5931351d284116ce2b7397ffcb39702cbfd1a53c80307569871cd4"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-010",
+      "APPROVED_CODE": "933384",
+      "contentSha256": "a49d7bd328816058d2911df66b865bd7ce0fd2f049dfa0a23f8a8c71489deae9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.819074+00:00",
+      "signature": "da1432e6aa4fdd02d644fee9c1312c9d7c4dc8dd4652e6917f63bc9e21738075"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-011",
+      "APPROVED_CODE": "824429",
+      "contentSha256": "a24b93a2c39fb4a1aee43b995c69e4eab8e0c966bb633d107484c05bcdc6908a",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.820074+00:00",
+      "signature": "462b12d4c9b70c8d70f1b495102a675fdcaba79edba59290e49ebfe0d74793bc"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-012",
+      "APPROVED_CODE": "660625",
+      "contentSha256": "a7b9195ee6d49ae8f26695043a4c6f2a56333a17e231ee877918040bdd6afc0b",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.793661+00:00",
+      "signature": "9e2f78aaf2b7572fc5a82eb1be92c48f9e6718551c182e2a33f5fc46adf47b6f"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-013",
+      "APPROVED_CODE": "535865",
+      "contentSha256": "5a5d3a57a7f346a8e5056f41d24e3ee9f9960238e88f151f78f7d2c8bc5d1de5",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.820074+00:00",
+      "signature": "16e6163d8ffdcb3404c3ee6f7fb5eaeea0dc0078bcc6b62524018bf82259ab8a"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-014",
+      "APPROVED_CODE": "772481",
+      "contentSha256": "077f4e83833f7debb708b0f260ff27adf66d1aa72d8834e83b7332687b984c97",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.793661+00:00",
+      "signature": "bad8581fba4c2b2133304c6335e3056e1d8444f291d7e269bd33625a43fe562b"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-015",
+      "APPROVED_CODE": "825984",
+      "contentSha256": "384e44be05367532a1507ee2566ff579f1e6d1a9b4bee6b8fad04c488cce926b",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.820074+00:00",
+      "signature": "5df5497903fb14cb0c45618ebef52792eb84a34b1cd8c904019873f9b840082a"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-016",
+      "APPROVED_CODE": "919395",
+      "contentSha256": "91c9079be84f1d538ff6df9660dbdea6f2d38fb779c1641cf211e4ce62ce6cba",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.793661+00:00",
+      "signature": "4bf9e0f038cc834e4e4f59fc821871c555aefd5dd40f35825c8bf7534e3a7407"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-017",
+      "APPROVED_CODE": "897880",
+      "contentSha256": "e8139774d6a6d45bb583f161334dff0aeedc55b34e56a970abce39139103a0b0",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: remove only the specified required keyword from S07.",
+      "approvedAt": "2026-11-30T19:13:56.281763+00:00",
+      "signature": "2c4d5f1504352f24f88e3d4d563f459ccd6ec4162008b6e2781eb914323db3a6"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-018",
+      "APPROVED_CODE": "508283",
+      "contentSha256": "00fb7b40f8b79c09c858029b887019e3f2a45c78ffad79c9f3650029b05d8f90",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.820074+00:00",
+      "signature": "fc2033e9dde82c0cad47f0c5087160325f00818f50a1b7d2bdc2f5d195f907fc"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-019",
+      "APPROVED_CODE": "120637",
+      "contentSha256": "08ca3325af6a7cc2dece02543808f500fb67290bf5927721397ad04c32bef582",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.793661+00:00",
+      "signature": "614eeebe7119c693b024ddfa3335974fb513fdcae9545d19717d472341975bfd"
+    },
+    {
+      "questionId": "Q-PY-BEG-02-020",
+      "APPROVED_CODE": "521136",
+      "contentSha256": "7457f01f9111331b837a1b4570107d6c3df0ab1a9f3fbb6b1f7dcc8e6c28e8d4",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "d1cc91949c898b2db558fb689d2d98c1b24663b9300552dd4de7891d92c750cc"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-001",
+      "APPROVED_CODE": "244521",
+      "contentSha256": "cd49277a4d033a6448ddc7ac9fbf2e45bab196cefbe30444189c5b9317133218",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "5d679562242ffe6bcdf7193f269ec021de9e4911717b0f8e10c93558018f4519"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-002",
+      "APPROVED_CODE": "606630",
+      "contentSha256": "8a2851d2e715a56456ca7221fc5cb17fc5bc1dc268e70937c4c89996a94c85c9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "352b2a1d11ba1ad8a22bfb0f28896be04c203e7d5a6f9ca7bb988b5ec0a44ea2"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-003",
+      "APPROVED_CODE": "257746",
+      "contentSha256": "04d2b6ed1253dce947dd36d33f0eafca73db81b9f3700c0f86ab1dd04d0e8a02",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "8966c9e6514b6a2eb1eb5aa46cc56b3771623c523ef3bd24af1e49cabbccd52e"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-004",
+      "APPROVED_CODE": "004180",
+      "contentSha256": "1a7735d5c94bab17bca2ebf32b18f92a59d61b3abe50190a6124b52b795981a7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "37b239d8ee3f7c87c7bdfd1271fee33e4d1f567db079b369abb2cf421b90b1c5"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-005",
+      "APPROVED_CODE": "543190",
+      "contentSha256": "ccd6f386d596f9a1d455e461181db1e21c272370bae0f32042b402b446628ea9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "bdd367ae09f3dcfe600e4576d50171272e78db6886536f7b3d8eb8348dda05f5"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-006",
+      "APPROVED_CODE": "966602",
+      "contentSha256": "7c933c5cd684c9922dc863d6dc45567d4c1f8b950f9f1cd91ccc36453bc1566f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "15342e3f2eda727a2aedea81589160b09aa4250e5376581d409431ef180c36c6"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-007",
+      "APPROVED_CODE": "942218",
+      "contentSha256": "1b2bef69ea06b6872a700e481818dec932a9abfd6dfa2f11280c27d336868440",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "9096622f26a1a50c5b55e0b290ab0f6706e6361a58ab6eb1bf500218b541ab89"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-008",
+      "APPROVED_CODE": "724992",
+      "contentSha256": "5779e5d9cfc9587e782f6c0a7ca9c467d7dcb74761c3f13b2f0a7ae2ecf420b0",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.821074+00:00",
+      "signature": "07cb6cc3b7bfebb882205fb36f7551c8eaf7953720505b7ec75ce2c2b9b53d60"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-009",
+      "APPROVED_CODE": "719077",
+      "contentSha256": "670d0d975b6e04ce20b888a18b793c99901562374da8b14046ff3f012667b50f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.822074+00:00",
+      "signature": "8838999e5723015160c49f3cc9ea3101901555cc3974527f8ad0adebdfc947c5"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-010",
+      "APPROVED_CODE": "192034",
+      "contentSha256": "f37b3501adefafdcdcaab3713125223366235d799de4a321e63459c3ee705b68",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.822074+00:00",
+      "signature": "9318a644b17eeef2f62ca235b8623f4158ccd7785c55bd9e8488035ab16366c2"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-011",
+      "APPROVED_CODE": "449009",
+      "contentSha256": "d023807e0d212e683c1812ce70b7bea80a364e301ca43f34d686549603a59169",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.793661+00:00",
+      "signature": "5478f051050d5485a9bbb9c9efe9e267004fd72a103f6836438ca6c526f53657"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-012",
+      "APPROVED_CODE": "208723",
+      "contentSha256": "1feb30f8e1d4b08683ec4022b4d715f3714d7a7f215e9926d60dc2ce847c8efc",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.822074+00:00",
+      "signature": "5314b8fa7672c997d45e29d695aee0b127b7e25a85a4ae6be4b0ce7ac6a5ce8c"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-013",
+      "APPROVED_CODE": "312465",
+      "contentSha256": "9ba2842dd7ec04c2195d3c90ed6e83251d2354b16903a76137c1d07e9022462e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.822074+00:00",
+      "signature": "b50045e3b1ad9729b324ef8d3e19b1bf7eb1e808a16637e3f4189bc66b25a256"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-014",
+      "APPROVED_CODE": "460347",
+      "contentSha256": "142434b6d89e42977115218b20338ccc1b4eda5b64d9c13a16ea3ad921be0811",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.807225+00:00",
+      "signature": "2c866dc62efedcb4652e3061182ec534381b2191a8647122e51312c78ffafb34"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-015",
+      "APPROVED_CODE": "432584",
+      "contentSha256": "e137518487020498f8bcdb4359124bc85f3c42cf47707851ce6566add7c14cec",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.822074+00:00",
+      "signature": "ec4c8fb25543fa99e8ed183f1e1d3311b9d201ebccad6d236e462fee7a0300cc"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-016",
+      "APPROVED_CODE": "734302",
+      "contentSha256": "575ce4e29e77bccceaf44ac63c7f7e03d56fe32f99fbfe5e6fe1d81419a2fec8",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.822074+00:00",
+      "signature": "3422476355b2e0f209f28a00504b3a364544366e9ad8b91a000c2a035cc9d2ae"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-017",
+      "APPROVED_CODE": "283762",
+      "contentSha256": "bbc345d2697d51b12d8267bf5aaf8fb999ebd888034953d791d51a174e161aa8",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "46145132236a8668472ea9f9b776d021300eaeb32c684a4f7132a726c3176e6e"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-018",
+      "APPROVED_CODE": "206399",
+      "contentSha256": "2c589e801ef05b6bf6ee1b4ee9a42ae3bf949524dd0b0e9ccf93db9b3fda062f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "c65960cccf8d7f5245e48ca3a910c165056a7b6fef83f8613278fa89151c124d"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-019",
+      "APPROVED_CODE": "553583",
+      "contentSha256": "b23fa1992001d21b1ca9a625d4ee7fed23c034fa5a23d7a004b2cd59761dfbb7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "b8649071a624062ef6aa40ae104d4d23ca64d1fdbd60993ca853119516e9d94a"
+    },
+    {
+      "questionId": "Q-PY-BEG-03-020",
+      "APPROVED_CODE": "456700",
+      "contentSha256": "514d54496894c7f8eb084ef243d9a9d170fe3d3fff13d565c8c7d3780cd60c8b",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "bf1e7273acce681780ca253401ffe685c54722af8c2bd7dc189d613aa8946a48"
+    },
+    {
+      "questionId": "Q-PY-INT-01-001",
+      "APPROVED_CODE": "875488",
+      "contentSha256": "c7f45cd2a14d31f099c484a4cb48a1b19ff1aea3d6d6675e9a9d6488605e7c5d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "6385bb8a10edbeac1c71282a46a38c0ceb870eb67a0e3b36a77daad4282ee865"
+    },
+    {
+      "questionId": "Q-PY-INT-01-002",
+      "APPROVED_CODE": "909537",
+      "contentSha256": "821827739fd23e10c278cf9167962580fddceecb4b0c1f09f601418a3b67ea67",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "224a1f56de0fe4d8b393c9458ba572dc4d9df528c095ce3c3eb3e720b7cbfc8c"
+    },
+    {
+      "questionId": "Q-PY-INT-01-003",
+      "APPROVED_CODE": "317866",
+      "contentSha256": "9ad1e80d7f9d5e77e543808daae2bd5583e1b7f33f634e1ebaa3977e60bc3f0e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.823074+00:00",
+      "signature": "093059420fc99fc3987eaeadfd201f75992e6147b4330bd838bdebd4f7168f66"
+    },
+    {
+      "questionId": "Q-PY-INT-01-004",
+      "APPROVED_CODE": "449909",
+      "contentSha256": "b4d31a9b003e207e636baeb04f8b87706ad5d66a7ce6007fd76adc2fd54f3fa6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824075+00:00",
+      "signature": "69f5f58a23d72739449f12f2b01ab9a9f2f5865732e977bd4f25e8e642c194cf"
+    },
+    {
+      "questionId": "Q-PY-INT-01-005",
+      "APPROVED_CODE": "438314",
+      "contentSha256": "64d967681406e059a89bced962951b04c028524453c0ae139076ad9be2d4b4cb",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824075+00:00",
+      "signature": "024d056077c9716b29937254b25d241e90676f244a815786e99845322120545a"
+    },
+    {
+      "questionId": "Q-PY-INT-01-006",
+      "APPROVED_CODE": "360020",
+      "contentSha256": "45c75563973a9c0a5b9d5609e00621ed810f71c220d191b3f41bb902b5ed7da5",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824075+00:00",
+      "signature": "048ed276d255a8ce03898ab99ef99b8b56ef40acce16eedf8831b584fe562240"
+    },
+    {
+      "questionId": "Q-PY-INT-01-007",
+      "APPROVED_CODE": "338707",
+      "contentSha256": "4128511a94a7e48ae1c112800b74edc308fc31afa2784453990f07c92e121b45",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824469+00:00",
+      "signature": "a6d4ae07dba63912bd7c6a3d20cb3841d3f10dcef8b4b1809aaddb583f03e08a"
+    },
+    {
+      "questionId": "Q-PY-INT-01-008",
+      "APPROVED_CODE": "105320",
+      "contentSha256": "31a756fd78f52f269ba1ba534791b772f9f3a223c50be9cd36f83d9812392d12",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "8be3c68f631ac4601ce4bf3274158d382b3b919576f056ec0015ea555403c1e6"
+    },
+    {
+      "questionId": "Q-PY-INT-01-009",
+      "APPROVED_CODE": "055651",
+      "contentSha256": "7004b52fa8df27b0a29b0fd1d769efa397e9b6ceb699579f3ebd1fa4fec273b1",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "dc4f6cc0ee2af35dec48636b38c3e7b92622ec6208949936babe00053eceed44"
+    },
+    {
+      "questionId": "Q-PY-INT-01-010",
+      "APPROVED_CODE": "482368",
+      "contentSha256": "9fac32164558e5eb171e0a112dc10714c14339cad1acdf170c423451de097b26",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "b95a56a8f31bdc4e30bc5966547203822d672dfd6299207444bef50b932bf2d3"
+    },
+    {
+      "questionId": "Q-PY-INT-01-011",
+      "APPROVED_CODE": "196578",
+      "contentSha256": "54b52b8bd2a137c2b53b59d252153e604bfc815fa5402f4d7deaa31c66373727",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "84d83023aec2e1c044cb1a4efa541673bdb3915b4fb8370135329b7b0761a6a7"
+    },
+    {
+      "questionId": "Q-PY-INT-01-012",
+      "APPROVED_CODE": "813488",
+      "contentSha256": "5ac1d9362dc351d11617fb8c6144eaee2b9afa8972099d829449789fd5ef0b7c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "f58e5b549a34108bde60e2bab7f32c26337596be6c012d87ff41aa15ca4b45a0"
+    },
+    {
+      "questionId": "Q-PY-INT-01-013",
+      "APPROVED_CODE": "149492",
+      "contentSha256": "8d87ebda10881984cbe037d5f6d4546b9fcd62bf97f3258cddaaaeb98d6f3b57",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "695832e153e0f94b0fd198ffa79bdfb7b27fb007ce69e44baa405c7593e6b893"
+    },
+    {
+      "questionId": "Q-PY-INT-01-014",
+      "APPROVED_CODE": "490300",
+      "contentSha256": "19b720001f7f185649aaaea1e5464ed579bef40ece54b899f8b1d65e86c0c3ce",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "83203f31352f815fe6d0fb7fd150b31d5ff297c0c3b33b06b44541956170c439"
+    },
+    {
+      "questionId": "Q-PY-INT-01-015",
+      "APPROVED_CODE": "204486",
+      "contentSha256": "26b8ee2875495bc87801e2b7b9342d866a7846f8cc2a7ba517422fae423b70f3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "1dc1fac019066b317a620ba83b0ee1e1ef86d8c6296767f1f4da26dd93b3e741"
+    },
+    {
+      "questionId": "Q-PY-INT-01-016",
+      "APPROVED_CODE": "134036",
+      "contentSha256": "c3b86b5a1acb8d94442f7443429b7ee9b2252f4820aacbcc85d096f0c6fa66c6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.824927+00:00",
+      "signature": "8f27b7e1c27eee56c1faeccc383c3c90c997c0b79e70063742780523cff1df85"
+    },
+    {
+      "questionId": "Q-PY-INT-01-017",
+      "APPROVED_CODE": "066439",
+      "contentSha256": "0a2a07376cc3f089d65c3d276cd5e07fc1b28ab10b62184592a015c2a70299ad",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826330+00:00",
+      "signature": "4509512dd5f40b743b02df3d5f8048d1d6b2282f76082d19f3ce228b7ebf8d69"
+    },
+    {
+      "questionId": "Q-PY-INT-01-018",
+      "APPROVED_CODE": "648366",
+      "contentSha256": "f9d53a1689aeb7e167eea633436f27261d0b3e06a842426b073c5f6161dd5963",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826330+00:00",
+      "signature": "59c0aacb541db143805b8f69d66db8f40f4abe44d801175e4cd69afac2da055f"
+    },
+    {
+      "questionId": "Q-PY-INT-01-019",
+      "APPROVED_CODE": "454229",
+      "contentSha256": "21b27ea86979a23d8dffba471e3b284d28cc25fd9b35f514e89930379e380c54",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826330+00:00",
+      "signature": "0e51ff3238b1da524dee6f3b1b3e7d5eb674a1d38127f8659e32e59aa91f32a3"
+    },
+    {
+      "questionId": "Q-PY-INT-01-020",
+      "APPROVED_CODE": "304780",
+      "contentSha256": "c4d3a415fc8e5fae3ac07916410b2e3afed2b487b21b3312e5e5ad7847e7acd4",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826330+00:00",
+      "signature": "5d68154d14a010cf9641b588e497699df7c1f4975cf251c1cf3760e1825e2f09"
+    },
+    {
+      "questionId": "Q-PY-INT-02-001",
+      "APPROVED_CODE": "774355",
+      "contentSha256": "4e3868ac0bb4244d3b3c272569ebd46bc382adadf0178cefa6731e2967ebfb8d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "fdee1288c0a78844630b81fad3e1869f8ee7a99bf478cdd4f9d3c99c216f5722"
+    },
+    {
+      "questionId": "Q-PY-INT-02-002",
+      "APPROVED_CODE": "419933",
+      "contentSha256": "852d094e3ea663b2c29dd1f3683df91114da654317c4781f86dd4fff3dcf1e00",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "eafae89834978f135c234d1c1c13f3971a0387dce597cc56b616efea873444ae"
+    },
+    {
+      "questionId": "Q-PY-INT-02-003",
+      "APPROVED_CODE": "211905",
+      "contentSha256": "26f85e51d3b1c16a4b3ed2b3c0e0353ba0f1c5ab571f66455ab76454eec2d3a6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "51b4ee029fe9de7a3beb81926179ed72381f565594caa3e9634b7f4bc7805d13"
+    },
+    {
+      "questionId": "Q-PY-INT-02-004",
+      "APPROVED_CODE": "419780",
+      "contentSha256": "394e172f10ee9995c1bb23c73fd47fc6e569561308b84b5a5a12f1bfa4a2758c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "00f452ad8d652ef29a9247d5eee2469b5cd533c370b347b16f4c456aad2623b1"
+    },
+    {
+      "questionId": "Q-PY-INT-02-005",
+      "APPROVED_CODE": "701781",
+      "contentSha256": "4c9e9ee895bef719d1cb6526e76f886737836fd772223eb6f0f8fb39a746794d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "d400ae55ea28a696735bd3e579135445a399b1860c124cfc7ec1b89eec8a6c9d"
+    },
+    {
+      "questionId": "Q-PY-INT-02-006",
+      "APPROVED_CODE": "650813",
+      "contentSha256": "491c0f3bc8c19e8f161ce2904415c324c6af0941b604794576c5494ec2a46957",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "2b63ed4c52920c6476ae272637119a66fd1493dae25a0c4dfc0afb88b979ecc0"
+    },
+    {
+      "questionId": "Q-PY-INT-02-007",
+      "APPROVED_CODE": "200189",
+      "contentSha256": "e98e9074e2b43fbaab499ce00064db3e94d94a212cbd690dd0a1b7a8f0f5d91a",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "34230639034421b84cfcc7f705a639d5d2fd53a2917e064dc826e94c5389d36a"
+    },
+    {
+      "questionId": "Q-PY-INT-02-008",
+      "APPROVED_CODE": "392951",
+      "contentSha256": "5b86812acee7dd0dbe797f294d404794cb8c2eb23c29ce41b4922eefb13b2e8d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "dd321d9fbc75c4ef9061c2a074eaad1ebfdbb1dd1330abe4429cec6b6a360dde"
+    },
+    {
+      "questionId": "Q-PY-INT-02-009",
+      "APPROVED_CODE": "887679",
+      "contentSha256": "c5f93f4ff0b904934850c7e3da74b647b1a88bfa4547514ead537c675208532f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "a73f0555b5cdecc95e2926aa31fc6b77f7f95293c335d30b55508d5b90b58ac7"
+    },
+    {
+      "questionId": "Q-PY-INT-02-010",
+      "APPROVED_CODE": "269374",
+      "contentSha256": "5e05123d02ed68a970e57f3e9ebd080ff51a76edbc20e205cefd13fb44f785e2",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "573893645457de39212bd4edc100043b904474cd4a2a9c948f628a4a10f2ba60"
+    },
+    {
+      "questionId": "Q-PY-INT-02-011",
+      "APPROVED_CODE": "062799",
+      "contentSha256": "d6bf8b7b0bb1a67b67507f5c84768f3656b033c686c30ee1d03364dbc555d2bb",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "e038a21f2877519b6be7d1d3e8f7972ca2dc3df4a6f2247b8acc89c7339dba49"
+    },
+    {
+      "questionId": "Q-PY-INT-02-012",
+      "APPROVED_CODE": "606293",
+      "contentSha256": "7d7117d1ba5476bfd361b249f615dee9e87d544d6afb57da1ef446d489641ee9",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "c83924311b4f9433783f0fea23e1732bc4aa76f4bddbdddaf04d758245592427"
+    },
+    {
+      "questionId": "Q-PY-INT-02-013",
+      "APPROVED_CODE": "281694",
+      "contentSha256": "f0d8cad3047ab13392153c863863234acf841678af465750573fe874ae815856",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "23e086d9ae5c9d822e726de0b77aa46de25b6b07b0aada21fdba77837eb5de47"
+    },
+    {
+      "questionId": "Q-PY-INT-02-014",
+      "APPROVED_CODE": "891007",
+      "contentSha256": "23a19c651db2bd2f74db94cf9c96594c4c2cc5205b051a3afd920c0f4df7474d",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "030094d022c768da6d6e0d0ba95759e9a37ba4e624967edeac6c2dcf52939b39"
+    },
+    {
+      "questionId": "Q-PY-INT-02-015",
+      "APPROVED_CODE": "021626",
+      "contentSha256": "3fd22d36fb42b48be86d76d5c9d0a2b1c01c2a41c14541af25c1cac9b38c1ce6",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.826834+00:00",
+      "signature": "3b61dea62b4d8d430415ab101de8355a072dc1ef325adde87cf97f68d544ac5f"
+    },
+    {
+      "questionId": "Q-PY-INT-02-016",
+      "APPROVED_CODE": "903352",
+      "contentSha256": "927d689e78ed2cdf18f449314afa23fed9aed0bf1ac2a49d44f4879633ff486e",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.810738+00:00",
+      "signature": "c175a143f706916df68b70d7d1a81a3c013df7284f71f7b7226c5fc7597013ba"
+    },
+    {
+      "questionId": "Q-PY-INT-02-017",
+      "APPROVED_CODE": "495507",
+      "contentSha256": "ad7f18904eb2162031231c6cb68f03c15e2d0b5c6c10ab31c46ac308416505ff",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "bf088d5610222c4fdb48cd71717860ab284b276c906dece7d4a84397503c858d"
+    },
+    {
+      "questionId": "Q-PY-INT-02-018",
+      "APPROVED_CODE": "630343",
+      "contentSha256": "a2f56eb6c0ceb4cc6e8cbbce27e482c55ff8a0023b9844e3a57812a29e33da3c",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "bbdcfb55f2331ddb153dc2cf5b01fa2f1187a59051a26f5f69d5254a3d00f64d"
+    },
+    {
+      "questionId": "Q-PY-INT-02-019",
+      "APPROVED_CODE": "189061",
+      "contentSha256": "b8e5d0b521ddaa5765ffe5323927eadabefc667aa5c81c6e446693838c9f61f7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request to align required keywords with reference answer and permit specified alternatives; no unrelated question content changed.",
+      "approvedAt": "2026-11-30T14:52:18.361360+00:00",
+      "signature": "6cedb97fb5727592461f4b81e9df10d6945f8f10775695a977ba8f649dbe067e"
+    },
+    {
+      "questionId": "Q-PY-INT-02-020",
+      "APPROVED_CODE": "862846",
+      "contentSha256": "3e8822991b2605a43aacd43ad9c34a6389e7eab0fb84af44ae59ae64c37a39a7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "89a3561c427737c4e47d161ee26c307bfe9733aa3c5f4f661e98e2ff2f658d5b"
+    },
+    {
+      "questionId": "Q-PY-INT-03-001",
+      "APPROVED_CODE": "757437",
+      "contentSha256": "dec28ffddff4ed6ebbf1c52c971721449c7382f605ab771c6c2585c1403ebb64",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "69e6da3449afb3a9cbbdd4122652805ef9f00060dbd26921845ac14589ed01a7"
+    },
+    {
+      "questionId": "Q-PY-INT-03-002",
+      "APPROVED_CODE": "323226",
+      "contentSha256": "0b2face0e2b81330dc42a3c47469cd35214a30a66ec6fe201e53c46aee2e8dcc",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "82dad09ecdcbd6372783de7636450d7df85d330492905bdbe76ba3bb637c4da5"
+    },
+    {
+      "questionId": "Q-PY-INT-03-003",
+      "APPROVED_CODE": "063061",
+      "contentSha256": "44faeef8459d600dea5cf18ce805f47b4d00e0d28a0fce6a2914aa702caed9a4",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "04e839616b850382c9050729dd6c62c74ccb073e0d7c671ad9cac7b967734c26"
+    },
+    {
+      "questionId": "Q-PY-INT-03-004",
+      "APPROVED_CODE": "327665",
+      "contentSha256": "52133ba1440187a31c4080e586cf3fff36e35135f3cc4902c2d1f87ba199bd59",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "d0fd5f05b02becf28fe0d3be16b4ef27311659b7ff2512a1c80c117ee54e01f7"
+    },
+    {
+      "questionId": "Q-PY-INT-03-005",
+      "APPROVED_CODE": "099407",
+      "contentSha256": "15cf4d8bad8adf83d37e12d3223408eea5fd6181b221bd9ed43a2c710348beca",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "3867139c1f7617210d6318c8ae80338c91fe73877d3105dbbf406d9f9ff98090"
+    },
+    {
+      "questionId": "Q-PY-INT-03-006",
+      "APPROVED_CODE": "123447",
+      "contentSha256": "79bf2ca16a7c51bb70ecfccc6785c563406e1cbf339ec7000c9de467d6d3b4de",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "dfa08bbd26e0d69a58cf1ce91e43281dd32fd9e96db356be7e3a91572b76c5f7"
+    },
+    {
+      "questionId": "Q-PY-INT-03-007",
+      "APPROVED_CODE": "121190",
+      "contentSha256": "5d60ec0eecc8781ff95f637358dd793d04c6db9a3dac1f46200f45fc95c3a1ec",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "0f400fa49d44b36fae2940ef2cfb1d3be0f0f72fdcb5ae6259aa974a51d2ceb4"
+    },
+    {
+      "questionId": "Q-PY-INT-03-008",
+      "APPROVED_CODE": "477307",
+      "contentSha256": "39a90e3f771cbc3c735b079e2948cf4754d4ba27b2da4f6f3198db1c745ba5f7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "869b9d4c8348d47677a9b56e0af53a8bd5c022ce442ed5bfe0c7fd6c8ba72985"
+    },
+    {
+      "questionId": "Q-PY-INT-03-009",
+      "APPROVED_CODE": "016524",
+      "contentSha256": "2e5530a1cdcc739a659dbf26a0b2cd32ec3c16bc290502cb5aab482824b3fad3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "e44bdd3a23a46aa3424b3615e5fcf72991246b8e019e25e66276b8d4e0abc91e"
+    },
+    {
+      "questionId": "Q-PY-INT-03-010",
+      "APPROVED_CODE": "995142",
+      "contentSha256": "2385b7517f844cd49e2bf1d973ee2ac7e31e9e9be2922fe62f394222f83484f3",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.828838+00:00",
+      "signature": "6f823834c75c97c3f4509075e7f8bdb5f3f72b23896a3907af0530df5e636256"
+    },
+    {
+      "questionId": "Q-PY-INT-03-011",
+      "APPROVED_CODE": "678672",
+      "contentSha256": "c1adb24487dd65965a0191e8f0486e4a5f84fc645a386ddb9bb84c452a3a874f",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "6ceef94d44884e10f6912d48a1cf0de9f82cea6342fd726b46d1bb85c0b90be9"
+    },
+    {
+      "questionId": "Q-PY-INT-03-012",
+      "APPROVED_CODE": "882518",
+      "contentSha256": "6682eba3652b50b4f81170f1812203bc76e80c03fb9db8a39d4cd43bdb31e8c2",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "f4c183a5651ea637f11e92a7f7d8ba41c34eac7d2706d406287364406be77213"
+    },
+    {
+      "questionId": "Q-PY-INT-03-013",
+      "APPROVED_CODE": "698315",
+      "contentSha256": "337b0d270466785e5fc0044f705ffc795b96274ebf71e5f3e56e561c6066403b",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.815258+00:00",
+      "signature": "e6cf80e20be0e73d6a4f255edc5fc83d7809888ac537304bb026832e312e80bd"
+    },
+    {
+      "questionId": "Q-PY-INT-03-014",
+      "APPROVED_CODE": "303439",
+      "contentSha256": "c052e12216cd4a8a5b6745be83565ec20903299e2157655564cb068d845c3806",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "f8eda4c260ae082b272cc59c520d90d400949fad8b5d01eb91ff2b6cb091419e"
+    },
+    {
+      "questionId": "Q-PY-INT-03-015",
+      "APPROVED_CODE": "178248",
+      "contentSha256": "b2d1906826815a857cae586557a88f3550055c235a4afcaa22e02e48a6c1b6fc",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.817512+00:00",
+      "signature": "c6572c341b4d3e25e22a3e15e10722bf19844686a3d4f1f8573d7d59a190484b"
+    },
+    {
+      "questionId": "Q-PY-INT-03-016",
+      "APPROVED_CODE": "516160",
+      "contentSha256": "a369e2ee039f76081fd650c555e694274c7e1c9d1331b525fb0a9720a9a1f596",
+      "schemaVersion": "5.0.0",
+      "reviewer": "User-directed grading criteria revision",
+      "reviewNote": "Explicit user request: select reference-answer keywords expressing essential assessed concepts rather than unnecessary repetition of the prompt. S10 reference answer revised by request; other reference answers and evaluation elements preserved.",
+      "approvedAt": "2026-11-30T18:36:30.820539+00:00",
+      "signature": "952bc21f654cbe6d5b42996489361415edc71a58ce1c5d6b1da7ba344a94f1a5"
+    },
+    {
+      "questionId": "Q-PY-INT-03-017",
+      "APPROVED_CODE": "928264",
+      "contentSha256": "a070aef029f5525f9e155300889f215bdbc6c4a8c9d10c0d1c1c754dccb313ce",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "4716e8f3992b41823d32b5038bdd4c0be4087c061ccb027271b534832d8ad29f"
+    },
+    {
+      "questionId": "Q-PY-INT-03-018",
+      "APPROVED_CODE": "872424",
+      "contentSha256": "d9e8809da7de16b8a527a4777aa75eeccc6656dd4a472a4279ffcad70b6329b7",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "a7bbfd3140ecdd8c2cbb8aadef6089caf0c7d763a260cbeaab2a423e0dcb3ece"
+    },
+    {
+      "questionId": "Q-PY-INT-03-019",
+      "APPROVED_CODE": "880759",
+      "contentSha256": "a051f576e1f9f3849f51c9eb0e8c88a922b07d5c65eade66c2f9caf4ed21b038",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "c47fe795a3e2da6111be6d98843fa16f81ae0293cfff72ae0cd2abd509fd2ef4"
+    },
+    {
+      "questionId": "Q-PY-INT-03-020",
+      "APPROVED_CODE": "273796",
+      "contentSha256": "9554f10699def0df487cd8b0be3cace74fa998ce8143c470e41fd67f7a6d15ba",
+      "schemaVersion": "5.0.0",
+      "reviewer": "ChatGPT prior semantic audit; user-authorized batch",
+      "reviewNote": "Explicit user request for batch approval. Both Excel files matched; previous 200-item semantic audit and current full JSON/schema/source checks are the basis. No new independent per-item human rereview was claimed in this issuance.",
+      "approvedAt": "2026-11-21T16:37:27.830842+00:00",
+      "signature": "e2b8cb651f7544b710ab1a603844c4e8f08a6cd2c9dcdc9403f59568be609bc0"
+    }
+  ]
+}

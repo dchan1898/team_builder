@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-012",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "다음 이름 중 `2nd_score`, `score_value`, `class`에서 사용할 수 없는 변수명을 고르고 그 이유를 설명하라.",
+  "answer": "2nd_score는 숫자로 시작해서, class는 예약어이므로 사용할 수 없다. score_value는 사용 가능하다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "2nd_score",
+      "class"
+    ],
+    "requiredEvaluationElements": [
+      "숫자로 시작 불가",
+      "class 예약어",
+      "score_value 적합"
+    ]
+  },
+  "explanation": "숫자로 시작 불가; class 예약어; score_value 적합",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "772601"
+}

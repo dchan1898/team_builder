@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-017",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "중첩 for문에서 바깥 반복이 3회, 안쪽 반복이 2회 실행된다면 안쪽 본문은 총 몇 번 실행되는지 설명하라.",
+  "answer": "각 바깥 반복마다 안쪽 반복 2회를 수행하므로 3×2=6회 실행된다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "6"
+    ],
+    "requiredEvaluationElements": [
+      "3×2",
+      "6회"
+    ]
+  },
+  "explanation": "3×2; 6회",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S07",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-010",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`class Counter: count = 0`처럼 클래스 본문에 직접 선언된 count는 보통 무엇인가?",
+  "options": {
+    "RIGHT": "클래스 변수",
+    "WRONG_ANS_1": "함수 인자",
+    "WRONG_ANS_2": "임시 파일",
+    "WRONG_ANS_3": "지역 변수",
+    "WRONG_ANS_4": "객체 생성자"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "클래스 변수",
+  "explanation": "클래스 본문에 선언한 속성은 클래스 수준에서 공유될 수 있다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M10",
+  "approvalStatus": "DRAFT"
+}

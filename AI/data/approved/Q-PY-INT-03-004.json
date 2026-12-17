@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-004",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`import math` 후 제곱근을 구하는 올바른 호출은?",
+  "options": {
+    "RIGHT": "math.sqrt(9)",
+    "WRONG_ANS_1": "math->sqrt(9)",
+    "WRONG_ANS_2": "math(9).sqrt",
+    "WRONG_ANS_3": "import.sqrt(9)",
+    "WRONG_ANS_4": "sqrt.math(9)"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "math.sqrt(9)",
+  "explanation": "모듈을 import한 후 모듈명.함수명으로 호출한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "327665"
+}

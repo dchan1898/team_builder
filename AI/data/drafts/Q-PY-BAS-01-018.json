@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-018",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`left = 4`, `right = 9`를 지정한 뒤 두 변수의 값을 서로 교환하는 대입문을 적어라.",
+  "answer": "left, right = right, left",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "left",
+      "right",
+      "="
+    ],
+    "requiredEvaluationElements": [
+      "두 변수의 값 교환",
+      "다중 대입 문법"
+    ]
+  },
+  "explanation": "두 변수의 값 교환; 다중 대입 문법",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S08",
+  "approvalStatus": "DRAFT"
+}

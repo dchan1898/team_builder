@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-014",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`scores = [70, 80, 90]`의 두 번째 값을 85로 바꾸는 코드를 적어라.",
+  "answer": "scores[1] = 85",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "scores",
+      "1",
+      "85"
+    ],
+    "requiredEvaluationElements": [
+      "인덱스 1",
+      "값 85"
+    ]
+  },
+  "explanation": "인덱스 1; 값 85",
+  "equivalenceGroupId": "EQ-PY-INT-01-S04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "490300"
+}

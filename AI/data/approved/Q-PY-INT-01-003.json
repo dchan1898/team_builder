@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-003",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`location = (37, 127)`과 같은 튜플의 특징은?",
+  "options": {
+    "RIGHT": "기존 요소를 직접 바꿀 수 없다.",
+    "WRONG_ANS_1": "항상 키와 값으로 구성된다.",
+    "WRONG_ANS_2": "append로 요소를 추가할 수 있다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "기존 요소를 직접 바꿀 수 없다.",
+  "explanation": "튜플은 변경 불가능한 시퀀스다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "317866"
+}

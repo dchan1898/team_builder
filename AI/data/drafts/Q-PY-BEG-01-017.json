@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-017",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "비트 AND 연산자 `&`가 권한 플래그 확인에 활용되는 원리를 설명하라.",
+  "answer": "두 정수의 같은 비트 위치가 모두 1일 때만 해당 위치가 1이 된다. 그래서 특정 플래그가 켜져 있는지 마스크로 검사할 수 있다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "마스크",
+      "비트",
+      "1"
+    ],
+    "requiredEvaluationElements": [
+      "같은 비트가 모두 1",
+      "마스크 검사"
+    ]
+  },
+  "explanation": "같은 비트가 모두 1; 마스크 검사",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S07",
+  "approvalStatus": "DRAFT"
+}

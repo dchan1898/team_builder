@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-020",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`A or B and C`를 어떤 괄호식으로 해석하는지 설명하라.",
+  "answer": "and가 or보다 우선하므로 A or (B and C)로 해석한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "and",
+      "or",
+      "A",
+      "B",
+      "C"
+    ],
+    "requiredEvaluationElements": [
+      "and 우선",
+      "A or (B and C)"
+    ]
+  },
+  "explanation": "and 우선; A or (B and C)",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S10",
+  "approvalStatus": "DRAFT"
+}

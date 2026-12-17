@@ -1,0 +1,214 @@
+{
+  "version": "2.1.0",
+  "status": "USER_DECISIONS_REFLECTED",
+  "stagePrerequisitePolicy": "BASIC -> BEGINNER -> INTERMEDIATE -> ADVANCED",
+  "withinStagePrerequisitePolicy": "ADJACENT_CONCEPT_IN_LISTED_ORDER",
+  "questionPlanning": {
+    "initialLevelRuns": 3,
+    "initialLevelConceptAllocation": "BALANCED_EARLIER_CONCEPT_GETS_REMAINDER; ORDERED_BY_PREREQUISITE",
+    "laterLevelAndPromotion": "BALANCED_RANDOM_REMAINDER_AND_RANDOM_CONCEPT_ORDER; IGNORE_PREREQUISITES",
+    "fixedDifficultyOrderOverridesFullShuffle": true
+  },
+  "stages": [
+    {
+      "id": "BASIC",
+      "name": "기초",
+      "order": 1,
+      "prerequisiteStage": null,
+      "startDifficulty": "EASY",
+      "allowedDifficulties": [
+        "EASY",
+        "MEDIUM"
+      ]
+    },
+    {
+      "id": "BEGINNER",
+      "name": "초급",
+      "order": 2,
+      "prerequisiteStage": "BASIC",
+      "startDifficulty": "EASY",
+      "allowedDifficulties": [
+        "EASY",
+        "MEDIUM",
+        "HARD"
+      ]
+    },
+    {
+      "id": "INTERMEDIATE",
+      "name": "중급",
+      "order": 3,
+      "prerequisiteStage": "BEGINNER",
+      "startDifficulty": "EASY",
+      "allowedDifficulties": [
+        "EASY",
+        "MEDIUM",
+        "HARD",
+        "VERY_HARD"
+      ]
+    },
+    {
+      "id": "ADVANCED",
+      "name": "고급",
+      "order": 4,
+      "prerequisiteStage": "INTERMEDIATE",
+      "startDifficulty": "MEDIUM",
+      "allowedDifficulties": [
+        "MEDIUM",
+        "HARD",
+        "VERY_HARD"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "PY-BAS-01",
+      "stageId": "BASIC",
+      "orderInStage": 1,
+      "name": "변수와 자료형",
+      "topics": [
+        "변수",
+        "자료형의 종류"
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "PY-BAS-02",
+      "stageId": "BASIC",
+      "orderInStage": 2,
+      "name": "연산자: 산술·대입",
+      "topics": [
+        "산술 연산자",
+        "대입 연산자"
+      ],
+      "prerequisites": [
+        "PY-BAS-01"
+      ]
+    },
+    {
+      "id": "PY-BEG-01",
+      "stageId": "BEGINNER",
+      "orderInStage": 1,
+      "name": "연산자: 관계·논리·비트·시프트·우선순위",
+      "topics": [
+        "관계 연산자",
+        "논리 연산자",
+        "비트 연산자",
+        "시프트 연산자",
+        "연산자 우선순위"
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "PY-BEG-02",
+      "stageId": "BEGINNER",
+      "orderInStage": 2,
+      "name": "조건문",
+      "topics": [
+        "if",
+        "중첩 if",
+        "if-elif-else"
+      ],
+      "prerequisites": [
+        "PY-BEG-01"
+      ]
+    },
+    {
+      "id": "PY-BEG-03",
+      "stageId": "BEGINNER",
+      "orderInStage": 3,
+      "name": "반복문",
+      "topics": [
+        "for",
+        "중첩 for",
+        "while",
+        "break",
+        "continue"
+      ],
+      "prerequisites": [
+        "PY-BEG-02"
+      ]
+    },
+    {
+      "id": "PY-INT-01",
+      "stageId": "INTERMEDIATE",
+      "orderInStage": 1,
+      "name": "리스트·튜플·딕셔너리",
+      "topics": [
+        "list",
+        "원소",
+        "인덱스",
+        "범위",
+        "리스트 조작 함수",
+        "2차원 list",
+        "tuple",
+        "dictionary"
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "PY-INT-02",
+      "stageId": "INTERMEDIATE",
+      "orderInStage": 2,
+      "name": "문자열",
+      "topics": [
+        "문자열 관련 함수 및 메소드"
+      ],
+      "prerequisites": [
+        "PY-INT-01"
+      ]
+    },
+    {
+      "id": "PY-INT-03",
+      "stageId": "INTERMEDIATE",
+      "orderInStage": 3,
+      "name": "함수·모듈",
+      "topics": [
+        "함수 정의",
+        "매개변수",
+        "지역 변수",
+        "전역 변수",
+        "반환값",
+        "모듈"
+      ],
+      "prerequisites": [
+        "PY-INT-02"
+      ]
+    },
+    {
+      "id": "PY-ADV-01",
+      "stageId": "ADVANCED",
+      "orderInStage": 1,
+      "name": "클래스",
+      "topics": [
+        "클래스 정의",
+        "객체(인스턴스)",
+        "메소드 호출",
+        "생성자",
+        "인스턴스 변수",
+        "클래스 변수",
+        "상속",
+        "수퍼 클래스"
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "PY-ADV-02",
+      "stageId": "ADVANCED",
+      "orderInStage": 2,
+      "name": "파일",
+      "topics": [
+        "텍스트 파일",
+        "이진 파일",
+        "파일 열기/읽기/쓰기/닫기",
+        "파일 입출력",
+        "pack()/unpack()",
+        "인코딩/디코딩",
+        "파일 관련 메소드",
+        "pickle 모듈"
+      ],
+      "prerequisites": [
+        "PY-ADV-01"
+      ]
+    }
+  ]
+}

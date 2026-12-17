@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-014",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`if`문 안의 코드 블록에서 들여쓰기가 필요한 이유를 설명하라.",
+  "answer": "들여쓰기는 해당 조건이 참일 때 함께 실행할 코드의 범위를 표시한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "범위"
+    ],
+    "requiredEvaluationElements": [
+      "들여쓰기",
+      "블록 경계"
+    ]
+  },
+  "explanation": "들여쓰기; 블록 경계",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S04",
+  "approvalStatus": "DRAFT"
+}

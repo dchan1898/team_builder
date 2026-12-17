@@ -1,0 +1,117 @@
+/* 회원가입 화면 전체 */
+.signup-page {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding-top: 215px;
+
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* 회원가입 영역 */
+.signup-box {
+  width: 440px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 40px 24px 44px 40px;
+  box-sizing: border-box;
+
+  background-color: #f7f7f9;
+}
+
+/* 회원가입 제목 */
+.signup-title {
+  margin: 0;
+
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 24px;
+
+  color: #000000;
+}
+
+/* 안내 문구 */
+.signup-description {
+  margin: 4px 0 0;
+
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+
+  color: #000000;
+}
+
+/* 입력창 3개를 포함하는 영역 */
+.signup-fields {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  margin-top: 56px;
+}
+
+/* 라벨과 입력창을 가로로 정렬 */
+.signup-fields .form-field {
+  width: 100%;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* 이메일, 비밀번호 등의 라벨 */
+.signup-fields .form-field label {
+  width: 70px;
+  flex-shrink: 0;
+
+  font-size: 14px;
+  line-height: 18px;
+  color: #000000;
+}
+
+/* 회원가입 입력창 */
+.signup-fields .form-field input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+
+  padding: 0 12px;
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 0;
+
+  background-color: #dedfe1;
+
+  font-size: 14px;
+  color: #000000;
+}
+
+/* 계정 생성 버튼 */
+.signup-button {
+  width: 170px;
+  height: 40px;
+
+  margin-top: 50px;
+
+  border: none;
+  border-radius: 0;
+
+  background-color: #dedfe1;
+
+  font-size: 14px;
+  color: #000000;
+  cursor: pointer;
+}

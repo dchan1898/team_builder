@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-010",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "표준 모듈 `random`에서 리스트 중 무작위 요소 하나를 고르는 호출은?",
+  "options": {
+    "RIGHT": "random.choice(items)",
+    "WRONG_ANS_1": "random.index(items)",
+    "WRONG_ANS_2": "random.append(items)",
+    "WRONG_ANS_3": "items.choice()",
+    "WRONG_ANS_4": "random.pick(items)"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "random.choice(items)",
+  "explanation": "random.choice는 시퀀스에서 임의 항목을 선택한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M10",
+  "approvalStatus": "DRAFT"
+}

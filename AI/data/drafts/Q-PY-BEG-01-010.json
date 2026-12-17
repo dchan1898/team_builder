@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-010",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "다음 조건 중 `x = 6`에서 참인 것은?",
+  "options": {
+    "RIGHT": "x > 5 and x < 10",
+    "WRONG_ANS_1": "x != 6 and x < 5",
+    "WRONG_ANS_2": "x < 5",
+    "WRONG_ANS_3": "x > 10 or x < 0",
+    "WRONG_ANS_4": "x == 10"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "x > 5 and x < 10",
+  "explanation": "6은 5 초과이고 10 미만이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M10",
+  "approvalStatus": "DRAFT"
+}

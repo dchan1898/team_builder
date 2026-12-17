@@ -1,0 +1,54 @@
+{
+  "version": "1.3.0",
+  "lastReviewed": "2026-11-23",
+  "sourceProgram": "ChatGPT (RDC remote file editing)",
+  "softwarePolicy": "When all these spec files share the same editing software, record it only once. Add per-file program only if demonstrably different.",
+  "runtimeAndBuildTools": {
+    "python": "Python 3.12 + jsonschema (static validation)",
+    "java": "JDK 17 + Gradle 9.9.1 (AI module)",
+    "teamBackend": "Maven / Spring Boot; new grading module uses server-side API only"
+  },
+  "files": {
+    "concepts.json": {
+      "version": "2.1.0",
+      "purpose": "stage concepts and ordered prerequisites"
+    },
+    "assessment-policies.json": {
+      "version": "2.4.0",
+      "purpose": "balanced/random concept slots and fixed difficulty quotas"
+    },
+    "bkt-params.json": {
+      "version": "2.9.0",
+      "purpose": "BKT transitions and separately persisted posterior/prior"
+    },
+    "question.schema.json": {
+      "version": "5.0.0",
+      "purpose": "BREAKING: SHORT_ANSWER EXACT or AI_REVIEW mapped from Excel G/H; AI grading stages 4-5"
+    },
+    "../data/approvals/ledger.json": {
+      "version": "1.0.0",
+      "purpose": "human review code ledger; signatures require out-of-repository key"
+    },
+    "recommendation-policy.json": {
+      "version": "1.0.0",
+      "purpose": "three independent level, mentor and topic study recommendation policies"
+    },
+    "integration-contract.json": {
+      "version": "1.0.0",
+      "purpose": "user-selected merged front/back/AI JSON contract and integration decisions"
+    },
+    "../data/grading/difficulty-coverage.json": {
+      "version": "1.0.0",
+      "purpose": "missing approved higher-difficulty question quota inventory (decision 2-4 A)"
+    }
+  },
+  "compatibilityNotes": [
+    "Question schema 5.0.0 requires explicit ANSWER_RULE on SHORT_ANSWER; prior schemaVersion=4.0.0 files require migration.",
+    "Approval code is a public 6-digit label, not proof by itself; signed ledger plus local private key and human approval are mandatory.",
+    "Current Java BKT parameter version 2.9.0 keeps difficulty-count-weighted signed PT and halves the two-answer coefficient for a difficulty occurring once in a mixed streak. Versions 2.3.0 through 2.8.0 remain available for replay; P(L0), P(S), P(G) and observation weights are unchanged.",
+    "Frontend learningApi.ts stays on older concept-level contract pending next-day team discussion.",
+    "IDE identity alone does not establish API, schema or runtime compatibility.",
+    "Team frontend diagnosis contract now separates PRE/POST timing, LEVEL/PROMOTION mode, and stage-level BKT posteriors; concept IDs follow concepts.json.",
+    "Production security profile enforces session API access plus CSRF, while undeployed profile is not automatically an audited production release."
+  ]
+}

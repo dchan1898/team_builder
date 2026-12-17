@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-007",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "텍스트 파일을 UTF-8로 읽기 위해 open에 지정할 인자는?",
+  "options": {
+    "RIGHT": "encoding='utf-8'",
+    "WRONG_ANS_1": "mode='utf-8'",
+    "WRONG_ANS_2": "decode='utf-8'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "encoding='utf-8'",
+  "explanation": "텍스트 인코딩은 encoding 인자로 지정한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M07",
+  "approvalStatus": "DRAFT"
+}

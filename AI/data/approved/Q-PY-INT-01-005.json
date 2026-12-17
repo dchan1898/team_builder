@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-005",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`items = [10, 20, 30]`의 길이를 구하는 코드는?",
+  "options": {
+    "RIGHT": "len(items)",
+    "WRONG_ANS_1": "count(items)",
+    "WRONG_ANS_2": "items.length()"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "len(items)",
+  "explanation": "len 함수는 요소 개수를 반환한다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "438314"
+}

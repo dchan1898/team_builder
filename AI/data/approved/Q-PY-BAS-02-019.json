@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-019",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "연필 2자루(개당 600원)와 공책 3권(개당 1800원)의 합계를 구하는 한 줄의 식을 작성하라.",
+  "answer": "total = 600 * 2 + 1800 * 3",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "600",
+      "2",
+      "1800",
+      "3",
+      "+",
+      "*"
+    ],
+    "requiredEvaluationElements": [
+      "두 품목 계산",
+      "합산",
+      "총액 6600"
+    ]
+  },
+  "explanation": "두 품목 계산; 합산; 총액 6600",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "625793"
+}

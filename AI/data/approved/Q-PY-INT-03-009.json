@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-009",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "함수 내부에서 만든 일반적인 지역 변수는 어디에서 사용 가능한가?",
+  "options": {
+    "RIGHT": "그 함수를 실행하는 내부 범위",
+    "WRONG_ANS_1": "다른 모든 함수에서 자동으로",
+    "WRONG_ANS_2": "모든 모듈에서 항상"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "그 함수를 실행하는 내부 범위",
+  "explanation": "지역 변수는 해당 함수의 지역 범위에 속한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "016524"
+}

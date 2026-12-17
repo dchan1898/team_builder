@@ -1,0 +1,185 @@
+{
+  "version": "2.4.0",
+  "rules": {
+    "pairSize": 2,
+    "pairWindow": "LATEST_TWO_ADJACENT_RESPONSES_WITH_SAME_PRESENTED_DIFFICULTY; OVERLAPPING_WINDOWS",
+    "difficultyBoundary": "FIRST_RESPONSE_AT_NEW_DIFFICULTY_DOES_NOT_TRIGGER_DIFFICULTY_DECISION",
+    "legacyPolicyVersion": "2.2.0: disjoint pairs; 2.3.0: adaptive cross-difficulty windows; existing rounds retain original policy",
+    "conceptAllocation": {
+      "initialLevelRuns": 3,
+      "firstThreeLevel": {
+        "equalShare": true,
+        "remainder": "EARLIER_PREREQUISITE_CONCEPT_FIRST",
+        "order": "CONCEPT_PREREQUISITE_LIST_ORDER",
+        "example": {"stage": "BASIC", "questions": 5, "conceptCounts": [3, 2]}
+      },
+      "levelFromRun4": {
+        "equalShare": true,
+        "remainder": "RANDOM_DISTINCT_CONCEPTS",
+        "order": "RANDOM_IGNORE_PREREQUISITES"
+      },
+      "promotionAllRuns": "SAME_AS_LEVEL_FROM_RUN4",
+      "promotionDifficultyOrdering": "EASY_TO_VERY_HARD_ALWAYS; SHUFFLE_CONCEPTS_WITHIN_DIFFICULTY_ONLY",
+      "advancedFixedLevel": "FIRST_THREE_USE_ORDERED_CONCEPTS_AND_RANDOM_FEASIBLE_DIFFICULTY_QUOTAS"
+    },
+    "randomAudit": "RECORD_SEED_AND_SELECTED_QUESTION_IDS",
+    "firstDifficulty": "stage.startDifficulty",
+    "boundaryDirection": "HOLD",
+    "oddTail": "count_for_score_and_BKT; evaluate_latest_two_even_on_odd_numbered_answers; same difficulty required only for difficulty decisions",
+    "hardToVeryHard": "four consecutive correct answers presented at HARD; two set PENDING_UP; four promote to VERY_HARD; any error cancels pending",
+    "levelTrendFrom": "last two rolling window directions",
+    "trendLabels": {
+      "UP_UP": "LARGE_UP",
+      "UP_HOLD": "SMALL_UP",
+      "HOLD_UP": "SMALL_UP",
+      "DOWN_UP": "UNCHANGED",
+      "UP_DOWN": "UNCHANGED",
+      "HOLD_HOLD": "UNCHANGED",
+      "DOWN_HOLD": "SMALL_DOWN",
+      "HOLD_DOWN": "SMALL_DOWN",
+      "DOWN_DOWN": "LARGE_DOWN"
+    },
+    "promotionWindow": 3,
+    "failedRunsIncluded": true,
+    "promotionUpdatesBKT": true,
+    "newStageState": "initialize new stage P(L0), preserve old stage state",
+    "promotionOrdering": "EASY -> MEDIUM -> HARD -> VERY_HARD; only difficulties permitted for the stage",
+    "fixedDifficultyPlans": {
+      "modes": ["PROMOTION", "ADVANCED_LEVEL"],
+      "sortDifficultyAscending": true,
+      "adaptiveDifficultyForAdvancedLevel": false,
+      "advancedLevelTotalQuestions": "UNIFORM_RANDOM_INTEGER_10_TO_15",
+      "advancedLevelDifficultyQuotas": "UNIFORM_RANDOM_FEASIBLE_QUOTA_VECTOR_MATCHING_TOTAL",
+      "advancedLevel": {
+        "minQuestions": 10,
+        "maxQuestions": 15,
+        "difficultyQuotas": "see stages.ADVANCED.LEVEL.quota",
+        "noPromotionAndNoPassingThreshold": true
+      }
+    },
+    "promotionTransition": {
+      "grouping": "OVERLAPPING_LATEST_TWO_REGARDLESS_OF_DIFFICULTY",
+      "onDifficultyChange": "CONTINUE_TRANSITION_AND_ANSWER_STREAK",
+      "pairExamples": {
+        "EASY_3_MEDIUM_3_HARD_2": [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8]]
+      },
+      "pT": "CONSECUTIVE_CORRECT_OR_INCORRECT_ANSWER_STREAK",
+      "answerStreakScope": "CHRONOLOGICAL_ENTIRE_ASSESSMENT_NOT_RESET_AT_DIFFICULTY_BOUNDARIES",
+      "answerStreakNominalPT": {
+        "firstAnswerPT": 0.000,
+        "table": "bkt-params.json#/answerStreakNominalPT/byDifficulty",
+        "mixedDifficulty": "COUNT_WEIGHTED_MEAN_OF_DIFFICULTY_SPECIFIC_PT; SINGLE_OCCURRENCE_USES_HALF_TWO_ANSWER_BUCKET"
+      },
+      "parameterSource": "bkt-params.json; difficulty-weighted PT for all assessment types in BKT version 2.9.0",
+      "oddDifficultyGroupTail": "OBSERVE_SCORE_AND_TRANSITION_IF_PREVIOUS_ANSWER_EXISTS",
+      "appliesTo": ["GENERAL_LEVEL", "PROMOTION", "ADVANCED_LEVEL"],
+      "adaptiveDifficultyRulesUnchanged": true
+    },
+    "advanced": "fixed ascending quotas with rolling two-response transfer regardless of difficulty; no adaptive difficulty, promotion exam or level passing criterion"
+  },
+  "stages": {
+    "BASIC": {
+      "LEVEL": {
+        "questionCount": 5,
+        "minCorrectPerRun": 2,
+        "minimumLast3AverageCorrect": 3
+      },
+      "PROMOTION": {
+        "questionCount": 5,
+        "minCorrectPerRun": 3,
+        "minimumLast3AverageCorrect": 4,
+        "quota": {
+          "EASY": {
+            "min": 2,
+            "max": 3
+          },
+          "MEDIUM": {
+            "min": 2,
+            "max": 3
+          }
+        }
+      }
+    },
+    "BEGINNER": {
+      "LEVEL": {
+        "questionCount": 7,
+        "minCorrectPerRun": 3,
+        "minimumLast3AverageCorrect": 5
+      },
+      "PROMOTION": {
+        "questionCount": 10,
+        "minCorrectPerRun": 5,
+        "minimumLast3AverageCorrect": 7,
+        "quota": {
+          "EASY": {
+            "min": 3,
+            "max": 4
+          },
+          "MEDIUM": {
+            "min": 3,
+            "max": 4
+          },
+          "HARD": {
+            "min": 2,
+            "max": 3
+          }
+        }
+      }
+    },
+    "INTERMEDIATE": {
+      "LEVEL": {
+        "questionCount": 12,
+        "minCorrectPerRun": 5,
+        "minimumLast3AverageCorrect": 7
+      },
+      "PROMOTION": {
+        "questionCount": 15,
+        "minCorrectPerRun": 10,
+        "minimumLast3AverageCorrect": 12,
+        "quota": {
+          "EASY": {
+            "min": 3,
+            "max": 4
+          },
+          "MEDIUM": {
+            "min": 5,
+            "max": 6
+          },
+          "HARD": {
+            "min": 4,
+            "max": 5
+          },
+          "VERY_HARD": {
+            "min": 1,
+            "max": 2
+          }
+        }
+      }
+    },
+    "ADVANCED": {
+      "LEVEL": {
+        "questionCount": {
+          "min": 10,
+          "max": 15
+        },
+        "quota": {
+          "MEDIUM": {
+            "min": 2,
+            "max": 4
+          },
+          "HARD": {
+            "min": 4,
+            "max": 8
+          },
+          "VERY_HARD": {
+            "min": 2,
+            "max": 5
+          }
+        },
+        "minCorrectPerRun": null,
+        "minimumLast3AverageCorrect": null
+      },
+      "PROMOTION": null
+    }
+  }
+}

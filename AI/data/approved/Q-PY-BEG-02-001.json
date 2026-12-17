@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-001",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`price = 12000`일 때 `if price >= 10000: print('무료배송')`의 출력은?",
+  "options": {
+    "RIGHT": "무료배송",
+    "WRONG_ANS_1": "아무것도 출력되지 않음",
+    "WRONG_ANS_2": "오류"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "무료배송",
+  "explanation": "12000은 조건을 만족하여 if 블록이 실행된다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "705182"
+}

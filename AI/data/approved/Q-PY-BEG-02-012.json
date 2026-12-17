@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-012",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "연결된 `if/elif` 와 독립적인 `if`문을 두 번 사용하는 것의 차이점을 두 코드 블록이 모두 실행될 수 있는지의 여부를 비교하여 설명하라.",
+  "answer": "두 조건이 모두 참이면 독립적인 if 블록 둘 다 실행될 수 있다. if/elif는 처음 참인 분기 하나만 실행한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "둘 다",
+      "하나만"
+    ],
+    "requiredEvaluationElements": [
+      "독립 if 복수 실행 가능",
+      "if/elif와 차이"
+    ]
+  },
+  "explanation": "독립 if 복수 실행 가능; if/elif와 차이",
+  "equivalenceGroupId": "EQ-PY-BEG-02-S02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "660625"
+}

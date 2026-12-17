@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-002",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`for n in range(2, 8, 2)`는 총 몇 번 반복되는가?",
+  "options": {
+    "RIGHT": "3번",
+    "WRONG_ANS_1": "4번",
+    "WRONG_ANS_2": "8번",
+    "WRONG_ANS_3": "6번",
+    "WRONG_ANS_4": "2번"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "3번",
+  "explanation": "생성되는 값은 2, 4, 6이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "606630"
+}

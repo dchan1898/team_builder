@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-012",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`/`와 `//` 연산자의 차이를 설명하라.",
+  "answer": "/는 나눗셈 결과를 실수로 반환하고, //는 나눈 몫을 내림한 값을 반환한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "실수",
+      "몫",
+      "내림"
+    ],
+    "requiredEvaluationElements": [
+      "실수 나눗셈",
+      "몫 내림 구분"
+    ]
+  },
+  "explanation": "실수 나눗셈; 몫 내림 구분",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S02",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-011",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "관계 연산자 `==`와 `!=`의 차이를 설명하라.",
+  "answer": "==는 두 값이 같은지, !=는 두 값이 다른지 검사한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "같",
+      "다른"
+    ],
+    "requiredEvaluationElements": [
+      "같음 비교",
+      "다름 비교"
+    ]
+  },
+  "explanation": "같음 비교; 다름 비교",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "230246"
+}

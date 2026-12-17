@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-011",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "설정값 세 개를 한 번 정한 뒤 코드 실행 중 임의로 변경하지 않게 표현하려면 리스트와 튜플 중 무엇을 선택할지 설명하라.",
+  "answer": "튜플을 선택한다. 튜플은 요소를 직접 변경할 수 없는 자료형으로 고정된 값 묶음을 표현하기에 적합하다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "튜플"
+    ],
+    "requiredEvaluationElements": [
+      "튜플 선택",
+      "직접 변경 불가",
+      "고정 값"
+    ]
+  },
+  "explanation": "튜플 선택; 직접 변경 불가; 고정 값",
+  "equivalenceGroupId": "EQ-PY-INT-01-S01",
+  "approvalStatus": "DRAFT"
+}

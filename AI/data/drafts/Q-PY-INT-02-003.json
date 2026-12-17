@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-003",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`'hello'.upper()`의 결과는?",
+  "options": {
+    "RIGHT": "'HELLO'",
+    "WRONG_ANS_1": "'Hello'",
+    "WRONG_ANS_2": "'hello'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "'HELLO'",
+  "explanation": "upper는 영문자를 대문자로 바꾼 문자열을 반환한다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M03",
+  "approvalStatus": "DRAFT"
+}

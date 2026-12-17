@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": "recommendation-v1",
+  "dataKind": "SYNTHETIC_RECOMMENDATION_TEST_FIXTURE",
+  "description": "AI 담당자가 로컬 DB와 실제 추천 API에서 재현할 수 있는 모의 데이터. 실제 평가·AI 채점 결과가 아님.",
+  "demoPassword": "Fixture-Study-2026!",
+  "demoPasswordBcrypt": "$2a$10$TTHPem5fXaCI64LFcm/RyOl8BhQc5lsnuZAeuSPMPhXnBRfhVYMpq",
+  "syntheticParameterVersion": "fixture-recommendation-v1",
+  "stages": [
+    "BASIC",
+    "BEGINNER",
+    "INTERMEDIATE",
+    "ADVANCED"
+  ],
+  "studies": [
+    {
+      "key": "g01",
+      "title": "[AI 추천 테스트 01] 파이썬 변수·자료형 첫걸음",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 변수 선언과 기본 자료형을 함께 연습합니다.",
+      "topic": "파이썬 기초",
+      "goal": "변수 선언과 기본 자료형을 함께 연습합니다.",
+      "capacity": 2,
+      "confirmedCount": 2,
+      "studyMode": "GENERAL",
+      "location": "건국대학교 글로컬캠퍼스 도서관",
+      "tags": [
+        "AI추천테스트",
+        "변수",
+        "자료형"
+      ],
+      "startAfterDays": 7,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g01-m01",
+          "email": "fixture-rec-v1-g01-m01@example.invalid",
+          "name": "추천테스트 01-01",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "HOST",
+          "stageId": "BASIC",
+          "observedPosterior": 0.2,
+          "changeCount": 2,
+          "priorStagePosteriors": {}
+        },
+        {
+          "key": "g01-m02",
+          "email": "fixture-rec-v1-g01-m02@example.invalid",
+          "name": "추천테스트 01-02",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "BASIC",
+          "observedPosterior": 0.3,
+          "changeCount": 4,
+          "priorStagePosteriors": {}
+        }
+      ]
+    },
+    {
+      "key": "g02",
+      "title": "[AI 추천 테스트 02] 조건문·반복문 한 시간 문제풀이",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 조건 분기와 반복문 기본 문제를 함께 풉니다.",
+      "topic": "파이썬 기초",
+      "goal": "조건 분기와 반복문 기본 문제를 함께 풉니다.",
+      "capacity": 3,
+      "confirmedCount": 2,
+      "studyMode": "GENERAL",
+      "location": "한국교통대학교 충주캠퍼스 도서관",
+      "tags": [
+        "AI추천테스트",
+        "조건문",
+        "반복문"
+      ],
+      "startAfterDays": 8,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g02-m01",
+          "email": "fixture-rec-v1-g02-m01@example.invalid",
+          "name": "추천테스트 02-01",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "HOST",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.42,
+          "changeCount": 6,
+          "priorStagePosteriors": {
+            "BASIC": 0.54
+          }
+        },
+        {
+          "key": "g02-m02",
+          "email": "fixture-rec-v1-g02-m02@example.invalid",
+          "name": "추천테스트 02-02",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.5,
+          "changeCount": 8,
+          "priorStagePosteriors": {
+            "BASIC": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "key": "g03",
+      "title": "[AI 추천 테스트 03] 함수 기초 멘토·멘티 스터디",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 함수의 인자와 반환값을 설명하고 간단한 함수를 작성합니다.",
+      "topic": "파이썬 기초",
+      "goal": "함수의 인자와 반환값을 설명하고 간단한 함수를 작성합니다.",
+      "capacity": 4,
+      "confirmedCount": 3,
+      "studyMode": "MENTOR_MENTEE",
+      "location": "건국대학교 글로컬캠퍼스 학생회관",
+      "tags": [
+        "AI추천테스트",
+        "함수",
+        "멘토링"
+      ],
+      "startAfterDays": 9,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g03-m01",
+          "email": "fixture-rec-v1-g03-m01@example.invalid",
+          "name": "추천테스트 03-01",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "HOST",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.85,
+          "changeCount": 12,
+          "priorStagePosteriors": {
+            "BASIC": 0.91,
+            "BEGINNER": 0.88
+          }
+        },
+        {
+          "key": "g03-m02",
+          "email": "fixture-rec-v1-g03-m02@example.invalid",
+          "name": "추천테스트 03-02",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.45,
+          "changeCount": 7,
+          "priorStagePosteriors": {
+            "BASIC": 0.67,
+            "BEGINNER": 0.56
+          }
+        },
+        {
+          "key": "g03-m03",
+          "email": "fixture-rec-v1-g03-m03@example.invalid",
+          "name": "추천테스트 03-03",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.35,
+          "changeCount": 5,
+          "priorStagePosteriors": {
+            "BASIC": 0.61,
+            "BEGINNER": 0.48
+          }
+        }
+      ]
+    },
+    {
+      "key": "g04",
+      "title": "[AI 추천 테스트 04] 리스트·딕셔너리 활용 연습",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 컬렉션에서 값을 조회하고 변경하는 연습을 합니다.",
+      "topic": "파이썬 기초",
+      "goal": "컬렉션에서 값을 조회하고 변경하는 연습을 합니다.",
+      "capacity": 4,
+      "confirmedCount": 2,
+      "studyMode": "GENERAL",
+      "location": "한국교통대학교 충주캠퍼스 스터디 공간",
+      "tags": [
+        "AI추천테스트",
+        "리스트",
+        "딕셔너리"
+      ],
+      "startAfterDays": 10,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g04-m01",
+          "email": "fixture-rec-v1-g04-m01@example.invalid",
+          "name": "추천테스트 04-01",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "HOST",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.55,
+          "changeCount": 10,
+          "priorStagePosteriors": {
+            "BASIC": 0.73,
+            "BEGINNER": 0.64
+          }
+        },
+        {
+          "key": "g04-m02",
+          "email": "fixture-rec-v1-g04-m02@example.invalid",
+          "name": "추천테스트 04-02",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.65,
+          "changeCount": 12,
+          "priorStagePosteriors": {
+            "BASIC": 0.79,
+            "BEGINNER": 0.72
+          }
+        }
+      ]
+    },
+    {
+      "key": "g05",
+      "title": "[AI 추천 테스트 05] 초급 문제풀이와 설명 나누기",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 각자 풀이를 설명합니다. 최고 학습 확률 동률 사례입니다.",
+      "topic": "파이썬 기초",
+      "goal": "각자 풀이를 설명합니다. 최고 학습 확률 동률 사례입니다.",
+      "capacity": 3,
+      "confirmedCount": 3,
+      "studyMode": "MENTOR_MENTEE",
+      "location": "건국대학교 글로컬캠퍼스 도서관",
+      "tags": [
+        "AI추천테스트",
+        "문제풀이",
+        "멘토동률"
+      ],
+      "startAfterDays": 11,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g05-m01",
+          "email": "fixture-rec-v1-g05-m01@example.invalid",
+          "name": "추천테스트 05-01",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "HOST",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.75,
+          "changeCount": 14,
+          "priorStagePosteriors": {
+            "BASIC": 0.8
+          }
+        },
+        {
+          "key": "g05-m02",
+          "email": "fixture-rec-v1-g05-m02@example.invalid",
+          "name": "추천테스트 05-02",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.75,
+          "changeCount": 14,
+          "priorStagePosteriors": {
+            "BASIC": 0.8
+          }
+        },
+        {
+          "key": "g05-m03",
+          "email": "fixture-rec-v1-g05-m03@example.invalid",
+          "name": "추천테스트 05-03",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.4,
+          "changeCount": 6,
+          "priorStagePosteriors": {
+            "BASIC": 0.52
+          }
+        }
+      ]
+    },
+    {
+      "key": "g06",
+      "title": "[AI 추천 테스트 06] 자료구조와 함수 응용 스터디",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 중급 문제를 풀고 서로 다른 접근을 비교합니다.",
+      "topic": "파이썬 기초",
+      "goal": "중급 문제를 풀고 서로 다른 접근을 비교합니다.",
+      "capacity": 4,
+      "confirmedCount": 3,
+      "studyMode": "GENERAL",
+      "location": "한국교통대학교 충주캠퍼스 도서관",
+      "tags": [
+        "AI추천테스트",
+        "자료구조",
+        "함수응용"
+      ],
+      "startAfterDays": 12,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g06-m01",
+          "email": "fixture-rec-v1-g06-m01@example.invalid",
+          "name": "추천테스트 06-01",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "HOST",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.5,
+          "changeCount": 15,
+          "priorStagePosteriors": {
+            "BASIC": 0.7,
+            "BEGINNER": 0.6
+          }
+        },
+        {
+          "key": "g06-m02",
+          "email": "fixture-rec-v1-g06-m02@example.invalid",
+          "name": "추천테스트 06-02",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.6,
+          "changeCount": 16,
+          "priorStagePosteriors": {
+            "BASIC": 0.76,
+            "BEGINNER": 0.68
+          }
+        },
+        {
+          "key": "g06-m03",
+          "email": "fixture-rec-v1-g06-m03@example.invalid",
+          "name": "추천테스트 06-03",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.7,
+          "changeCount": 18,
+          "priorStagePosteriors": {
+            "BASIC": 0.82,
+            "BEGINNER": 0.76
+          }
+        }
+      ]
+    },
+    {
+      "key": "g07",
+      "title": "[AI 추천 테스트 07] 클래스·객체 멘토·멘티 실습",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 클래스와 인스턴스의 동작을 작은 예제로 연습합니다.",
+      "topic": "파이썬 기초",
+      "goal": "클래스와 인스턴스의 동작을 작은 예제로 연습합니다.",
+      "capacity": 3,
+      "confirmedCount": 2,
+      "studyMode": "MENTOR_MENTEE",
+      "location": "건국대학교 글로컬캠퍼스 스터디 공간",
+      "tags": [
+        "AI추천테스트",
+        "클래스",
+        "객체"
+      ],
+      "startAfterDays": 13,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g07-m01",
+          "email": "fixture-rec-v1-g07-m01@example.invalid",
+          "name": "추천테스트 07-01",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "HOST",
+          "stageId": "ADVANCED",
+          "observedPosterior": 0.9,
+          "changeCount": 20,
+          "priorStagePosteriors": {
+            "BASIC": 0.96,
+            "BEGINNER": 0.94,
+            "INTERMEDIATE": 0.92
+          }
+        },
+        {
+          "key": "g07-m02",
+          "email": "fixture-rec-v1-g07-m02@example.invalid",
+          "name": "추천테스트 07-02",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "ADVANCED",
+          "observedPosterior": 0.55,
+          "changeCount": 14,
+          "priorStagePosteriors": {
+            "BASIC": 0.82,
+            "BEGINNER": 0.73,
+            "INTERMEDIATE": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "key": "g08",
+      "title": "[AI 추천 테스트 08] 예외 처리와 종합 코드 리뷰",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 고급 학습자들이 예외 처리와 코드 구조를 함께 점검합니다.",
+      "topic": "파이썬 기초",
+      "goal": "고급 학습자들이 예외 처리와 코드 구조를 함께 점검합니다.",
+      "capacity": 4,
+      "confirmedCount": 4,
+      "studyMode": "GENERAL",
+      "location": "한국교통대학교 충주캠퍼스 스터디 공간",
+      "tags": [
+        "AI추천테스트",
+        "예외처리",
+        "코드리뷰"
+      ],
+      "startAfterDays": 14,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g08-m01",
+          "email": "fixture-rec-v1-g08-m01@example.invalid",
+          "name": "추천테스트 08-01",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "HOST",
+          "stageId": "ADVANCED",
+          "observedPosterior": 0.65,
+          "changeCount": 22,
+          "priorStagePosteriors": {
+            "BASIC": 0.86,
+            "BEGINNER": 0.79,
+            "INTERMEDIATE": 0.72
+          }
+        },
+        {
+          "key": "g08-m02",
+          "email": "fixture-rec-v1-g08-m02@example.invalid",
+          "name": "추천테스트 08-02",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "ADVANCED",
+          "observedPosterior": 0.7,
+          "changeCount": 24,
+          "priorStagePosteriors": {
+            "BASIC": 0.88,
+            "BEGINNER": 0.82,
+            "INTERMEDIATE": 0.76
+          }
+        },
+        {
+          "key": "g08-m03",
+          "email": "fixture-rec-v1-g08-m03@example.invalid",
+          "name": "추천테스트 08-03",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "ADVANCED",
+          "observedPosterior": 0.8,
+          "changeCount": 25,
+          "priorStagePosteriors": {
+            "BASIC": 0.92,
+            "BEGINNER": 0.88,
+            "INTERMEDIATE": 0.84
+          }
+        },
+        {
+          "key": "g08-m04",
+          "email": "fixture-rec-v1-g08-m04@example.invalid",
+          "name": "추천테스트 08-04",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "ADVANCED",
+          "observedPosterior": 0.85,
+          "changeCount": 26,
+          "priorStagePosteriors": {
+            "BASIC": 0.94,
+            "BEGINNER": 0.91,
+            "INTERMEDIATE": 0.88
+          }
+        }
+      ]
+    },
+    {
+      "key": "g09",
+      "title": "[AI 추천 테스트 09] 기초·초급 함께 배우는 파이썬",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 기초 단계 두 명과 초급 단계 한 명이 함께 공부합니다.",
+      "topic": "파이썬 기초",
+      "goal": "기초 단계 두 명과 초급 단계 한 명이 함께 공부합니다.",
+      "capacity": 4,
+      "confirmedCount": 3,
+      "studyMode": "GENERAL",
+      "location": "건국대학교 글로컬캠퍼스 도서관",
+      "tags": [
+        "AI추천테스트",
+        "혼합수준",
+        "기초복습"
+      ],
+      "startAfterDays": 15,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g09-m01",
+          "email": "fixture-rec-v1-g09-m01@example.invalid",
+          "name": "추천테스트 09-01",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "HOST",
+          "stageId": "BASIC",
+          "observedPosterior": 0.35,
+          "changeCount": 3,
+          "priorStagePosteriors": {}
+        },
+        {
+          "key": "g09-m02",
+          "email": "fixture-rec-v1-g09-m02@example.invalid",
+          "name": "추천테스트 09-02",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "BASIC",
+          "observedPosterior": 0.55,
+          "changeCount": 7,
+          "priorStagePosteriors": {}
+        },
+        {
+          "key": "g09-m03",
+          "email": "fixture-rec-v1-g09-m03@example.invalid",
+          "name": "추천테스트 09-03",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.7,
+          "changeCount": 10,
+          "priorStagePosteriors": {
+            "BASIC": 0.76
+          }
+        }
+      ]
+    },
+    {
+      "key": "g10",
+      "title": "[AI 추천 테스트 10] 초급·중급 풀이 교환 모임",
+      "contents": "[SYNTHETIC_RECOMMENDATION_TEST_FIXTURE v1] AI 추천 연동 검증을 위한 모의 모집글입니다. 참여자와 학습 수치는 테스트용이며 실제 진단 결과가 아닙니다. 초급과 중급이 한 명씩 참여하는 최빈 단계 동률 사례입니다.",
+      "topic": "파이썬 기초",
+      "goal": "초급과 중급이 한 명씩 참여하는 최빈 단계 동률 사례입니다.",
+      "capacity": 3,
+      "confirmedCount": 2,
+      "studyMode": "GENERAL",
+      "location": "한국교통대학교 충주캠퍼스 도서관",
+      "tags": [
+        "AI추천테스트",
+        "혼합수준",
+        "단계동률"
+      ],
+      "startAfterDays": 16,
+      "startTimeKst": "14:00",
+      "durationMinutes": 60,
+      "members": [
+        {
+          "key": "g10-m01",
+          "email": "fixture-rec-v1-g10-m01@example.invalid",
+          "name": "추천테스트 10-01",
+          "university": "한국교통대학교 충주캠퍼스",
+          "membership": "HOST",
+          "stageId": "BEGINNER",
+          "observedPosterior": 0.55,
+          "changeCount": 12,
+          "priorStagePosteriors": {
+            "BASIC": 0.64
+          }
+        },
+        {
+          "key": "g10-m02",
+          "email": "fixture-rec-v1-g10-m02@example.invalid",
+          "name": "추천테스트 10-02",
+          "university": "건국대학교 글로컬캠퍼스",
+          "membership": "ACCEPTED",
+          "stageId": "INTERMEDIATE",
+          "observedPosterior": 0.8,
+          "changeCount": 18,
+          "priorStagePosteriors": {
+            "BASIC": 0.88,
+            "BEGINNER": 0.84
+          }
+        }
+      ]
+    }
+  ],
+  "viewers": [
+    {
+      "key": "viewer-basic",
+      "email": "fixture-rec-v1-viewer-basic@example.invalid",
+      "name": "추천조회 BASIC",
+      "university": "건국대학교 글로컬캠퍼스",
+      "stageId": "BASIC",
+      "observedPosterior": 0.5,
+      "changeCount": 8,
+      "priorStagePosteriors": {}
+    },
+    {
+      "key": "viewer-beginner",
+      "email": "fixture-rec-v1-viewer-beginner@example.invalid",
+      "name": "추천조회 BEGINNER",
+      "university": "건국대학교 글로컬캠퍼스",
+      "stageId": "BEGINNER",
+      "observedPosterior": 0.6,
+      "changeCount": 12,
+      "priorStagePosteriors": {
+        "BASIC": 0.68
+      }
+    },
+    {
+      "key": "viewer-intermediate",
+      "email": "fixture-rec-v1-viewer-intermediate@example.invalid",
+      "name": "추천조회 INTERMEDIATE",
+      "university": "건국대학교 글로컬캠퍼스",
+      "stageId": "INTERMEDIATE",
+      "observedPosterior": 0.65,
+      "changeCount": 18,
+      "priorStagePosteriors": {
+        "BASIC": 0.79,
+        "BEGINNER": 0.72
+      }
+    },
+    {
+      "key": "viewer-advanced",
+      "email": "fixture-rec-v1-viewer-advanced@example.invalid",
+      "name": "추천조회 ADVANCED",
+      "university": "건국대학교 글로컬캠퍼스",
+      "stageId": "ADVANCED",
+      "observedPosterior": 0.75,
+      "changeCount": 24,
+      "priorStagePosteriors": {
+        "BASIC": 0.9,
+        "BEGINNER": 0.85,
+        "INTERMEDIATE": 0.8
+      }
+    }
+  ],
+  "expectedFirstFixtureByViewer": {
+    "BASIC": {
+      "level": "g09",
+      "mentor": "g09",
+      "topic": "g09"
+    },
+    "BEGINNER": {
+      "level": "g05",
+      "mentor": "g10",
+      "topic": "g05"
+    },
+    "INTERMEDIATE": {
+      "level": "g04",
+      "mentor": "g03",
+      "topic": "g06"
+    },
+    "ADVANCED": {
+      "level": "g08",
+      "mentor": "g07",
+      "topic": "g08"
+    }
+  }
+}

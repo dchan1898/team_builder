@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-019",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "서로 다른 변수로 저장하려 할 때 `name`과 `Name`이 어떻게 취급되는지 설명하라.",
+  "answer": "서로 다른 변수 이름으로 취급된다. 파이썬 식별자는 대소문자를 구별하기 때문이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "다른 변수",
+      "대소문자"
+    ],
+    "requiredEvaluationElements": [
+      "별개 변수",
+      "대소문자 구별"
+    ]
+  },
+  "explanation": "별개 변수; 대소문자 구별",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S09",
+  "approvalStatus": "DRAFT"
+}

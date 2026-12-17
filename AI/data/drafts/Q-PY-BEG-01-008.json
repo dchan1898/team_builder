@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-008",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`10 > 5 and 4 == 4`의 결과는?",
+  "options": {
+    "RIGHT": "True",
+    "WRONG_ANS_1": "오류",
+    "WRONG_ANS_2": "False",
+    "WRONG_ANS_3": "10",
+    "WRONG_ANS_4": "5"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "True",
+  "explanation": "두 관계식이 모두 참이므로 and 결과도 참이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-01-M08",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-010",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "1부터 5까지의 정수 중 3을 건너뛰고 출력하기에 적합한 키워드는?",
+  "options": {
+    "RIGHT": "continue",
+    "WRONG_ANS_1": "return",
+    "WRONG_ANS_2": "elif",
+    "WRONG_ANS_3": "def",
+    "WRONG_ANS_4": "break"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "continue",
+  "explanation": "조건 n == 3일 때 continue를 사용하면 그 반복의 출력을 건너뛴다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "192034"
+}

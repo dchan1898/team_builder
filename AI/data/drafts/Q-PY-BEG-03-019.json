@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-019",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "1부터 6까지 출력하되 짝수는 건너뛰는 for문을 작성하라.",
+  "answer": "for n in range(1, 7):\n    if n % 2 == 0:\n        continue\n    print(n)",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "for",
+      "range",
+      "continue"
+    ],
+    "requiredEvaluationElements": [
+      "range",
+      "짝수 검사",
+      "continue"
+    ]
+  },
+  "explanation": "range; 짝수 검사; continue",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S09",
+  "approvalStatus": "DRAFT"
+}

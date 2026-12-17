@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-017",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "참/거짓을 표시하는 자료형과 두 가지 기본값을 적어라.",
+  "answer": "bool 자료형이며 값은 True와 False이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "bool",
+      "True",
+      "False"
+    ],
+    "requiredEvaluationElements": [
+      "bool",
+      "True",
+      "False"
+    ]
+  },
+  "explanation": "bool; True; False",
+  "equivalenceGroupId": "EQ-PY-BAS-01-S07",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-016",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "`startswith()`와 `endswith()`의 검사 대상 차이를 설명하라.",
+  "answer": "startswith는 문자열의 앞부분이 주어진 문자로 시작하는지, endswith는 뒷부분으로 끝나는지 확인한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "앞부분",
+      "뒷부분"
+    ],
+    "requiredEvaluationElements": [
+      "시작 부분",
+      "끝 부분"
+    ]
+  },
+  "explanation": "시작 부분; 끝 부분",
+  "equivalenceGroupId": "EQ-PY-INT-02-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "903352"
+}

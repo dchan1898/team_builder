@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-002",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`scores = [80, 90]` 끝에 100을 추가하는 코드는?",
+  "options": {
+    "RIGHT": "scores.append(100)",
+    "WRONG_ANS_1": "scores.insert(100)",
+    "WRONG_ANS_2": "scores.push(100)",
+    "WRONG_ANS_3": "scores.add(100)",
+    "WRONG_ANS_4": "scores = 100"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "scores.append(100)",
+  "explanation": "append는 리스트 끝에 요소를 추가한다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M02",
+  "approvalStatus": "DRAFT"
+}

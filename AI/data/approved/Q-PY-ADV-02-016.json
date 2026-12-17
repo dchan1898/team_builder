@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-016",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "이미지 파일 image.png를 바이너리 모드로 읽어 bytes에 저장하는 코드를 작성하라.",
+  "answer": "with open('image.png', 'rb') as f:\n    image_bytes = f.read()",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "image.png",
+      "rb",
+      "read"
+    ],
+    "requiredEvaluationElements": [
+      "rb 모드",
+      "read",
+      "bytes"
+    ]
+  },
+  "explanation": "rb 모드; read; bytes",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "353835"
+}

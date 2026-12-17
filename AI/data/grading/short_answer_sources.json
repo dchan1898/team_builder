@@ -1,0 +1,709 @@
+{
+  "sourceFile": "python_200_questions_with_sources_and_difficulty_revised_v2.xlsx",
+  "sourceSha256": "b5658b50a9ddb3725726e58e0721672feaead54b8249bec06f6ac31835fe3398",
+  "specializedFile": "python_short_answer_answer_rules_six_types_blue_adjusted_r50_g200.xlsx",
+  "specializedSha256": "5584ef3803ce63bca4a7398d3b7c2bf23afebd24ecb7753a24b873fb968c83a8",
+  "sourceType": "INTEGRATED_EXCEL_SHORT_ANSWER_WITH_SPECIALIZED_RULES",
+  "mapping": {
+    "Q-PY-ADV-01-011": {
+      "sourceQuestionId": "PY-ADV-01/S01",
+      "integratedRow": 472,
+      "shortAnswerRow": 103,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-012": {
+      "sourceQuestionId": "PY-ADV-01/S02",
+      "integratedRow": 473,
+      "shortAnswerRow": 104,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-013": {
+      "sourceQuestionId": "PY-ADV-01/S03",
+      "integratedRow": 474,
+      "shortAnswerRow": 105,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-014": {
+      "sourceQuestionId": "PY-ADV-01/S04",
+      "integratedRow": 475,
+      "shortAnswerRow": 106,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-015": {
+      "sourceQuestionId": "PY-ADV-01/S05",
+      "integratedRow": 476,
+      "shortAnswerRow": 107,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-016": {
+      "sourceQuestionId": "PY-ADV-01/S06",
+      "integratedRow": 477,
+      "shortAnswerRow": 108,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-017": {
+      "sourceQuestionId": "PY-ADV-01/S07",
+      "integratedRow": 478,
+      "shortAnswerRow": 109,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-018": {
+      "sourceQuestionId": "PY-ADV-01/S08",
+      "integratedRow": 479,
+      "shortAnswerRow": 110,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-019": {
+      "sourceQuestionId": "PY-ADV-01/S09",
+      "integratedRow": 480,
+      "shortAnswerRow": 111,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-01-020": {
+      "sourceQuestionId": "PY-ADV-01/S10",
+      "integratedRow": 481,
+      "shortAnswerRow": 112,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 9장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/308498"
+    },
+    "Q-PY-ADV-02-011": {
+      "sourceQuestionId": "PY-ADV-02/S01",
+      "integratedRow": 525,
+      "shortAnswerRow": 115,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-012": {
+      "sourceQuestionId": "PY-ADV-02/S02",
+      "integratedRow": 526,
+      "shortAnswerRow": 116,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-013": {
+      "sourceQuestionId": "PY-ADV-02/S03",
+      "integratedRow": 527,
+      "shortAnswerRow": 117,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-014": {
+      "sourceQuestionId": "PY-ADV-02/S04",
+      "integratedRow": 528,
+      "shortAnswerRow": 118,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-015": {
+      "sourceQuestionId": "PY-ADV-02/S05",
+      "integratedRow": 529,
+      "shortAnswerRow": 119,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-016": {
+      "sourceQuestionId": "PY-ADV-02/S06",
+      "integratedRow": 530,
+      "shortAnswerRow": 120,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-017": {
+      "sourceQuestionId": "PY-ADV-02/S07",
+      "integratedRow": 531,
+      "shortAnswerRow": 121,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-018": {
+      "sourceQuestionId": "PY-ADV-02/S08",
+      "integratedRow": 532,
+      "shortAnswerRow": 122,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-019": {
+      "sourceQuestionId": "PY-ADV-02/S09",
+      "integratedRow": 533,
+      "shortAnswerRow": 123,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-ADV-02-020": {
+      "sourceQuestionId": "PY-ADV-02/S10",
+      "integratedRow": 534,
+      "shortAnswerRow": 124,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 8장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304917"
+    },
+    "Q-PY-BAS-01-011": {
+      "sourceQuestionId": "PY-BAS-01/S01",
+      "integratedRow": 48,
+      "shortAnswerRow": 7,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-012": {
+      "sourceQuestionId": "PY-BAS-01/S02",
+      "integratedRow": 49,
+      "shortAnswerRow": 8,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-013": {
+      "sourceQuestionId": "PY-BAS-01/S03",
+      "integratedRow": 50,
+      "shortAnswerRow": 9,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-014": {
+      "sourceQuestionId": "PY-BAS-01/S04",
+      "integratedRow": 51,
+      "shortAnswerRow": 10,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-015": {
+      "sourceQuestionId": "PY-BAS-01/S05",
+      "integratedRow": 52,
+      "shortAnswerRow": 11,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-016": {
+      "sourceQuestionId": "PY-BAS-01/S06",
+      "integratedRow": 53,
+      "shortAnswerRow": 12,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-017": {
+      "sourceQuestionId": "PY-BAS-01/S07",
+      "integratedRow": 54,
+      "shortAnswerRow": 13,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-018": {
+      "sourceQuestionId": "PY-BAS-01/S08",
+      "integratedRow": 55,
+      "shortAnswerRow": 14,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-019": {
+      "sourceQuestionId": "PY-BAS-01/S09",
+      "integratedRow": 56,
+      "shortAnswerRow": 15,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-01-020": {
+      "sourceQuestionId": "PY-BAS-01/S10",
+      "integratedRow": 57,
+      "shortAnswerRow": 16,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 2장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/265855"
+    },
+    "Q-PY-BAS-02-011": {
+      "sourceQuestionId": "PY-BAS-02/S01",
+      "integratedRow": 101,
+      "shortAnswerRow": 19,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-012": {
+      "sourceQuestionId": "PY-BAS-02/S02",
+      "integratedRow": 102,
+      "shortAnswerRow": 20,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-013": {
+      "sourceQuestionId": "PY-BAS-02/S03",
+      "integratedRow": 103,
+      "shortAnswerRow": 21,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-014": {
+      "sourceQuestionId": "PY-BAS-02/S04",
+      "integratedRow": 104,
+      "shortAnswerRow": 22,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-015": {
+      "sourceQuestionId": "PY-BAS-02/S05",
+      "integratedRow": 105,
+      "shortAnswerRow": 23,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-016": {
+      "sourceQuestionId": "PY-BAS-02/S06",
+      "integratedRow": 106,
+      "shortAnswerRow": 24,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-017": {
+      "sourceQuestionId": "PY-BAS-02/S07",
+      "integratedRow": 107,
+      "shortAnswerRow": 25,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-018": {
+      "sourceQuestionId": "PY-BAS-02/S08",
+      "integratedRow": 108,
+      "shortAnswerRow": 26,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-019": {
+      "sourceQuestionId": "PY-BAS-02/S09",
+      "integratedRow": 109,
+      "shortAnswerRow": 27,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BAS-02-020": {
+      "sourceQuestionId": "PY-BAS-02/S10",
+      "integratedRow": 110,
+      "shortAnswerRow": 28,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 산술 연산 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/266526"
+    },
+    "Q-PY-BEG-01-011": {
+      "sourceQuestionId": "PY-BEG-01/S01",
+      "integratedRow": 154,
+      "shortAnswerRow": 31,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-012": {
+      "sourceQuestionId": "PY-BEG-01/S02",
+      "integratedRow": 155,
+      "shortAnswerRow": 32,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-013": {
+      "sourceQuestionId": "PY-BEG-01/S03",
+      "integratedRow": 156,
+      "shortAnswerRow": 33,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-014": {
+      "sourceQuestionId": "PY-BEG-01/S04",
+      "integratedRow": 157,
+      "shortAnswerRow": 34,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-015": {
+      "sourceQuestionId": "PY-BEG-01/S05",
+      "integratedRow": 158,
+      "shortAnswerRow": 35,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-016": {
+      "sourceQuestionId": "PY-BEG-01/S06",
+      "integratedRow": 159,
+      "shortAnswerRow": 36,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-017": {
+      "sourceQuestionId": "PY-BEG-01/S07",
+      "integratedRow": 160,
+      "shortAnswerRow": 37,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-018": {
+      "sourceQuestionId": "PY-BEG-01/S08",
+      "integratedRow": 161,
+      "shortAnswerRow": 38,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-019": {
+      "sourceQuestionId": "PY-BEG-01/S09",
+      "integratedRow": 162,
+      "shortAnswerRow": 39,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-01-020": {
+      "sourceQuestionId": "PY-BEG-01/S10",
+      "integratedRow": 163,
+      "shortAnswerRow": 40,
+      "reference": "파이썬 코딩 도장, Unit 8·47 연산자",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-02-011": {
+      "sourceQuestionId": "PY-BEG-02/S01",
+      "integratedRow": 207,
+      "shortAnswerRow": 43,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-012": {
+      "sourceQuestionId": "PY-BEG-02/S02",
+      "integratedRow": 208,
+      "shortAnswerRow": 44,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-013": {
+      "sourceQuestionId": "PY-BEG-02/S03",
+      "integratedRow": 209,
+      "shortAnswerRow": 45,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-014": {
+      "sourceQuestionId": "PY-BEG-02/S04",
+      "integratedRow": 210,
+      "shortAnswerRow": 46,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-015": {
+      "sourceQuestionId": "PY-BEG-02/S05",
+      "integratedRow": 211,
+      "shortAnswerRow": 47,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-016": {
+      "sourceQuestionId": "PY-BEG-02/S06",
+      "integratedRow": 212,
+      "shortAnswerRow": 48,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-017": {
+      "sourceQuestionId": "PY-BEG-02/S07",
+      "integratedRow": 213,
+      "shortAnswerRow": 49,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-018": {
+      "sourceQuestionId": "PY-BEG-02/S08",
+      "integratedRow": 214,
+      "shortAnswerRow": 50,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-019": {
+      "sourceQuestionId": "PY-BEG-02/S09",
+      "integratedRow": 215,
+      "shortAnswerRow": 51,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-02-020": {
+      "sourceQuestionId": "PY-BEG-02/S10",
+      "integratedRow": 216,
+      "shortAnswerRow": 52,
+      "reference": "파이썬으로 배우는 코딩 500제 1, 제어문 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/267295"
+    },
+    "Q-PY-BEG-03-011": {
+      "sourceQuestionId": "PY-BEG-03/S01",
+      "integratedRow": 260,
+      "shortAnswerRow": 55,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-012": {
+      "sourceQuestionId": "PY-BEG-03/S02",
+      "integratedRow": 261,
+      "shortAnswerRow": 56,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-013": {
+      "sourceQuestionId": "PY-BEG-03/S03",
+      "integratedRow": 262,
+      "shortAnswerRow": 57,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-014": {
+      "sourceQuestionId": "PY-BEG-03/S04",
+      "integratedRow": 263,
+      "shortAnswerRow": 58,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-015": {
+      "sourceQuestionId": "PY-BEG-03/S05",
+      "integratedRow": 264,
+      "shortAnswerRow": 59,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-016": {
+      "sourceQuestionId": "PY-BEG-03/S06",
+      "integratedRow": 265,
+      "shortAnswerRow": 60,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-017": {
+      "sourceQuestionId": "PY-BEG-03/S07",
+      "integratedRow": 266,
+      "shortAnswerRow": 61,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-018": {
+      "sourceQuestionId": "PY-BEG-03/S08",
+      "integratedRow": 267,
+      "shortAnswerRow": 62,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-019": {
+      "sourceQuestionId": "PY-BEG-03/S09",
+      "integratedRow": 268,
+      "shortAnswerRow": 63,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-BEG-03-020": {
+      "sourceQuestionId": "PY-BEG-03/S10",
+      "integratedRow": 269,
+      "shortAnswerRow": 64,
+      "reference": "파이썬 코딩 도장, Unit 16~20 반복문",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-01-011": {
+      "sourceQuestionId": "PY-INT-01/S01",
+      "integratedRow": 313,
+      "shortAnswerRow": 67,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-012": {
+      "sourceQuestionId": "PY-INT-01/S02",
+      "integratedRow": 314,
+      "shortAnswerRow": 68,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-013": {
+      "sourceQuestionId": "PY-INT-01/S03",
+      "integratedRow": 315,
+      "shortAnswerRow": 69,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-014": {
+      "sourceQuestionId": "PY-INT-01/S04",
+      "integratedRow": 316,
+      "shortAnswerRow": 70,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-015": {
+      "sourceQuestionId": "PY-INT-01/S05",
+      "integratedRow": 317,
+      "shortAnswerRow": 71,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-016": {
+      "sourceQuestionId": "PY-INT-01/S06",
+      "integratedRow": 318,
+      "shortAnswerRow": 72,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-017": {
+      "sourceQuestionId": "PY-INT-01/S07",
+      "integratedRow": 319,
+      "shortAnswerRow": 73,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-018": {
+      "sourceQuestionId": "PY-INT-01/S08",
+      "integratedRow": 320,
+      "shortAnswerRow": 74,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-019": {
+      "sourceQuestionId": "PY-INT-01/S09",
+      "integratedRow": 321,
+      "shortAnswerRow": 75,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-01-020": {
+      "sourceQuestionId": "PY-INT-01/S10",
+      "integratedRow": 322,
+      "shortAnswerRow": 76,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 6장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/279399"
+    },
+    "Q-PY-INT-02-011": {
+      "sourceQuestionId": "PY-INT-02/S01",
+      "integratedRow": 366,
+      "shortAnswerRow": 79,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-012": {
+      "sourceQuestionId": "PY-INT-02/S02",
+      "integratedRow": 367,
+      "shortAnswerRow": 80,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-013": {
+      "sourceQuestionId": "PY-INT-02/S03",
+      "integratedRow": 368,
+      "shortAnswerRow": 81,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-014": {
+      "sourceQuestionId": "PY-INT-02/S04",
+      "integratedRow": 369,
+      "shortAnswerRow": 82,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-015": {
+      "sourceQuestionId": "PY-INT-02/S05",
+      "integratedRow": 370,
+      "shortAnswerRow": 83,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-016": {
+      "sourceQuestionId": "PY-INT-02/S06",
+      "integratedRow": 371,
+      "shortAnswerRow": 84,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-017": {
+      "sourceQuestionId": "PY-INT-02/S07",
+      "integratedRow": 372,
+      "shortAnswerRow": 85,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-018": {
+      "sourceQuestionId": "PY-INT-02/S08",
+      "integratedRow": 373,
+      "shortAnswerRow": 86,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-019": {
+      "sourceQuestionId": "PY-INT-02/S09",
+      "integratedRow": 374,
+      "shortAnswerRow": 87,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-02-020": {
+      "sourceQuestionId": "PY-INT-02/S10",
+      "integratedRow": 375,
+      "shortAnswerRow": 88,
+      "reference": "파이썬 코딩 도장, Unit 24 문자열 응용",
+      "sourceUrl": "https://dojang.io/course/view.php?id=7"
+    },
+    "Q-PY-INT-03-011": {
+      "sourceQuestionId": "PY-INT-03/S01",
+      "integratedRow": 419,
+      "shortAnswerRow": 91,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-012": {
+      "sourceQuestionId": "PY-INT-03/S02",
+      "integratedRow": 420,
+      "shortAnswerRow": 92,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-013": {
+      "sourceQuestionId": "PY-INT-03/S03",
+      "integratedRow": 421,
+      "shortAnswerRow": 93,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-014": {
+      "sourceQuestionId": "PY-INT-03/S04",
+      "integratedRow": 422,
+      "shortAnswerRow": 94,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-015": {
+      "sourceQuestionId": "PY-INT-03/S05",
+      "integratedRow": 423,
+      "shortAnswerRow": 95,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-016": {
+      "sourceQuestionId": "PY-INT-03/S06",
+      "integratedRow": 424,
+      "shortAnswerRow": 96,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-017": {
+      "sourceQuestionId": "PY-INT-03/S07",
+      "integratedRow": 425,
+      "shortAnswerRow": 97,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-018": {
+      "sourceQuestionId": "PY-INT-03/S08",
+      "integratedRow": 426,
+      "shortAnswerRow": 98,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-019": {
+      "sourceQuestionId": "PY-INT-03/S09",
+      "integratedRow": 427,
+      "shortAnswerRow": 99,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    },
+    "Q-PY-INT-03-020": {
+      "sourceQuestionId": "PY-INT-03/S10",
+      "integratedRow": 428,
+      "shortAnswerRow": 100,
+      "reference": "파이썬으로 배우는 코딩 500제 2, 7장 공개 연습문제",
+      "sourceUrl": "https://wikidocs.net/304415"
+    }
+  }
+}

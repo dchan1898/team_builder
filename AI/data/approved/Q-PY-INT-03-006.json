@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-006",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`from math import pi` 이후 원주율 값에 접근하는 표현은?",
+  "options": {
+    "RIGHT": "pi",
+    "WRONG_ANS_1": "math->pi",
+    "WRONG_ANS_2": "math.pi()",
+    "WRONG_ANS_3": "pi()",
+    "WRONG_ANS_4": "import pi"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "pi",
+  "explanation": "from-import 형식으로 가져오면 이름 pi를 직접 사용한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "123447"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-014",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`replace()`로 전화번호 `'010-1234-5678'`의 하이픈을 없애는 코드를 작성하라.",
+  "answer": "phone = '010-1234-5678'.replace('-', '')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "replace",
+      "-"
+    ],
+    "requiredEvaluationElements": [
+      "replace",
+      "'-' 제거"
+    ]
+  },
+  "explanation": "replace; '-' 제거",
+  "equivalenceGroupId": "EQ-PY-INT-02-S04",
+  "approvalStatus": "DRAFT"
+}

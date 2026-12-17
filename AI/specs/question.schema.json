@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/question-5.0.0.json",
+  "title": "Python staged diagnostic question",
+  "description": "Two question types. SHORT_ANSWER requires a rule derived from the dedicated Excel G/H columns: EXACT or AI_REVIEW. External semantic scoring is review-gated.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "questionId",
+    "stageId",
+    "conceptId",
+    "difficulty",
+    "type",
+    "stem",
+    "answer",
+    "explanation",
+    "equivalenceGroupId",
+    "approvalStatus"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "5.0.0"
+    },
+    "questionId": {
+      "type": "string",
+      "pattern": "^Q-PY-(BAS|BEG|INT|ADV)-[0-9]{2}-[0-9]{3,}$"
+    },
+    "stageId": {
+      "enum": [
+        "BASIC",
+        "BEGINNER",
+        "INTERMEDIATE",
+        "ADVANCED"
+      ]
+    },
+    "conceptId": {
+      "type": "string",
+      "pattern": "^PY-(BAS|BEG|INT|ADV)-[0-9]{2}$"
+    },
+    "difficulty": {
+      "enum": [
+        "EASY",
+        "MEDIUM",
+        "HARD",
+        "VERY_HARD"
+      ]
+    },
+    "type": {
+      "enum": [
+        "MULTIPLE_CHOICE",
+        "SHORT_ANSWER"
+      ]
+    },
+    "multipleChoiceKind": {
+      "enum": [
+        "THREE_CHOICE",
+        "FIVE_CHOICE"
+      ]
+    },
+    "optionPlacement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "DIRECT",
+            "RANDOM"
+          ]
+        },
+        "rightPosition": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "DIRECT"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "required": [
+              "rightPosition"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "RANDOM"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "not": {
+              "required": [
+                "rightPosition"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "code": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional Python reference code, also valid for SHORT_ANSWER output-prediction prompts."
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "RIGHT": {
+          "type": "string",
+          "minLength": 1
+        },
+        "WRONG_ANS_1": {
+          "type": "string",
+          "minLength": 1
+        },
+        "WRONG_ANS_2": {
+          "type": "string",
+          "minLength": 1
+        },
+        "WRONG_ANS_3": {
+          "type": "string",
+          "minLength": 1
+        },
+        "WRONG_ANS_4": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ANSWER_RULE": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "EXACT",
+            "AI_REVIEW"
+          ]
+        },
+        "acceptedAnswers": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "requiredKeywords": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "keywordAlternatives": {
+          "type": "object",
+          "description": "Optional alternative expressions for existing requiredKeywords; one expression per required keyword must match.",
+          "minProperties": 1,
+          "propertyNames": {"minLength": 1},
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          }
+        },
+        "requiredEvaluationElements": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "EXACT"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "requiredKeywords"
+                  ]
+                },
+                {
+                  "required": [
+                    "requiredEvaluationElements"
+                  ]
+                },
+                {
+                  "required": ["keywordAlternatives"]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "AI_REVIEW"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "required": [
+              "requiredKeywords",
+              "requiredEvaluationElements"
+            ],
+            "not": {
+              "required": [
+                "acceptedAnswers"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "testCases": {
+      "type": "array",
+      "description": "Optional reference-only cases for code questions, never executed by the untrusted JSON validator.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "input",
+          "expectedOutput"
+        ],
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "expectedOutput": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "equivalenceGroupId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approvalStatus": {
+      "enum": [
+        "DRAFT",
+        "APPROVED_CODE",
+        "REJECTED"
+      ]
+    },
+    "APPROVED_CODE": {
+      "type": "string",
+      "pattern": "^[0-9]{6}$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "MULTIPLE_CHOICE"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "required": [
+          "options",
+          "multipleChoiceKind",
+          "optionPlacement"
+        ],
+        "not": {
+          "required": [
+            "ANSWER_RULE"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "SHORT_ANSWER"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "options": {
+            "maxProperties": 0
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "multipleChoiceKind"
+              ]
+            },
+            {
+              "required": [
+                "optionPlacement"
+              ]
+            }
+          ]
+        },
+        "required": [
+          "ANSWER_RULE"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "MULTIPLE_CHOICE"
+          },
+          "multipleChoiceKind": {
+            "const": "THREE_CHOICE"
+          }
+        },
+        "required": [
+          "type",
+          "multipleChoiceKind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "options": {
+            "required": [
+              "RIGHT",
+              "WRONG_ANS_1",
+              "WRONG_ANS_2"
+            ],
+            "minProperties": 3,
+            "maxProperties": 3
+          },
+          "optionPlacement": {
+            "properties": {
+              "rightPosition": {
+                "maximum": 3
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "MULTIPLE_CHOICE"
+          },
+          "multipleChoiceKind": {
+            "const": "FIVE_CHOICE"
+          }
+        },
+        "required": [
+          "type",
+          "multipleChoiceKind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "options": {
+            "required": [
+              "RIGHT",
+              "WRONG_ANS_1",
+              "WRONG_ANS_2",
+              "WRONG_ANS_3",
+              "WRONG_ANS_4"
+            ],
+            "minProperties": 5,
+            "maxProperties": 5
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "approvalStatus": {
+            "const": "APPROVED_CODE"
+          }
+        },
+        "required": [
+          "approvalStatus"
+        ]
+      },
+      "then": {
+        "required": [
+          "APPROVED_CODE"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "APPROVED_CODE"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stageId": {
+            "const": "BASIC"
+          }
+        },
+        "required": [
+          "stageId"
+        ]
+      },
+      "then": {
+        "properties": {
+          "difficulty": {
+            "enum": [
+              "EASY",
+              "MEDIUM"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stageId": {
+            "const": "BEGINNER"
+          }
+        },
+        "required": [
+          "stageId"
+        ]
+      },
+      "then": {
+        "properties": {
+          "difficulty": {
+            "enum": [
+              "EASY",
+              "MEDIUM",
+              "HARD"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stageId": {
+            "const": "INTERMEDIATE"
+          }
+        },
+        "required": [
+          "stageId"
+        ]
+      },
+      "then": {
+        "properties": {
+          "difficulty": {
+            "enum": [
+              "EASY",
+              "MEDIUM",
+              "HARD",
+              "VERY_HARD"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stageId": {
+            "const": "ADVANCED"
+          }
+        },
+        "required": [
+          "stageId"
+        ]
+      },
+      "then": {
+        "properties": {
+          "difficulty": {
+            "enum": [
+              "MEDIUM",
+              "HARD",
+              "VERY_HARD"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

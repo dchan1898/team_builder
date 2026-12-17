@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-006",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`age = 16`일 때 `if age >= 19: x='성인' elif age >= 13: x='청소년' else: x='어린이'`의 x는?",
+  "options": {
+    "RIGHT": "청소년",
+    "WRONG_ANS_1": "16",
+    "WRONG_ANS_2": "오류",
+    "WRONG_ANS_3": "어린이",
+    "WRONG_ANS_4": "성인"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "청소년",
+  "explanation": "첫 조건은 거짓, 두 번째가 참이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "855194"
+}

@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "coverage": "PYTHON_BASIC",
+  "stages": [
+    {
+      "id": "BASIC",
+      "order": 1
+    },
+    {
+      "id": "BEGINNER",
+      "order": 2
+    },
+    {
+      "id": "INTERMEDIATE",
+      "order": 3
+    },
+    {
+      "id": "ADVANCED",
+      "order": 4
+    }
+  ],
+  "priority": "CURRENT_STAGE_THEN_LOWER_DESCENDING_THEN_HIGHER_ASCENDING",
+  "memberEligibility": "POST_AUTHOR_PLUS_ACCEPTED_APPLICANTS",
+  "modalTie": "NO_ARBITRARY_TIE_BREAK",
+  "plSource": "LAST_OBSERVATION_POSTERIOR",
+  "levelRanking": "ABS(VIEWER_PL_MINUS_GROUP_MEAN_PL)_ASC",
+  "mentorRanking": "GROUP_MAX_PL_DESC",
+  "mentorBehavior": {
+    "GENERAL": "SUGGEST_ONLY",
+    "MENTOR_MENTEE": "AUTO_ASSIGN_ROLES_WHEN_UNAMBIGUOUS_ON_CONFIRMED_MEMBERSHIP_CHANGE"
+  },
+  "topicRanking": "PYTHON_BASIC_GROUP_TOTAL_PL_CHANGE_COUNT_DESC_WITHOUT_CONCEPT_MATCH",
+  "plChange": "ONE_PER_FINALIZED_GRADED_QUESTION_IF_OBSERVED_POSTERIOR_CHANGED",
+  "needsReview": "DO_NOT_COUNT_OR_UPDATE",
+  "unresolved": [
+    "CROSS_STAGE_PL_BASIS",
+    "MISSING_PL",
+    "MODAL_STAGE_TIE_ORDER",
+    "MENTOR_MAX_TIE_ASSIGNMENT",
+    "REASSIGNMENT_AFTER_PL_CHANGE"
+  ]
+}

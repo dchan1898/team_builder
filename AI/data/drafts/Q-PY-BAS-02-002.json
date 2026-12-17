@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-002",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`17 // 5`의 결과는?",
+  "options": {
+    "RIGHT": "3",
+    "WRONG_ANS_1": "4",
+    "WRONG_ANS_2": "2",
+    "WRONG_ANS_3": "17",
+    "WRONG_ANS_4": "3.4"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "3",
+  "explanation": "//는 몫의 내림값을 반환한다.",
+  "equivalenceGroupId": "EQ-PY-BAS-02-M02",
+  "approvalStatus": "DRAFT"
+}

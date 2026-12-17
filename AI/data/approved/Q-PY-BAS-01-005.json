@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-01-005",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-01",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`city = '서울'`에 저장한 값의 자료형은?",
+  "options": {
+    "RIGHT": "str",
+    "WRONG_ANS_1": "float",
+    "WRONG_ANS_2": "int"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "str",
+  "explanation": "따옴표로 둘러싼 텍스트는 문자열이다.",
+  "equivalenceGroupId": "EQ-PY-BAS-01-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "665566"
+}

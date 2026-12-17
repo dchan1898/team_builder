@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-005",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "객체 `user`에 정의된 `login()` 메서드 호출 방식은?",
+  "options": {
+    "RIGHT": "user.login()",
+    "WRONG_ANS_1": "login.user()",
+    "WRONG_ANS_2": "user->login()"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "user.login()",
+  "explanation": "인스턴스명.메서드명()으로 호출한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "476270"
+}

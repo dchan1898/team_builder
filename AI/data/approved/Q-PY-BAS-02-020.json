@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-020",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`(a + b) * c`와 `a + b * c`가 다른 이유를 연산 순서 관점에서 설명하라.",
+  "answer": "첫 식은 괄호 안 a+b를 먼저 구하지만, 둘째 식은 곱셈 b*c를 먼저 계산한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "괄호",
+      "곱셈",
+      "+"
+    ],
+    "requiredEvaluationElements": [
+      "괄호 우선",
+      "곱셈 우선"
+    ],
+    "keywordAlternatives": {
+      "괄호": [
+        "( )"
+      ],
+      "곱셈": [
+        "*",
+        "곱하기"
+      ],
+      "+": [
+        "덧셈",
+        "더하기"
+      ]
+    }
+  },
+  "explanation": "괄호 우선; 곱셈 우선",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S10",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "678601"
+}

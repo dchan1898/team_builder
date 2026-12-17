@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-012",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "파일 열기 모드 `r`, `w`, `a`의 차이를 설명하라.",
+  "answer": "r은 읽기, w는 새로 쓰기(기존 내용 덮어쓰기), a는 기존 내용 뒤에 추가하기에 사용한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "읽기",
+      "덮어쓰기",
+      "추가"
+    ],
+    "requiredEvaluationElements": [
+      "읽기",
+      "덮어쓰기",
+      "추가"
+    ]
+  },
+  "explanation": "읽기; 덮어쓰기; 추가",
+  "equivalenceGroupId": "EQ-PY-ADV-02-S02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "526442"
+}

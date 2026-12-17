@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-010",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`value = 4`일 때 `if value % 2 == 0: result='짝수' else: result='홀수'`의 result는?",
+  "options": {
+    "RIGHT": "짝수",
+    "WRONG_ANS_1": "4",
+    "WRONG_ANS_2": "홀수",
+    "WRONG_ANS_3": "True",
+    "WRONG_ANS_4": "0"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "짝수",
+  "explanation": "4를 2로 나눈 나머지는 0이다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M10",
+  "approvalStatus": "DRAFT"
+}

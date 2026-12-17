@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BAS-02-013",
+  "stageId": "BASIC",
+  "conceptId": "PY-BAS-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "`%` 연산자의 역할을 설명하고 23개를 5개씩 포장할 때 남는 개수를 구하는 코드를 적어라.",
+  "answer": "%는 나눗셈의 나머지를 구한다. 남는 개수는 23 % 5이므로 3개다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "%",
+      "23",
+      "5",
+      "3"
+    ],
+    "requiredEvaluationElements": [
+      "나머지 개념",
+      "23 % 5",
+      "결과 3"
+    ]
+  },
+  "explanation": "나머지 개념; 23 % 5; 결과 3",
+  "equivalenceGroupId": "EQ-PY-BAS-02-S03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "524209"
+}

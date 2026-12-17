@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-002",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`score = 55`이고 조건이 `if score >= 60: result='통과' else: result='재시험'`일 때 result는?",
+  "options": {
+    "RIGHT": "재시험",
+    "WRONG_ANS_1": "55",
+    "WRONG_ANS_2": "통과",
+    "WRONG_ANS_3": "오류",
+    "WRONG_ANS_4": "False"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "재시험",
+  "explanation": "55는 60 미만이라 else 블록이 실행된다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "161079"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-016",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "기존 Vehicle 클래스를 상속하는 Bus 클래스를 선언하는 첫 줄을 적어라.",
+  "answer": "class Bus(Vehicle):",
+  "ANSWER_RULE": {
+    "mode": "EXACT"
+  },
+  "explanation": "class; Bus; Vehicle 상속",
+  "equivalenceGroupId": "EQ-PY-ADV-01-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "181677"
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-015",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`count = 1`로 시작해 count가 4가 될 때까지 1씩 증가시키는 while문을 작성하라.",
+  "answer": "count = 1\nwhile count < 4:\n    count += 1",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "while",
+      "count",
+      "4"
+    ],
+    "requiredEvaluationElements": [
+      "while 조건",
+      "증가",
+      "종료 가능"
+    ]
+  },
+  "explanation": "while 조건; 증가; 종료 가능",
+  "equivalenceGroupId": "EQ-PY-BEG-03-S05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "432584"
+}

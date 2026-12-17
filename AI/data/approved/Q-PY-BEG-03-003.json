@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-03-003",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "반복을 조건이 만족되는 동안 계속하려면 사용하는 구문은?",
+  "options": {
+    "RIGHT": "while",
+    "WRONG_ANS_1": "def",
+    "WRONG_ANS_2": "if"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "while",
+  "explanation": "while은 조건이 참인 동안 반복한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-03-M03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "257746"
+}

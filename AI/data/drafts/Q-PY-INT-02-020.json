@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-020",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "문자열 `'  Alice, Bob  '`에서 바깥 공백을 제거한 후 쉼표를 기준으로 나누는 한 줄의 코드를 적어라.",
+  "answer": "names = '  Alice, Bob  '.strip().split(',')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "strip",
+      "split"
+    ],
+    "requiredEvaluationElements": [
+      "strip",
+      "split(',')",
+      "순서"
+    ]
+  },
+  "explanation": "strip; split(','); 순서",
+  "equivalenceGroupId": "EQ-PY-INT-02-S10",
+  "approvalStatus": "DRAFT"
+}

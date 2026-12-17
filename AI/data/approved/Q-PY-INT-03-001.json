@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-001",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "함수를 정의할 때 사용하는 파이썬 키워드는?",
+  "options": {
+    "RIGHT": "def",
+    "WRONG_ANS_1": "func",
+    "WRONG_ANS_2": "define"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "def",
+  "explanation": "함수는 def로 정의한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M01",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "757437"
+}

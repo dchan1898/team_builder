@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-01-004",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`person = {'name':'민지','age':20}`에서 나이를 가져오는 식은?",
+  "options": {
+    "RIGHT": "person['age']",
+    "WRONG_ANS_1": "person.age()",
+    "WRONG_ANS_2": "person[1]",
+    "WRONG_ANS_3": "person['민지']",
+    "WRONG_ANS_4": "person('age')"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "person['age']",
+  "explanation": "딕셔너리는 키를 이용해 값에 접근한다.",
+  "equivalenceGroupId": "EQ-PY-INT-01-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "449909"
+}

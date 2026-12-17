@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-01-004",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-01",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`def __init__(self, name): self.name = name`의 주요 역할은?",
+  "options": {
+    "RIGHT": "인스턴스 생성 시 name 속성을 초기화한다.",
+    "WRONG_ANS_1": "매번 모든 객체 이름을 동일하게 만든다.",
+    "WRONG_ANS_2": "부모 클래스를 자동 삭제한다.",
+    "WRONG_ANS_3": "객체를 파일로 저장한다.",
+    "WRONG_ANS_4": "클래스를 삭제한다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 5
+  },
+  "answer": "인스턴스 생성 시 name 속성을 초기화한다.",
+  "explanation": "__init__는 인스턴스 초기 설정에 사용한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-01-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "388133"
+}

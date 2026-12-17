@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-014",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`and`와 `or`의 참/거짓 판단 차이를 설명하라.",
+  "answer": "and는 양쪽 조건이 모두 참이어야 참이고, or는 하나 이상 참이면 참이다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "모두",
+      "하나 이상"
+    ],
+    "requiredEvaluationElements": [
+      "and 모두",
+      "or 하나 이상"
+    ]
+  },
+  "explanation": "and 모두; or 하나 이상",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "222648"
+}

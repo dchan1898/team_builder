@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-018",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "VERY_HARD",
+  "type": "SHORT_ANSWER",
+  "stem": "사용자 입력 `answer`가 'YES'나 'yes'여도 동일하게 비교되도록 하는 코드를 작성하라.",
+  "answer": "if answer.lower() == 'yes':\n    print('확인')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "lower",
+      "yes"
+    ],
+    "requiredEvaluationElements": [
+      "lower",
+      "'yes' 비교"
+    ]
+  },
+  "explanation": "lower; 'yes' 비교",
+  "equivalenceGroupId": "EQ-PY-INT-02-S08",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "630343"
+}

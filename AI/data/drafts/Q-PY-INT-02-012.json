@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-012",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "쉼표로 구분된 `'red,blue,green'`을 문자열 세 개의 리스트로 만드는 코드를 작성하라.",
+  "answer": "colors = 'red,blue,green'.split(',')",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "split",
+      ","
+    ],
+    "requiredEvaluationElements": [
+      "split(',')",
+      "리스트 생성"
+    ]
+  },
+  "explanation": "split(','); 리스트 생성",
+  "equivalenceGroupId": "EQ-PY-INT-02-S02",
+  "approvalStatus": "DRAFT"
+}

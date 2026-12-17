@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-004",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`f.read()`는 일반적인 텍스트 파일에서 무엇을 반환하는가?",
+  "options": {
+    "RIGHT": "남아 있는 전체 내용의 문자열",
+    "WRONG_ANS_1": "문자열 길이",
+    "WRONG_ANS_2": "항상 정수 하나",
+    "WRONG_ANS_3": "파일 이름",
+    "WRONG_ANS_4": "파일 객체의 경로"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 4
+  },
+  "answer": "남아 있는 전체 내용의 문자열",
+  "explanation": "텍스트 모드 read는 문자열을 반환한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M04",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "451431"
+}

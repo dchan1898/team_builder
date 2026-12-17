@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-009",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "VERY_HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`f.readline()`의 기능은?",
+  "options": {
+    "RIGHT": "파일에서 한 줄을 읽는다.",
+    "WRONG_ANS_1": "파일의 모든 줄을 리스트로 반환한다.",
+    "WRONG_ANS_2": "파일을 삭제한다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "파일에서 한 줄을 읽는다.",
+  "explanation": "readline은 현재 위치에서 다음 한 줄을 읽는다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M09",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "596950"
+}

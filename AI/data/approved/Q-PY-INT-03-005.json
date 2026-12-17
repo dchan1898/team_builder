@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-03-005",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-03",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`def add(a,b): return a+b`를 올바르게 호출하는 코드는?",
+  "options": {
+    "RIGHT": "add(2,3)",
+    "WRONG_ANS_1": "add[2,3]",
+    "WRONG_ANS_2": "add = (2,3)"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "add(2,3)",
+  "explanation": "함수 이름 뒤 괄호에 인자를 전달한다.",
+  "equivalenceGroupId": "EQ-PY-INT-03-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "099407"
+}

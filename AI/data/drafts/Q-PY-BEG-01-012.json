@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-012",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "EASY",
+  "type": "SHORT_ANSWER",
+  "stem": "점수가 70 이상이고 출석률이 80 이상일 때 통과하는 조건식을 작성하라.",
+  "answer": "score >= 70 and attendance >= 80",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      ">=",
+      "and",
+      "70",
+      "80"
+    ],
+    "requiredEvaluationElements": [
+      "두 기준",
+      "and",
+      ">= 사용"
+    ]
+  },
+  "explanation": "두 기준; and; >= 사용",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S02",
+  "approvalStatus": "DRAFT"
+}

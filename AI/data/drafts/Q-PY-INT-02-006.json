@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-006",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "`'-'.join(['a','b','c'])`의 결과는?",
+  "options": {
+    "RIGHT": "'a-b-c'",
+    "WRONG_ANS_1": "'abc-'",
+    "WRONG_ANS_2": "'a b c'",
+    "WRONG_ANS_3": "'a,b,c'",
+    "WRONG_ANS_4": "['a-b-c']"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 3
+  },
+  "answer": "'a-b-c'",
+  "explanation": "join은 요소 사이에 구분 문자열을 넣어 합친다.",
+  "equivalenceGroupId": "EQ-PY-INT-02-M06",
+  "approvalStatus": "DRAFT"
+}

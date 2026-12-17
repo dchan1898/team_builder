@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-002",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "MEDIUM",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "FIVE_CHOICE",
+  "stem": "기존 파일 내용을 유지하고 끝에 내용을 추가하는 모드는?",
+  "options": {
+    "RIGHT": "'a'",
+    "WRONG_ANS_1": "'x'",
+    "WRONG_ANS_2": "'w'",
+    "WRONG_ANS_3": "'rb'",
+    "WRONG_ANS_4": "'r'"
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 2
+  },
+  "answer": "'a'",
+  "explanation": "'a'는 파일 끝에 내용을 이어 쓴다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M02",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "368242"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-02-003",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-02",
+  "difficulty": "EASY",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`if` 조건이 참인 경우 바로 뒤에 연결된 `elif`는 어떻게 처리되는가?",
+  "options": {
+    "RIGHT": "실행하지 않는다.",
+    "WRONG_ANS_1": "조건과 무관하게 else도 실행한다.",
+    "WRONG_ANS_2": "반드시 실행한다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "실행하지 않는다.",
+  "explanation": "앞선 if가 참이면 해당 분기만 실행한다.",
+  "equivalenceGroupId": "EQ-PY-BEG-02-M03",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "501079"
+}

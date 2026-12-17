@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-INT-02-013",
+  "stageId": "INTERMEDIATE",
+  "conceptId": "PY-INT-02",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "문자열을 모두 소문자로 통일하는 이유와 코드를 설명하라.",
+  "answer": "대소문자 차이 없이 비교하기 위해 text.lower()로 변환한다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "lower"
+    ],
+    "requiredEvaluationElements": [
+      "lower",
+      "비교 일관성"
+    ]
+  },
+  "explanation": "lower; 비교 일관성",
+  "equivalenceGroupId": "EQ-PY-INT-02-S03",
+  "approvalStatus": "DRAFT"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-ADV-02-005",
+  "stageId": "ADVANCED",
+  "conceptId": "PY-ADV-02",
+  "difficulty": "HARD",
+  "type": "MULTIPLE_CHOICE",
+  "multipleChoiceKind": "THREE_CHOICE",
+  "stem": "`f.write('안녕')`과 관련된 옳은 설명은?",
+  "options": {
+    "RIGHT": "자동으로 줄바꿈 문자를 붙이지 않는다.",
+    "WRONG_ANS_1": "기존 파일 전체를 자동 백업한다.",
+    "WRONG_ANS_2": "항상 새 줄을 추가한다."
+  },
+  "optionPlacement": {
+    "mode": "DIRECT",
+    "rightPosition": 1
+  },
+  "answer": "자동으로 줄바꿈 문자를 붙이지 않는다.",
+  "explanation": "write는 전달한 문자열을 쓰며 줄바꿈은 직접 지정해야 한다.",
+  "equivalenceGroupId": "EQ-PY-ADV-02-M05",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "563286"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "5.0.0",
+  "questionId": "Q-PY-BEG-01-016",
+  "stageId": "BEGINNER",
+  "conceptId": "PY-BEG-01",
+  "difficulty": "MEDIUM",
+  "type": "SHORT_ANSWER",
+  "stem": "`a > 0 and a < 100`이 검사하는 범위를 설명하라.",
+  "answer": "a가 0보다 크고 100보다 작은 값인지 검사하며 0과 100은 포함하지 않는다.",
+  "ANSWER_RULE": {
+    "mode": "AI_REVIEW",
+    "requiredKeywords": [
+      "0",
+      "100"
+    ],
+    "requiredEvaluationElements": [
+      "0 초과",
+      "100 미만",
+      "경계 제외"
+    ]
+  },
+  "explanation": "0 초과; 100 미만; 경계 제외",
+  "equivalenceGroupId": "EQ-PY-BEG-01-S06",
+  "approvalStatus": "APPROVED_CODE",
+  "APPROVED_CODE": "164030"
+}
