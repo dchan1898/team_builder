@@ -4,6 +4,10 @@
 
 2026-12-06 갱신 · 통합 코드 기준 `048d0bf` (`soohwan`). [전체 파트 실행 가이드](docs/LOCAL_DEVELOPMENT.md)에서 처음 설치부터 종료까지 확인하세요. 문서 갱신 시점에는 최종 통합 코드를 `soohwan`에 push했으며, main 병합 여부는 별도로 확인합니다.
 
+## 최종 발표 PPT
+
+[최종 발표 보러가기](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fdchan1898%2Fteam_builder%2Fmain%2Fdocs%2F%25EC%25BA%25A1%25EC%258A%25A4%25ED%2586%25A4_A%25ED%258C%2580_%25ED%2594%2584%25EB%25A1%259C%25EC%25A0%259D%25ED%258A%25B8_%25EB%25B0%259C%25ED%2591%259C%25EC%259E%2590%25EB%25A3%258C%25281%2529.pptx)
+
 ## 먼저 읽을 문서
 
 | 담당/목적 | 실행 문서 |
